@@ -1,0 +1,21 @@
+{
+  "mode": "CPU reconstruction of original wave GLSL equations; not GPU-certified",
+  "sourceCells": 18594,
+  "originalSites": 1536,
+  "additionalHairSites": 7142,
+  "animatedCells": 8678,
+  "sharedNativeTracks": 1437,
+  "originalFrames": 30,
+  "hairFrames": 30,
+  "originalTile": 3,
+  "hairTile": 5,
+  "originalPlayback": "interpolated",
+  "hairPlayback": "interpolated",
+  "durationSeconds": 10,
+  "bytes": 1736929,
+  "hiddenNonpaintedSourceBytesRemoved": 834378,
+  "sourceStillBlob": "0eed3d0d8f710385e846af06a3a1784cb9685d25",
+  "sourceMotionBlob": "e6820ca498c5dd1bd4d0374ce9f59279711ee71b",
+  "gpuVerified": false,
+  "note": "Compact transport-compatible preview: all hair cells move but field samples are shared spatially and interpolated. Full independent 120-frame generation available via --full. Browser verification outstanding."
+}
