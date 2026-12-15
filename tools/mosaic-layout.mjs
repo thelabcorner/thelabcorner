@@ -221,7 +221,13 @@ function decarbArt(still){
  for(let x=29;x<100;x+=13)s+=l(`M${x} 46V85`,faint,.55);
  s+=l("M19 49C32 51 38 58 49 66S73 82 100 83",mid,1.2,'stroke-dasharray="2.5 2"');
  s+=l("M19 83C33 81 39 72 49 65S73 50 100 48",ink,1.55);
- s+=`<g transform="translate(0 0)">${l("M59 45V86","#71717a",.8,'stroke-dasharray="2 2"')}<circle cx="59" cy="59" r="2.4" fill="${ink}" stroke="#111113" stroke-width=".7"/>${still?"":'<animateTransform attributeName="transform" type="translate" values="-27 0;0 0;26 0;0 0;-27 0" keyTimes="0;.25;.5;.75;1" dur="8s" repeatCount="indefinite"/>'}</g>`;
+ // Derive cursor ordinate from the same Bezier geometry that paints the trace.
+ const segments=[[[19,83],[33,81],[39,72],[49,65]],[[49,65],[59,58],[73,50],[100,48]]];
+ const cubic=(p,t,k)=>(1-t)**3*p[0][k]+3*(1-t)**2*t*p[1][k]+3*(1-t)*t*t*p[2][k]+t**3*p[3][k];
+ const ordinate=x=>{const p=x<=49?segments[0]:segments[1];let lo=0,hi=1;for(let i=0;i<24;i++){const t=(lo+hi)/2;if(cubic(p,t,0)<x)lo=t;else hi=t;}return Number(cubic(p,(lo+hi)/2,1).toFixed(3));};
+ const xs=Array.from({length:65},(_,i)=>32+53*(1-Math.abs(i/32-1)));
+ const translate=xs.map(x=>Number((x-59).toFixed(3))+" 0").join(";"),ys=xs.map(ordinate).join(";");
+ s+=`<g transform="translate(0 0)">${l("M59 45V86","#71717a",.8,'stroke-dasharray="2 2"')}<circle cx="59" cy="${ordinate(59)}" r="2.4" fill="${ink}" stroke="#111113" stroke-width=".7">${still?"":'<animate attributeName="cy" values="'+ys+'" dur="8s" repeatCount="indefinite"/>'}</circle>${still?"":'<animateTransform attributeName="transform" type="translate" values="'+translate+'" dur="8s" repeatCount="indefinite"/>'}</g>`;
  // The reaction outlet explicitly accounts for CO2; no numerical yield is implied.
  s+=text(118,39,"balance",mid,7)+text(118,49,"thca",mid,7)+r(118,53,25,4,faint,"#232326",1);
  s+=`<rect x="118" y="53" width="20" height="4" rx="1" fill="#71717a">${still?"":'<animate attributeName="width" values="20;5;20" dur="8s" repeatCount="indefinite"/>'}</rect>`;
