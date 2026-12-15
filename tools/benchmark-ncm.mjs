@@ -8,7 +8,7 @@ import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 const root=resolve(import.meta.dirname,'..'),preview=resolve(root,'.preview');
 const baseline=process.argv[2];if(!baseline)throw Error('Usage: node tools/benchmark-ncm.mjs <previous.svg>');
-const candidates=['maskpaint','paint','stroke'];const assets={legacy:readFileSync(baseline),...Object.fromEntries(candidates.map(n=>[n,readFileSync(resolve(preview,'ncm-'+n+'.svg'))])),still:readFileSync(resolve(root,'assets/profile-still.svg'))};
+const candidates=['maskpaint','paint','stroke','runmask','compactmask','coarsemask','clipmask'];const assets={legacy:readFileSync(baseline),incumbent:readFileSync(resolve(root,'assets/profile.svg')),...Object.fromEntries(candidates.map(n=>[n,readFileSync(resolve(preview,'ncm-'+n+'.svg'))])),still:readFileSync(resolve(root,'assets/profile-still.svg'))};
 const server=createServer((req,res)=>{
  const u=new URL(req.url,'http://127.0.0.1'),parts=u.pathname.split('/').filter(Boolean),name=parts[1],asset=assets[name];
  if(!asset){res.statusCode=404;return res.end();}
@@ -38,20 +38,30 @@ async function seek(page,t){
  await page.evaluate(t=>{const svg=document.querySelector('svg');svg.setCurrentTime(t);},t);
  return page.screenshot({animations:'allow'});
 }
-const result={method:'Controlled inline SVG seeks with PNG screenshot capture; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.',browser:browser.version(),variants:{},geometryChecks:[],imageChecks:[]};
+const result={method:'Controlled inline SVG seeks with PNG screenshot capture; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.',browser:browser.version(),variants:{},geometryChecks:[],imageChecks:[],incumbentFidelity:[]};
 try{
  for(const config of [{width:800,dpr:1},{width:342,dpr:2}]){
   const key=config.width+'@'+config.dpr;
-  const names=['legacy',...candidates,'still'],pages={};
+  const names=['legacy','incumbent',...candidates,'still'],pages={};
   try{
    for(const name of names){const p=pages[name]=await pageFor(config.width,config.dpr);await p.goto(url+'/inline/'+name+'?w='+config.width);await p.evaluate(()=>{const svg=document.querySelector('svg');svg.pauseAnimations();svg.setCurrentTime(0);});}
    const staticZero=await seek(pages.still,0);
    for(const name of names.filter(x=>x!=='still')){
     const zero=await seek(pages[name],0),later=await seek(pages[name],2.5),motion=diff(zero,later),rest=diff(staticZero,zero);
-    const pass=motion.portraitChangedPixels>=25&&(name==='legacy'||rest.portraitMeanMaxChannelError<=8);
+    const pass=motion.portraitChangedPixels>=25&&(name==='legacy'||name==='incumbent'||rest.portraitMeanMaxChannelError<=8);
     result.geometryChecks.push({key,name,rest,motion,pass});
     mkdirSync(preview,{recursive:true});writeFileSync(resolve(preview,'ncm-'+name+'-'+key+'-rest.png'),zero);writeFileSync(resolve(preview,'ncm-'+name+'-'+key+'-motion.png'),later);
-    if(name==='legacy'&&!pass)throw Error('Invalid baseline motion at '+key);
+    if((name==='legacy'||name==='incumbent')&&!pass)throw Error('Invalid baseline motion at '+key+': '+name);
+   }
+   // Compare all challenger phases to the actual incumbent animation, not
+   // merely to a still image. Include the turnaround and reverse traversal.
+   for(const t of [0,.73,2.5,5.1,8.9,119/12,13.2,18.7]){
+    const anchor=await seek(pages.incumbent,t);
+    for(const name of candidates){
+     const error=diff(anchor,await seek(pages[name],t));
+     const pass=error.portraitMeanMaxChannelError<=1.5&&error.portraitChangedPixels/error.portraitPixelCount<=.15;
+     result.incumbentFidelity.push({key,name,time:t,error,pass});
+    }
    }
    // Interleave variants and reverse ordering on the second round to reduce drift.
    const times=[.32,.73,1.11,1.8,2.4,3.2,4.1,5.1,6.0,7.2,8.1,9.1];
@@ -61,12 +71,12 @@ try{
    }
    result.variants[key]=Object.fromEntries(names.map(name=>[name,{bytes:assets[name].length,seekAndCapture:stats(timings[name])}]));
   }finally{await Promise.all(Object.values(pages).map(p=>p.close()));}
-  for(const name of ['legacy',...candidates]){
+  for(const name of ['legacy','incumbent',...candidates]){
    const p=await pageFor(config.width,config.dpr);
    try{
     await p.goto(url+'/image/'+name+'?w='+config.width);const img=p.locator('img');await img.evaluate(e=>e.decode());
     const a=await p.screenshot();await p.waitForTimeout(1300);const b=await p.screenshot();const motion=diff(a,b);
-    const pass=motion.portraitChangedPixels>=25;if(name==='legacy'&&!pass)throw Error('Baseline image did not update: '+key);
+    const pass=motion.portraitChangedPixels>=25;if((name==='legacy'||name==='incumbent')&&!pass)throw Error('Baseline image did not update: '+key+': '+name);
     const cadence=await p.evaluate(()=>new Promise(resolve=>{const gaps=[];let start,last;function tick(t){if(start===undefined){start=last=t;}else{gaps.push(t-last);last=t;}if(t-start<2400)requestAnimationFrame(tick);else resolve(gaps);}requestAnimationFrame(tick);}));
     result.variants[key][name].pageRaf=stats(cadence);
     result.imageChecks.push({name,key,motion,pass});
@@ -74,28 +84,34 @@ try{
   }
  }
  const reduced=await browser.newPage({viewport:{width:800,height:306},reducedMotion:'reduce'});
- await reduced.goto(url+'/image/maskpaint?w=800');await reduced.locator('img').evaluate(e=>e.decode());const a=await reduced.screenshot();await reduced.waitForTimeout(1100);const b=await reduced.screenshot();
+ await reduced.goto(url+'/image/incumbent?w=800');await reduced.locator('img').evaluate(e=>e.decode());const a=await reduced.screenshot();await reduced.waitForTimeout(1100);const b=await reduced.screenshot();
  if(!a.equals(b))throw Error('Reduced-motion fallback changed');await reduced.close();
  result.reducedMotionVerified=true;
  const scores=[];
  for(const name of candidates){
-  let logSum=0,count=0;
+  let logSum=0,incumbentLogSum=0,count=0;
   for(const key of Object.keys(result.variants)){
    const v=result.variants[key],m=v[name].seekAndCapture.medianMs/v.legacy.seekAndCapture.medianMs,p95=v[name].seekAndCapture.p95Ms/v.legacy.seekAndCapture.p95Ms;
    v[name].relativeToLegacy={medianRatio:round(m),p95Ratio:round(p95)};
-   logSum+=Math.log(m)*.65+Math.log(p95)*.35;count++;
+   logSum+=Math.log(m)*.65+Math.log(p95)*.35;incumbentLogSum+=Math.log(v[name].seekAndCapture.medianMs/v.incumbent.seekAndCapture.medianMs)*.65+Math.log(v[name].seekAndCapture.p95Ms/v.incumbent.seekAndCapture.p95Ms)*.35;count++;
   }
-  const valid=result.geometryChecks.filter(x=>x.name===name).every(x=>x.pass)&&result.imageChecks.filter(x=>x.name===name).every(x=>x.pass);
-  scores.push({name,valid,relativeScore:round(Math.exp(logSum/count))});
+  const valid=result.geometryChecks.filter(x=>x.name===name).every(x=>x.pass)&&result.imageChecks.filter(x=>x.name===name).every(x=>x.pass)&&result.incumbentFidelity.filter(x=>x.name===name).every(x=>x.pass);
+  scores.push({name,valid,relativeScore:round(Math.exp(logSum/count)),relativeToIncumbent:round(Math.exp(incumbentLogSum/count))});
  }
  scores.sort((a,b)=>a.relativeScore-b.relativeScore);
- const winner=scores.find(x=>x.valid);
- result.candidateScores=scores;result.selectedRenderer=winner?.name||null;
+ const incumbent={name:'incumbent',valid:true,relativeScore:1,relativeToIncumbent:1};
+ const challenger=scores.find(x=>x.valid&&x.relativeToIncumbent<=.95);
+ const winner=challenger||incumbent;
+ result.candidateScores=scores;result.selectedRenderer=winner.name==='incumbent'?JSON.parse(readFileSync(resolve(root,'assets/shader-provenance.json'),'utf8')).renderer:winner.name;result.retainedIncumbent=winner.name==='incumbent';
  mkdirSync(preview,{recursive:true});writeFileSync(resolve(preview,'ncm-performance.json'),JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result,null,2));
  if(!winner)throw Error('All candidates failed visual fidelity or motion gate');
- if(winner.relativeScore>=1)throw Error('No quality-qualified candidate improved paired seek-and-capture latency');
+ // Retain the incumbent if the challenger is not at least 5% faster. The historical baseline is diagnostic only.
+ if(winner.name==='incumbent'){
+  console.log('Retaining published renderer: no challenger met fidelity and speed gates.');
+ }else{
  const selected=winner.name,report=JSON.parse(readFileSync(resolve(preview,'ncm-'+selected+'.json'),'utf8'));
  writeFileSync(resolve(root,'assets/profile.svg'),assets[selected]);
- writeFileSync(resolve(root,'assets/shader-provenance.json'),JSON.stringify({...report,measuredFrameTime:true,benchmarkFile:'assets/ncm-performance.json',selectedRenderer:selected,relativeSeekCaptureScore:winner.relativeScore,rendererSelection:'Fastest quality-qualified candidate by weighted geometric mean of paired median/p95 seek+capture latency across desktop and mobile.'},null,2)+'\n');
+ writeFileSync(resolve(root,'assets/shader-provenance.json'),JSON.stringify({...report,measuredFrameTime:false,measuredSeekCaptureLatency:true,benchmarkFile:'assets/ncm-performance.json',selectedRenderer:selected,relativeSeekCaptureScore:winner.relativeScore,relativeToIncumbent:winner.relativeToIncumbent,rendererSelection:'Incumbent retained unless a quality-qualified challenger improves weighted paired median/p95 seek+capture latency by at least 5% across desktop and mobile.'},null,2)+'\n');
+ }
 }finally{await browser.close();await new Promise(r=>server.close(r));}

@@ -50,7 +50,7 @@ const preview=resolve(root,'.preview');mkdirSync(preview,{recursive:true});
 writeFileSync(resolve(root,'assets/profile-shader-reference.svg'),reference.svg);
 writeFileSync(resolve(root,'assets/shader-reference-provenance.json'),JSON.stringify({...reference.report,...proof},null,2)+'\n');
 const candidates={};
-for(const mode of ['maskpaint','paint','stroke']){
+for(const mode of ['maskpaint','paint','stroke','runmask','compactmask','coarsemask','clipmask']){
  const r=compilePerformance(still,sites,{sampler,mode});
  if(r.svg.length>2500000)throw Error('Performance hero exceeds size budget: '+mode);
  const provenance={...r.report,...proof,structuralVerification:true,measuredFrameTime:false};
