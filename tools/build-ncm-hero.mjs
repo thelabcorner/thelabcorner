@@ -1,6 +1,6 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
-function compile(still,sites,{tile=4,frames=30,originalTile=1,originalFrames=120,sampler=null}={}){
+function compile(still,sites,{tile=4,frames=30,originalTile=1,originalFrames=120,sampler=null,collectScene=false}={}){
  const F=Math.fround,clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),fract=x=>F(x-Math.floor(x)),mod=x=>F(x-F(Math.floor(F(x*F(1/289)))*289)),perm=x=>mod(F(F(F(x*34)+1)*x)),mix=(a,b,t)=>F(F(a*F(1-t))+F(b*t)),fade=t=>F(F(F(t*t)*t)*F(F(t*F(F(t*6)-15))+10));
  function noise(x,y){
   const ix=Math.floor(x),iy=Math.floor(y),fx=fract(x),fy=fract(y),p=perm(mod(ix)),q=perm(mod(ix+1)),a=mod(iy),b=mod(iy+1);
@@ -19,7 +19,7 @@ function compile(still,sites,{tile=4,frames=30,originalTile=1,originalFrames=120
  const visible=still.slice(0,hiddenStart)+still.slice(start),ids=new Set([...hidden.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1])),refs=new Set([...visible.matchAll(/url\(#([^)]+)\)|(?:href|xlink:href)="#([^"]+)"/g)].map(m=>m[1]||m[2]));
  if([...refs].some(id=>ids.has(id)&&id!=="pa-identity-silhouette-clip"))throw Error("hidden reference");
  const prefix=still.slice(0,hiddenStart)+"<defs>"+clip+"</defs>"+still.slice(start,open),suffix=still.slice(end);
- const fmt=x=>String(Number(x.toFixed(3))).replace(/^(-?)0\./,"$1."),defs=[],buckets=[],tracks=new Map();let total=0,original=0,hair=0,changed=0;
+ const sceneTracks=new Map(),sceneCells=[],sceneStatic=[];const fmt=x=>String(Number(x.toFixed(3))).replace(/^(-?)0\./,"$1."),defs=[],buckets=[],tracks=new Map();let total=0,original=0,hair=0,changed=0;
  function track(texel,strict){
   const size=strict?originalTile:tile,q=texel/4,tx=q%175,ty=Math.floor(q/175);
   const t=4*(clamp(Math.floor(ty/size)*size+Math.floor(size/2),0,174)*175+clamp(Math.floor(tx/size)*size+Math.floor(size/2),0,174));
@@ -27,7 +27,7 @@ function compile(still,sites,{tile=4,frames=30,originalTile=1,originalFrames=120
   const n=strict?originalFrames:frames,values=Array.from({length:n},(_,i)=>sampler?sampler(t,i*10/n):sample(t,i*10/n)),rest=values[0];let prev=1,paint=1;
   const scales=values.map(x=>{const delta=(x-rest)/255;if(!strict)return Math.round(clamp(1-4.5*Math.abs(delta)+.35*Math.max(0,delta),.08,1.14)*50)/50;const s=clamp(1+delta*.145,.955,1.045);if(Math.abs(s-prev)>=.0008){paint=Number(s.toFixed(3));prev=s;}return paint;});
   const id="nt"+defs.length.toString(36),linear=n!==120;
-  defs.push('<rect id="'+id+'" x="-.5" y="-.5" width="1" height="1"><animateTransform attributeName="transform" type="scale" calcMode="'+(linear?"linear":"discrete")+'" dur="10s" repeatCount="indefinite" values="'+(linear?[...scales,scales[0]]:scales).map(fmt).join(";")+'"/></rect>');tracks.set(k,id);return id;
+  defs.push('<rect id="'+id+'" x="-.5" y="-.5" width="1" height="1"><animateTransform attributeName="transform" type="scale" calcMode="'+(linear?"linear":"discrete")+'" dur="10s" repeatCount="indefinite" values="'+(linear?[...scales,scales[0]]:scales).map(fmt).join(";")+'"/></rect>');tracks.set(k,id);if(collectScene)sceneTracks.set(id,{strict,scales});return id;
  }
  for(const m of still.slice(open,end).matchAll(/<path fill="(#[a-f0-9]+)" d="([^"]+)"[^>]*\/>/g)){
   const f=m[1],stat=[],use=[];let consumed=0;
@@ -35,12 +35,13 @@ function compile(still,sites,{tile=4,frames=30,originalTile=1,originalFrames=120
    consumed+=a[0].length;total++;const x=+a[1],y=+a[2],w=+a[3],h=+a[4],cx=x+w/2,cy=y+h/2,k=key(x,y,w,h,f),strict=keys.has(k),extra=!strict&&inside(hp,cx,cy)&&!inside(fp,cx,cy)&&!inside(np,cx,cy)&&!inside(hood,cx,cy);
    if(!strict&&!extra){stat.push(a[0]);continue;}if(strict)original++;else hair++;
    const t=strict?keys.get(k):4*(clamp(Math.floor((1124-cy)/6),0,174)*175+clamp(Math.floor((cx-105)/6),0,174)),id=track(t,strict);changed++;
-   use.push('<use href="#'+id+'" transform="translate('+fmt(cx)+' '+fmt(cy)+') scale('+fmt(w)+' '+fmt(h)+')"/>');
+   if(collectScene)sceneCells.push({f,x,y,w,h,cx,cy,id,strict});else use.push('<use href="#'+id+'" transform="translate('+fmt(cx)+' '+fmt(cy)+') scale('+fmt(w)+' '+fmt(h)+')"/>');
   }
   if(consumed!==m[2].length)throw Error("unparsed path");
-  buckets.push('<g fill="'+f+'">'+(stat.length?'<path d="'+stat.join("")+'"/>':"")+use.join("")+'</g>');
+  if(collectScene)sceneStatic.push({f,paths:stat.join("")});else buckets.push('<g fill="'+f+'">'+(stat.length?'<path d="'+stat.join("")+'"/>':"")+use.join("")+'</g>');
  }
  if(total!==18594||original!==1536||hair!==7142||changed!==8678)throw Error(JSON.stringify({total,original,hair,changed}));
+ if(collectScene)return {prefix,suffix,tracks:sceneTracks,cells:sceneCells,static:sceneStatic,sourceCells:total,originalSites:original,additionalHairSites:hair};
  const svg=prefix+"<defs>"+defs.join("")+"</defs>"+buckets.join("")+suffix;
  return {svg,report:{mode:sampler?"GPU sampled dense wave field":"CPU reconstruction of original wave GLSL equations; not GPU-certified",sourceCells:total,originalSites:original,additionalHairSites:hair,animatedCells:changed,sharedNativeTracks:defs.length,originalFrames,hairFrames:frames,originalTile,hairTile:tile,originalPlayback:originalFrames===120?"discrete":"interpolated",hairPlayback:frames===120?"discrete":"interpolated",durationSeconds:10,bytes:svg.length,hiddenNonpaintedSourceBytesRemoved:hidden.length}};
 }
