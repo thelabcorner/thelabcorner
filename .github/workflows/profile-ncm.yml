@@ -23,16 +23,28 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm ci
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1 pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
-      - run: cp assets/profile-shader-reference.svg "$RUNNER_TEMP/ncm-before.svg"
+      - run: git show 3149d32f893482f502b137211f25435a3bc73ac4:assets/profile.svg > "$RUNNER_TEMP/ncm-before.svg"
       - run: node tools/capture-ncm-webgl.mjs
-      - run: node tools/verify-ncm-image.mjs
       - run: node tools/benchmark-ncm.mjs "$RUNNER_TEMP/ncm-before.svg"
+      - run: node tools/verify-ncm-image.mjs
+      - name: Upload render evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ncm-render-evidence
+          path: |
+            .preview/ncm-*.png
+            .preview/ncm-performance.json
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Record benchmark evidence
         run: cp .preview/ncm-performance.json assets/ncm-performance.json
       - name: Publish verified headshot

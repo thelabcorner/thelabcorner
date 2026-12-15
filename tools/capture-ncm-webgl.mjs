@@ -46,14 +46,16 @@ const sampler=(texel,time)=>{const f=frames[Math.round(time*12)];return f[texel]
 const reference=compile(still,sites,{tile:1,frames:120,originalTile:1,originalFrames:120,sampler});
 const proof={gpuVerified:true,shaderSha256:createHash('sha256').update(shader).digest('hex'),referenceComparisons:1536*120,denseSparseMismatches:capture.mismatches,gpuRenderer:capture.renderer,scope:'Actual WebGL2 dense/sparse field equivalence at 120 zero-cursor timestamps; not GPU-independent raster equivalence. Hair extension uses amplified field.'};
 if(reference.svg.length>10000000)throw Error('Reference exceeds size budget');
-const stroke=compilePerformance(still,sites,{sampler,mode:'stroke'});
-const paint=compilePerformance(still,sites,{sampler,mode:'paint'});
-if(stroke.svg.length>2500000||paint.svg.length>2500000)throw Error('Performance hero exceeds size budget');
 const preview=resolve(root,'.preview');mkdirSync(preview,{recursive:true});
 writeFileSync(resolve(root,'assets/profile-shader-reference.svg'),reference.svg);
 writeFileSync(resolve(root,'assets/shader-reference-provenance.json'),JSON.stringify({...reference.report,...proof},null,2)+'\n');
-writeFileSync(resolve(root,'assets/profile.svg'),stroke.svg);
-writeFileSync(resolve(root,'assets/shader-provenance.json'),JSON.stringify({...stroke.report,...proof,structuralVerification:true,measuredFrameTime:false},null,2)+'\n');
-writeFileSync(resolve(preview,'ncm-paint.svg'),paint.svg);
-writeFileSync(resolve(preview,'ncm-paint.json'),JSON.stringify({...paint.report,...proof},null,2)+'\n');
-console.log(JSON.stringify({reference:reference.report,stroke:stroke.report,paint:paint.report,...proof},null,2));
+const candidates={};
+for(const mode of ['maskpaint','paint','stroke']){
+ const r=compilePerformance(still,sites,{sampler,mode});
+ if(r.svg.length>2500000)throw Error('Performance hero exceeds size budget: '+mode);
+ const provenance={...r.report,...proof,structuralVerification:true,measuredFrameTime:false};
+ writeFileSync(resolve(preview,'ncm-'+mode+'.svg'),r.svg);
+ writeFileSync(resolve(preview,'ncm-'+mode+'.json'),JSON.stringify(provenance,null,2)+'\n');
+ candidates[mode]=provenance;
+}
+console.log(JSON.stringify({reference:reference.report,candidates,...proof},null,2));
