@@ -1,0 +1,39 @@
+name: Compile NCM WebGL portrait
+on:
+  workflow_dispatch:
+  push:
+    branches: ['profile/mosaic-recovery']
+    paths:
+      - 'tools/ncm-wave.frag'
+      - 'tools/capture-ncm-webgl.mjs'
+      - 'tools/build-ncm-hero.mjs'
+      - 'tools/verify-ncm-image.mjs'
+      - '.github/workflows/profile-ncm.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ncm-portrait-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  compile:
+    if: github.repository == 'thelabcorner/thelabcorner'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/capture-ncm-webgl.mjs
+      - run: node tools/verify-ncm-image.mjs
+      - name: Publish verified headshot
+        run: |
+          git add -- assets/profile.svg assets/shader-provenance.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: publish WebGL sampled NCM headshot'
+          git push
