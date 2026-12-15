@@ -1,0 +1,111 @@
+{
+  "viewBox": [
+    0,
+    0,
+    1100,
+    420
+  ],
+  "staticSourceSha256": "1ee1069c245350791daeeef5102a5766622147ced85cba1490a1c0fc69c90fbc",
+  "liveSourceSha256": "149ec10cf15e13c28982c94e15e7e1cb39cf92723a18f793472cb49e0b1ac983",
+  "phasorCommit": "00c45d604b15c9178000f2b9d264e4b5a2deba2d",
+  "sieveCommit": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
+  "satoriFonts": [
+    {
+      "name": "Inter",
+      "weight": 600,
+      "sha256": "b0b540e69bf6717016e33874670e09acf4bffc2ca3f4c1cf174a4ff696308c65"
+    },
+    {
+      "name": "Inter",
+      "weight": 400,
+      "sha256": "3127f0b873387ee37e2040135a06e9e9c05030f509eb63689529becf28b50384"
+    }
+  ],
+  "motion": {
+    "periodMs": 12000,
+    "authoredSites": 1536,
+    "animatedSites": 764,
+    "phaseBins": 16,
+    "originalWaveShader": false,
+    "sourceDuplicateIds": 36
+  },
+  "sieve": {
+    "strategy": "dyadic",
+    "objective": "playback",
+    "width": 1050,
+    "height": 1050,
+    "columns": 87,
+    "rows": 87,
+    "cells": 7569,
+    "intervals": 96,
+    "sampleCount": 734193,
+    "durationMs": 12000,
+    "fps": 8,
+    "bytes": 91701,
+    "staticCells": 7211,
+    "dynamicCells": 358,
+    "changedCells": 716,
+    "loopSeamCells": 0,
+    "cohorts": 348,
+    "tracks": 186,
+    "paths": 187,
+    "geometryCopies": 1558,
+    "selectionScore": 853557,
+    "candidateBytes": {
+      "frames": 270123,
+      "cohorts": 91018,
+      "intervals": 89232,
+      "dyadic": 91701,
+      "hybrid": 91701
+    },
+    "candidateMetrics": {
+      "frames": {
+        "bytes": 270123,
+        "tracks": 1,
+        "paths": 2,
+        "geometryCopies": 8556,
+        "score": 1084588,
+        "peakVisibleTracks": 1
+      },
+      "cohorts": {
+        "bytes": 91018,
+        "tracks": 348,
+        "paths": 349,
+        "geometryCopies": 358,
+        "score": 1516426
+      },
+      "intervals": {
+        "bytes": 89232,
+        "tracks": 333,
+        "paths": 334,
+        "geometryCopies": 433,
+        "score": 1453200,
+        "peakVisibleTracks": 98
+      },
+      "dyadic": {
+        "bytes": 91701,
+        "tracks": 186,
+        "paths": 187,
+        "geometryCopies": 1558,
+        "score": 853557,
+        "peakVisibleTracks": 6
+      },
+      "hybrid": {
+        "bytes": 91701,
+        "tracks": 186,
+        "paths": 187,
+        "geometryCopies": 1558,
+        "score": 853557,
+        "peakVisibleTracks": 6
+      }
+    },
+    "skippedCandidates": [],
+    "skipReasons": {},
+    "frameError": "zero at sampled grid states",
+    "continuousError": "not certified"
+  },
+  "svgBytes": 2812415,
+  "svgSha256": "89e7714e5e83c6bb2fd8b5eccba9b4394554e4e761f464dd25d3feac20510635",
+  "stillSvgSha256": "88d09e888b6fb4823a1e1631b4cf2bab63ef12792922d6ffc6e31e8afe65a004",
+  "stillSvgBytes": 1771643
+}

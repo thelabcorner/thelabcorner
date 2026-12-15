@@ -1,0 +1,23 @@
+{
+  "name": "github-profile-redesign",
+  "version": "1.0.0",
+  "description": "Native animated SVG profile artwork",
+  "scripts": {
+    "build": "node tools/build-profile.mjs",
+    "verify": "node tools/verify-profile.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thelabcorner/thelabcorner.git"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thelabcorner/thelabcorner/issues"
+  },
+  "homepage": "https://github.com/thelabcorner/thelabcorner#readme",
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "satori": "0.65.0"
+  }
+}
