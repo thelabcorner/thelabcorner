@@ -7,6 +7,8 @@ on:
       - 'tools/ncm-wave.frag'
       - 'tools/capture-ncm-webgl.mjs'
       - 'tools/build-ncm-hero.mjs'
+      - 'tools/build-ncm-performance.mjs'
+      - 'tools/benchmark-ncm.mjs'
       - 'tools/verify-ncm-image.mjs'
       - '.github/workflows/profile-ncm.yml'
 permissions:
@@ -17,7 +19,7 @@ concurrency:
 jobs:
   compile:
     if: github.repository == 'thelabcorner/thelabcorner'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -25,13 +27,17 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci
-      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1 pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
+      - run: cp assets/profile-shader-reference.svg "$RUNNER_TEMP/ncm-before.svg"
       - run: node tools/capture-ncm-webgl.mjs
       - run: node tools/verify-ncm-image.mjs
+      - run: node tools/benchmark-ncm.mjs "$RUNNER_TEMP/ncm-before.svg"
+      - name: Record benchmark evidence
+        run: cp .preview/ncm-performance.json assets/ncm-performance.json
       - name: Publish verified headshot
         run: |
-          git add -- assets/profile.svg assets/shader-provenance.json
+          git add -- assets/profile.svg assets/shader-provenance.json assets/profile-shader-reference.svg assets/shader-reference-provenance.json assets/ncm-performance.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
