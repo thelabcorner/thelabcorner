@@ -47,6 +47,6 @@ function compile(still,sites,{tile=4,frames=30,originalTile=1,originalFrames=120
 export {compile};
 if(process.argv[1]&&resolve(process.argv[1])===resolve(import.meta.filename)){
  const root=resolve(import.meta.dirname,'..'),still=readFileSync(resolve(root,'assets/profile-still.svg'),'utf8'),sites=JSON.parse(readFileSync(resolve(root,'tools/ncm-authored-sites.json'),'utf8'));
- const r=compile(still,sites,process.argv.includes('--full')?{tile:1,frames:120,originalTile:1,originalFrames:120}:{tile:5,frames:30,originalTile:3,originalFrames:30});
+ const r=compile(still,sites,process.argv.includes('--full')?{tile:1,frames:120,originalTile:1,originalFrames:120}:{tile:5,frames:60,originalTile:1,originalFrames:120});
  writeFileSync(resolve(root,'assets/profile.svg'),r.svg);writeFileSync(resolve(root,'assets/shader-provenance.json'),JSON.stringify(r.report,null,2)+'\n');console.log(r.report);
 }
