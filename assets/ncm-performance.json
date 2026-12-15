@@ -1,0 +1,461 @@
+{
+  "method": "Controlled inline SVG seeks with PNG screenshot capture; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.",
+  "browser": "141.0.7390.37",
+  "variants": {
+    "800@1": {
+      "legacy": {
+        "bytes": 2616815,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 85.265,
+          "p95Ms": 111.702,
+          "maxMs": 177.693,
+          "meanMs": 90.309
+        },
+        "pageRaf": {
+          "n": 53,
+          "medianMs": 50,
+          "p95Ms": 50.1,
+          "maxMs": 50.1,
+          "meanMs": 45.594
+        }
+      },
+      "maskpaint": {
+        "bytes": 1827164,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 49.712,
+          "p95Ms": 66.701,
+          "maxMs": 94.467,
+          "meanMs": 51.842
+        },
+        "pageRaf": {
+          "n": 119,
+          "medianMs": 16.7,
+          "p95Ms": 50,
+          "maxMs": 50.1,
+          "meanMs": 20.308
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.583,
+          "p95Ratio": 0.597
+        }
+      },
+      "paint": {
+        "bytes": 1726178,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 50.148,
+          "p95Ms": 84.407,
+          "maxMs": 118.722,
+          "meanMs": 60.082
+        },
+        "pageRaf": {
+          "n": 105,
+          "medianMs": 16.7,
+          "p95Ms": 50,
+          "maxMs": 66.6,
+          "meanMs": 23.015
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.588,
+          "p95Ratio": 0.756
+        }
+      },
+      "stroke": {
+        "bytes": 1550689,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 54.65,
+          "p95Ms": 94.316,
+          "maxMs": 105.111,
+          "meanMs": 62.522
+        },
+        "pageRaf": {
+          "n": 55,
+          "medianMs": 16.7,
+          "p95Ms": 133.3,
+          "maxMs": 150,
+          "meanMs": 43.938
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.641,
+          "p95Ratio": 0.844
+        }
+      },
+      "still": {
+        "bytes": 1771643,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 14.335,
+          "p95Ms": 28.974,
+          "maxMs": 29.138,
+          "meanMs": 15.774
+        }
+      }
+    },
+    "342@2": {
+      "legacy": {
+        "bytes": 2616815,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 132.263,
+          "p95Ms": 137.253,
+          "maxMs": 153.794,
+          "meanMs": 130.788
+        },
+        "pageRaf": {
+          "n": 55,
+          "medianMs": 50,
+          "p95Ms": 50.1,
+          "maxMs": 50.1,
+          "meanMs": 43.936
+        }
+      },
+      "maskpaint": {
+        "bytes": 1827164,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.482,
+          "p95Ms": 84.168,
+          "maxMs": 84.396,
+          "meanMs": 63.003
+        },
+        "pageRaf": {
+          "n": 131,
+          "medianMs": 16.7,
+          "p95Ms": 33.3,
+          "maxMs": 50.1,
+          "meanMs": 18.321
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.503,
+          "p95Ratio": 0.613
+        }
+      },
+      "paint": {
+        "bytes": 1726178,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.424,
+          "p95Ms": 83.287,
+          "maxMs": 96.488,
+          "meanMs": 71.615
+        },
+        "pageRaf": {
+          "n": 108,
+          "medianMs": 16.7,
+          "p95Ms": 50,
+          "maxMs": 66.7,
+          "meanMs": 22.376
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.502,
+          "p95Ratio": 0.607
+        }
+      },
+      "stroke": {
+        "bytes": 1550689,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 70.292,
+          "p95Ms": 86.652,
+          "maxMs": 86.962,
+          "meanMs": 75.427
+        },
+        "pageRaf": {
+          "n": 83,
+          "medianMs": 16.7,
+          "p95Ms": 100,
+          "maxMs": 150,
+          "meanMs": 29.116
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.531,
+          "p95Ratio": 0.631
+        }
+      },
+      "still": {
+        "bytes": 1771643,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 32.812,
+          "p95Ms": 50.945,
+          "maxMs": 50.98,
+          "meanMs": 36.44
+        }
+      }
+    }
+  },
+  "geometryChecks": [
+    {
+      "key": "800@1",
+      "name": "legacy",
+      "rest": {
+        "changedPixels": 39706,
+        "meanMaxChannelError": 8.374,
+        "portraitChangedPixels": 39706,
+        "portraitMeanMaxChannelError": 20.301,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 21290,
+        "meanMaxChannelError": 5.724,
+        "portraitChangedPixels": 21290,
+        "portraitMeanMaxChannelError": 13.876,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 13539,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 13539,
+        "portraitMeanMaxChannelError": 12.152,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 13539,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 13539,
+        "portraitMeanMaxChannelError": 12.152,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "rest": {
+        "changedPixels": 28322,
+        "meanMaxChannelError": 6.573,
+        "portraitChangedPixels": 28322,
+        "portraitMeanMaxChannelError": 15.933,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 27521,
+        "meanMaxChannelError": 6.215,
+        "portraitChangedPixels": 27521,
+        "portraitMeanMaxChannelError": 15.067,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "legacy",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 7162,
+        "meanMaxChannelError": 5.516,
+        "portraitChangedPixels": 7162,
+        "portraitMeanMaxChannelError": 13.38,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 9869,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 9869,
+        "portraitMeanMaxChannelError": 12.159,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 9869,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 9869,
+        "portraitMeanMaxChannelError": 12.158,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "rest": {
+        "changedPixels": 30609,
+        "meanMaxChannelError": 4.94,
+        "portraitChangedPixels": 30609,
+        "portraitMeanMaxChannelError": 11.977,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 17273,
+        "meanMaxChannelError": 5.227,
+        "portraitChangedPixels": 17273,
+        "portraitMeanMaxChannelError": 12.678,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    }
+  ],
+  "imageChecks": [
+    {
+      "name": "legacy",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 4059,
+        "meanMaxChannelError": 2.261,
+        "portraitChangedPixels": 4059,
+        "portraitMeanMaxChannelError": 5.481,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "maskpaint",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 13589,
+        "meanMaxChannelError": 3.592,
+        "portraitChangedPixels": 13589,
+        "portraitMeanMaxChannelError": 8.709,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "paint",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 13669,
+        "meanMaxChannelError": 3.382,
+        "portraitChangedPixels": 13669,
+        "portraitMeanMaxChannelError": 8.198,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "stroke",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 14896,
+        "meanMaxChannelError": 3.46,
+        "portraitChangedPixels": 14896,
+        "portraitMeanMaxChannelError": 8.389,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "legacy",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 2883,
+        "meanMaxChannelError": 2.214,
+        "portraitChangedPixels": 2883,
+        "portraitMeanMaxChannelError": 5.369,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "maskpaint",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 10000,
+        "meanMaxChannelError": 3.585,
+        "portraitChangedPixels": 10000,
+        "portraitMeanMaxChannelError": 8.695,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "paint",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 9879,
+        "meanMaxChannelError": 3.438,
+        "portraitChangedPixels": 9879,
+        "portraitMeanMaxChannelError": 8.34,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "stroke",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 14910,
+        "meanMaxChannelError": 3.46,
+        "portraitChangedPixels": 14910,
+        "portraitMeanMaxChannelError": 8.393,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    }
+  ],
+  "reducedMotionVerified": true,
+  "candidateScores": [
+    {
+      "name": "maskpaint",
+      "valid": true,
+      "relativeScore": 0.563
+    },
+    {
+      "name": "paint",
+      "valid": true,
+      "relativeScore": 0.587
+    },
+    {
+      "name": "stroke",
+      "valid": false,
+      "relativeScore": 0.631
+    }
+  ],
+  "selectedRenderer": "maskpaint"
+}
