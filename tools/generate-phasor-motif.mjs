@@ -1,30 +1,43 @@
-// Generate a checked-in, portable motion payload from the real Phasor compiler.
-// Usage: node tools/generate-phasor-motif.mjs <Phasor checkout>
-import {readFileSync,writeFileSync} from 'node:fs';
+// Canonical hypercube, true 4D double rotation, fixed oblique camera.
+import {writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
-import {pathToFileURL} from 'node:url';
-import {execFileSync} from 'node:child_process';
-const repo=resolve(process.argv[2]||'../Phasor');
-const {compileTesseractSvg,sampleTesseract}=await import(pathToFileURL(resolve(repo,'dist/procedural/tesseract.js')));
-const {compileSvgAnimation}=await import(pathToFileURL(resolve(repo,'dist/index.js')));
-const settings={width:110,height:76,scale:11.5,periodMs:4800,tolerancePx:.22,decimalDigits:2};
-const geometry=compileTesseractSvg(settings);
-const path=geometry.svg.match(/<path\b[\s\S]*?<\/path>/)?.[0];
-if(!path||!path.includes('attributeName="d"'))throw Error('Missing procedural motion');
-const initial=path.match(/\bd="([^"]+)"/)?.[1];
-const knots=path.match(/keyTimes="([^"]+)"/)?.[1].split(';').map(Number);
-if(!initial||!knots||knots.length!==geometry.report.outputKeyframes)throw Error('Invalid geometry payload');
-let extrema=[Infinity,Infinity,-Infinity,-Infinity];
-for(let i=0;i<=480;i++){const v=sampleTesseract(i*10,settings);for(let j=0;j<v.length;j+=2){extrema[0]=Math.min(extrema[0],v[j]);extrema[1]=Math.min(extrema[1],v[j+1]);extrema[2]=Math.max(extrema[2],v[j]);extrema[3]=Math.max(extrema[3],v[j+1]);}}
-if(extrema[0]<3||extrema[1]<2||extrema[2]>107||extrema[3]>74)throw Error('Projection exceeds viewport: '+extrema);
-const cursor=compileSvgAnimation({
- svg:'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 140"><rect id="playhead" x="13" y="108" width="1" height="24"/></svg>',
- tracks:[{target:{svgId:'playhead'},keyframes:[{offset:0,x:13,easing:'linear'},{offset:1,x:177}],timing:{duration:4800,iterations:Infinity,direction:'normal'}}],
- options:{mode:'exact-only',profile:'svg-image'}
-});
-const playhead=cursor.svg.match(/<animate\b[^>]*\battributeName="x"[^>]*\/>/)?.[0]||cursor.svg.match(/<animate\b[^>]*\battributeName="x"[^>]*><\/animate>/)?.[0];
-if(!playhead)throw Error('Missing compiled timeline: '+cursor.svg);
-const payload={compilerCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:repo,encoding:'utf8'}).trim(),settings,geometry:geometry.report,knots,initial,wire:path.replace(/stroke="#2563eb"/,'stroke="#bfcad2"').replace(/stroke-width="1.5"/,'stroke-width=".75"'),playhead,extrema};
-const dest=resolve(import.meta.dirname,'phasor-motif-data.json');
-writeFileSync(dest,JSON.stringify(payload,null,2)+'\n');
-console.log(JSON.stringify({compilerCommit:payload.compilerCommit,keyframes:knots.length,extrema,report:geometry.report,playhead},null,2));
+const TAU=2*Math.PI,W=160,H=140,period=7200,tolerance=.19;
+const vertices=Array.from({length:16},(_,i)=>Array.from({length:4},(_,j)=>(i&(1<<j))?1:-1));
+const edges=vertices.flatMap((_,i)=>[0,1,2,3].filter(j=>!(i&(1<<j))).map(j=>[i,i|(1<<j),j]));
+const groups=[edges.filter(e=>e[2]===3),edges.filter(e=>e[2]!==3&&(e[0]&8)===0),edges.filter(e=>e[2]!==3&&(e[0]&8)!==0)];
+function rotate(v,i,j,a){const c=Math.cos(a),s=Math.sin(a),x=v[i],y=v[j];v[i]=c*x-s*y;v[j]=s*x+c*y;}
+function project(t){
+ const a=TAU*(t%1);
+ return vertices.map(v=>{
+  const p=v.slice();rotate(p,0,3,a+.30);rotate(p,1,2,2*a+.22);
+  const k=4.4/(4.4-p[3]),q=p.slice(0,3).map(x=>x*k);
+  rotate(q,0,2,-.55);rotate(q,1,2,.38);
+  const d=6.5/(6.5-q[2]);
+  return [q[0]*d,-q[1]*d];
+ });
+}
+const dense=Array.from({length:4097},(_,i)=>project(i/4096));
+const maxX=Math.max(...dense.flatMap(v=>v.map(p=>Math.abs(p[0])))),maxY=Math.max(...dense.flatMap(v=>v.map(p=>Math.abs(p[1]))));
+const scale=Math.min(69/maxX,62/maxY);
+const at=t=>project(t).map(([x,y])=>[W/2+x*scale,H/2+y*scale]);
+const fmt=v=>String(+v.toFixed(2));
+let count=0,observed=Infinity,frames;
+for(let n=24;n<=192;n+=8){
+ const f=Array.from({length:n+1},(_,i)=>at(i/n));f[n]=f[0];
+ let error=0;
+ for(let k=0;k<n;k++)for(let j=1;j<16;j++){
+  const u=j/16,p=at((k+u)/n);
+  for(let i=0;i<16;i++)error=Math.max(error,Math.hypot(p[i][0]-(f[k][i][0]+u*(f[k+1][i][0]-f[k][i][0])),p[i][1]-(f[k][i][1]+u*(f[k+1][i][1]-f[k][i][1]))));
+ }
+ if(error+Math.SQRT2*.005<=tolerance){count=n+1;observed=error;frames=f;break;}
+}
+if(!frames)throw Error('geometry budget not reached');
+const serialize=(v,e)=>e.map(([i,j])=>'M'+v[i].map(fmt).join(' ')+'L'+v[j].map(fmt).join(' ')).join('');
+const style=[{stroke:'#777780',width:'.9'},{stroke:'#a1a1aa',width:'1.15'},{stroke:'#e4e4e7',width:'1.45'}];
+const wire=groups.map((e,i)=>{
+ const values=frames.map(f=>serialize(f,e));if(values[0]!==values.at(-1))throw Error('seam');
+ return '<path id="tesseract-'+i+'" d="'+values[0]+'" fill="none" stroke="'+style[i].stroke+'" stroke-width="'+style[i].width+'" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="d" dur="'+period/1000+'s" repeatCount="indefinite" calcMode="linear" values="'+values.join(';')+'"/></path>';
+}).join('');
+const payload={schema:2,method:'canonical 4D hypercube; XW and YZ plane rotations; 4D perspective then oblique 3D camera perspective',settings:{width:W,height:H,periodMs:period,tolerancePx:tolerance},geometry:{vertices:vertices.length,edges:edges.length,edgeGroups:groups.map(e=>e.length),keyframes:count,observedSampledResidualPx:observed,exactSerializedSeam:true},wire};
+writeFileSync(resolve(import.meta.dirname,'phasor-motif-data.json'),JSON.stringify(payload,null,2)+'\n');
+console.log(JSON.stringify(payload.geometry));
