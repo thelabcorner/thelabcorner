@@ -1,5 +1,5 @@
 {
-  "method": "Controlled inline SVG seeks with PNG screenshot capture; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.",
+  "method": "Single-active-document controlled SVG/CSS seeks with PNG screenshot capture, three balanced-order rounds; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.",
   "browser": "141.0.7390.37",
   "variants": {
     "800@1": {
@@ -7,191 +7,275 @@
         "bytes": 2616815,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 117.847,
-          "p95Ms": 120.119,
-          "maxMs": 125.769,
-          "meanMs": 117.036
+          "medianMs": 100.076,
+          "p95Ms": 122.138,
+          "maxMs": 125.005,
+          "meanMs": 104.036
         },
         "pageRaf": {
-          "n": 40,
-          "medianMs": 66.7,
-          "p95Ms": 66.7,
-          "maxMs": 66.8,
-          "meanMs": 61.248
+          "n": 53,
+          "medianMs": 50,
+          "p95Ms": 50.1,
+          "maxMs": 66.7,
+          "meanMs": 46.225
         }
       },
       "incumbent": {
         "bytes": 1827164,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 64.091,
-          "p95Ms": 83.365,
-          "maxMs": 133.029,
-          "meanMs": 68.692
+          "medianMs": 49.772,
+          "p95Ms": 52.994,
+          "maxMs": 66.452,
+          "meanMs": 48.427
         },
         "pageRaf": {
-          "n": 99,
+          "n": 88,
           "medianMs": 16.7,
-          "p95Ms": 66.6,
-          "maxMs": 66.7,
-          "meanMs": 24.409
+          "p95Ms": 83.4,
+          "maxMs": 100,
+          "meanMs": 28.03
         }
       },
       "maskpaint": {
         "bytes": 1827164,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 66.53,
-          "p95Ms": 83.4,
-          "maxMs": 83.675,
-          "meanMs": 65.836
+          "medianMs": 49.881,
+          "p95Ms": 53.617,
+          "maxMs": 69.669,
+          "meanMs": 49.298
         },
         "pageRaf": {
-          "n": 103,
+          "n": 90,
           "medianMs": 16.7,
-          "p95Ms": 50,
-          "maxMs": 66.7,
-          "meanMs": 23.301
+          "p95Ms": 83.3,
+          "maxMs": 100,
+          "meanMs": 27.777
         },
         "relativeToLegacy": {
-          "medianRatio": 0.565,
-          "p95Ratio": 0.694
+          "medianRatio": 0.498,
+          "p95Ratio": 0.439
         }
       },
       "paint": {
         "bytes": 1726178,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 83.208,
-          "p95Ms": 103.529,
-          "maxMs": 110.727,
-          "meanMs": 80.655
+          "medianMs": 50.294,
+          "p95Ms": 84.058,
+          "maxMs": 84.152,
+          "meanMs": 57.23
         },
         "pageRaf": {
-          "n": 85,
+          "n": 78,
           "medianMs": 16.7,
-          "p95Ms": 100,
-          "maxMs": 133.4,
-          "meanMs": 28.432
+          "p95Ms": 133.3,
+          "maxMs": 166.8,
+          "meanMs": 30.981
         },
         "relativeToLegacy": {
-          "medianRatio": 0.706,
-          "p95Ratio": 0.862
+          "medianRatio": 0.503,
+          "p95Ratio": 0.688
         }
       },
       "stroke": {
         "bytes": 1550689,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 89.634,
-          "p95Ms": 106.665,
-          "maxMs": 129.782,
-          "meanMs": 96.816
+          "medianMs": 67.033,
+          "p95Ms": 83.71,
+          "maxMs": 84.47,
+          "meanMs": 70.757
         },
         "pageRaf": {
-          "n": 34,
+          "n": 37,
           "medianMs": 16.7,
-          "p95Ms": 166.7,
-          "maxMs": 183.2,
-          "meanMs": 71.074
+          "p95Ms": 183.4,
+          "maxMs": 200,
+          "meanMs": 65.314
         },
         "relativeToLegacy": {
-          "medianRatio": 0.761,
-          "p95Ratio": 0.888
+          "medianRatio": 0.67,
+          "p95Ratio": 0.685
         }
       },
       "runmask": {
         "bytes": 1777020,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 66.545,
-          "p95Ms": 83.284,
-          "maxMs": 83.396,
-          "meanMs": 66.315
+          "medianMs": 49.825,
+          "p95Ms": 53.323,
+          "maxMs": 63.918,
+          "meanMs": 47.813
         },
         "pageRaf": {
-          "n": 106,
+          "n": 89,
           "medianMs": 16.7,
-          "p95Ms": 50,
-          "maxMs": 66.7,
-          "meanMs": 23.111
+          "p95Ms": 83.3,
+          "maxMs": 100,
+          "meanMs": 27.153
         },
         "relativeToLegacy": {
-          "medianRatio": 0.565,
-          "p95Ratio": 0.693
+          "medianRatio": 0.498,
+          "p95Ratio": 0.437
         }
       },
       "compactmask": {
         "bytes": 1773865,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 66.445,
-          "p95Ms": 83.666,
-          "maxMs": 99.759,
-          "meanMs": 67.883
+          "medianMs": 50.04,
+          "p95Ms": 66.321,
+          "maxMs": 66.47,
+          "meanMs": 50.106
         },
         "pageRaf": {
-          "n": 101,
+          "n": 91,
           "medianMs": 16.7,
-          "p95Ms": 50.1,
-          "maxMs": 66.7,
-          "meanMs": 23.927
+          "p95Ms": 83.3,
+          "maxMs": 100,
+          "meanMs": 26.738
         },
         "relativeToLegacy": {
-          "medianRatio": 0.564,
-          "p95Ratio": 0.697
+          "medianRatio": 0.5,
+          "p95Ratio": 0.543
         }
       },
       "coarsemask": {
         "bytes": 1595743,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 50.015,
-          "p95Ms": 83.568,
-          "maxMs": 83.95,
-          "meanMs": 56.995
+          "medianMs": 47.544,
+          "p95Ms": 50.76,
+          "maxMs": 51.346,
+          "meanMs": 43.007
         },
         "pageRaf": {
-          "n": 120,
+          "n": 96,
           "medianMs": 16.7,
-          "p95Ms": 33.4,
-          "maxMs": 50.1,
-          "meanMs": 20.138
+          "p95Ms": 66.7,
+          "maxMs": 83.3,
+          "meanMs": 25.346
         },
         "relativeToLegacy": {
-          "medianRatio": 0.424,
-          "p95Ratio": 0.696
+          "medianRatio": 0.475,
+          "p95Ratio": 0.416
         }
       },
       "clipmask": {
         "bytes": 1774013,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 66.759,
-          "p95Ms": 83.652,
-          "maxMs": 96.05,
-          "meanMs": 67.402
+          "medianMs": 49.921,
+          "p95Ms": 66.573,
+          "maxMs": 67.629,
+          "meanMs": 50.675
         },
         "pageRaf": {
-          "n": 105,
+          "n": 89,
           "medianMs": 16.7,
-          "p95Ms": 66.6,
-          "maxMs": 66.7,
-          "meanMs": 23.491
+          "p95Ms": 83.3,
+          "maxMs": 100.1,
+          "meanMs": 27.715
         },
         "relativeToLegacy": {
-          "medianRatio": 0.566,
-          "p95Ratio": 0.696
+          "medianRatio": 0.499,
+          "p95Ratio": 0.545
+        }
+      },
+      "crop": {
+        "bytes": 1794204,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 49.743,
+          "p95Ms": 50.547,
+          "maxMs": 51.251,
+          "meanMs": 48.487
+        },
+        "pageRaf": {
+          "n": 89,
+          "medianMs": 16.7,
+          "p95Ms": 83.4,
+          "maxMs": 100,
+          "meanMs": 27.715
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.497,
+          "p95Ratio": 0.414
+        }
+      },
+      "cssfill": {
+        "bytes": 1481715,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 33.379,
+          "p95Ms": 34.582,
+          "maxMs": 49.209,
+          "meanMs": 34.019
+        },
+        "pageRaf": {
+          "n": 145,
+          "medianMs": 16.7,
+          "p95Ms": 16.7,
+          "maxMs": 16.8,
+          "meanMs": 16.666
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.334,
+          "p95Ratio": 0.283
+        }
+      },
+      "cssopacity": {
+        "bytes": 1481705,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 33.233,
+          "p95Ms": 49.597,
+          "maxMs": 49.783,
+          "meanMs": 34.645
+        },
+        "pageRaf": {
+          "n": 145,
+          "medianMs": 16.7,
+          "p95Ms": 16.8,
+          "maxMs": 16.8,
+          "meanMs": 16.666
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.332,
+          "p95Ratio": 0.406
+        }
+      },
+      "csscrop": {
+        "bytes": 1448755,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 33.244,
+          "p95Ms": 34.678,
+          "maxMs": 45.337,
+          "meanMs": 33.775
+        },
+        "pageRaf": {
+          "n": 145,
+          "medianMs": 16.7,
+          "p95Ms": 16.7,
+          "maxMs": 16.8,
+          "meanMs": 16.666
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.332,
+          "p95Ratio": 0.284
         }
       },
       "still": {
         "bytes": 1771643,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 18.561,
-          "p95Ms": 31.195,
-          "maxMs": 32.895,
-          "meanMs": 20.268
+          "medianMs": 33.078,
+          "p95Ms": 34.591,
+          "maxMs": 34.669,
+          "meanMs": 30.451
         }
       }
     },
@@ -200,191 +284,275 @@
         "bytes": 2616815,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 165.629,
-          "p95Ms": 182.231,
-          "maxMs": 187.948,
-          "meanMs": 164.082
+          "medianMs": 118.667,
+          "p95Ms": 151.715,
+          "maxMs": 163.109,
+          "meanMs": 124.839
         },
         "pageRaf": {
-          "n": 39,
-          "medianMs": 66.6,
-          "p95Ms": 66.7,
-          "maxMs": 66.7,
-          "meanMs": 62.39
+          "n": 60,
+          "medianMs": 33.4,
+          "p95Ms": 50.1,
+          "maxMs": 50.1,
+          "meanMs": 40.555
         }
       },
       "incumbent": {
         "bytes": 1827164,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 83.782,
-          "p95Ms": 99.983,
-          "maxMs": 101.109,
-          "meanMs": 81.794
+          "medianMs": 50.087,
+          "p95Ms": 61.558,
+          "maxMs": 64.579,
+          "meanMs": 50.681
         },
         "pageRaf": {
-          "n": 103,
+          "n": 90,
           "medianMs": 16.7,
-          "p95Ms": 50,
-          "maxMs": 66.7,
-          "meanMs": 23.461
+          "p95Ms": 83.3,
+          "maxMs": 100,
+          "meanMs": 27.591
         }
       },
       "maskpaint": {
         "bytes": 1827164,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 97.146,
-          "p95Ms": 116.109,
-          "maxMs": 163.726,
-          "meanMs": 91.989
+          "medianMs": 49.965,
+          "p95Ms": 56.312,
+          "maxMs": 60.591,
+          "meanMs": 50.656
         },
         "pageRaf": {
-          "n": 103,
+          "n": 87,
           "medianMs": 16.7,
-          "p95Ms": 50.1,
-          "maxMs": 66.7,
-          "meanMs": 23.623
+          "p95Ms": 83.4,
+          "maxMs": 100,
+          "meanMs": 27.968
         },
         "relativeToLegacy": {
-          "medianRatio": 0.587,
-          "p95Ratio": 0.637
+          "medianRatio": 0.421,
+          "p95Ratio": 0.371
         }
       },
       "paint": {
         "bytes": 1726178,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 95.207,
-          "p95Ms": 116.899,
-          "maxMs": 128.057,
-          "meanMs": 97.45
+          "medianMs": 51.722,
+          "p95Ms": 66.428,
+          "maxMs": 66.811,
+          "meanMs": 54.873
         },
         "pageRaf": {
-          "n": 84,
+          "n": 77,
           "medianMs": 16.7,
-          "p95Ms": 100,
-          "maxMs": 133.4,
-          "meanMs": 28.967
+          "p95Ms": 149.9,
+          "maxMs": 166.7,
+          "meanMs": 31.384
         },
         "relativeToLegacy": {
-          "medianRatio": 0.575,
-          "p95Ratio": 0.641
+          "medianRatio": 0.436,
+          "p95Ratio": 0.438
         }
       },
       "stroke": {
         "bytes": 1550689,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 105.697,
-          "p95Ms": 138.798,
-          "maxMs": 138.81,
-          "meanMs": 110.654
+          "medianMs": 77.906,
+          "p95Ms": 117.1,
+          "maxMs": 124.18,
+          "meanMs": 85.55
         },
         "pageRaf": {
-          "n": 36,
+          "n": 35,
           "medianMs": 16.7,
-          "p95Ms": 183.4,
-          "maxMs": 183.4,
-          "meanMs": 71.294
+          "p95Ms": 183.3,
+          "maxMs": 183.3,
+          "meanMs": 69.046
         },
         "relativeToLegacy": {
-          "medianRatio": 0.638,
-          "p95Ratio": 0.762
+          "medianRatio": 0.657,
+          "p95Ratio": 0.772
         }
       },
       "runmask": {
         "bytes": 1777020,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 83.366,
-          "p95Ms": 95.109,
-          "maxMs": 119.887,
-          "meanMs": 83.427
+          "medianMs": 49.806,
+          "p95Ms": 57.479,
+          "maxMs": 59.917,
+          "meanMs": 50.061
         },
         "pageRaf": {
-          "n": 104,
+          "n": 89,
           "medianMs": 16.7,
-          "p95Ms": 50.1,
-          "maxMs": 66.7,
-          "meanMs": 23.556
+          "p95Ms": 83.3,
+          "maxMs": 100.1,
+          "meanMs": 27.715
         },
         "relativeToLegacy": {
-          "medianRatio": 0.503,
-          "p95Ratio": 0.522
+          "medianRatio": 0.42,
+          "p95Ratio": 0.379
         }
       },
       "compactmask": {
         "bytes": 1773865,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 83.181,
-          "p95Ms": 100.03,
-          "maxMs": 100.191,
-          "meanMs": 83.798
+          "medianMs": 50.774,
+          "p95Ms": 60.966,
+          "maxMs": 65.16,
+          "meanMs": 53.35
         },
         "pageRaf": {
-          "n": 101,
+          "n": 86,
           "medianMs": 16.7,
-          "p95Ms": 50.1,
-          "maxMs": 66.7,
-          "meanMs": 24.092
+          "p95Ms": 83.3,
+          "maxMs": 100.1,
+          "meanMs": 28.1
         },
         "relativeToLegacy": {
-          "medianRatio": 0.502,
-          "p95Ratio": 0.549
+          "medianRatio": 0.428,
+          "p95Ratio": 0.402
         }
       },
       "coarsemask": {
         "bytes": 1595743,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 81.803,
-          "p95Ms": 83.931,
-          "maxMs": 100.177,
-          "meanMs": 76.001
+          "medianMs": 44.104,
+          "p95Ms": 54.1,
+          "maxMs": 64.478,
+          "meanMs": 45.781
         },
         "pageRaf": {
-          "n": 120,
+          "n": 101,
           "medianMs": 16.7,
-          "p95Ms": 49.9,
-          "maxMs": 50.1,
-          "meanMs": 20.138
+          "p95Ms": 66.7,
+          "maxMs": 83.4,
+          "meanMs": 24.256
         },
         "relativeToLegacy": {
-          "medianRatio": 0.494,
-          "p95Ratio": 0.461
+          "medianRatio": 0.372,
+          "p95Ratio": 0.357
         }
       },
       "clipmask": {
         "bytes": 1774013,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 83.478,
-          "p95Ms": 115.993,
-          "maxMs": 156.714,
-          "meanMs": 88.792
+          "medianMs": 50.275,
+          "p95Ms": 59.709,
+          "maxMs": 64.867,
+          "meanMs": 51.397
         },
         "pageRaf": {
-          "n": 102,
+          "n": 90,
           "medianMs": 16.7,
-          "p95Ms": 66.6,
-          "maxMs": 66.7,
-          "meanMs": 24.019
+          "p95Ms": 83.3,
+          "maxMs": 100,
+          "meanMs": 27.777
         },
         "relativeToLegacy": {
-          "medianRatio": 0.504,
-          "p95Ratio": 0.637
+          "medianRatio": 0.424,
+          "p95Ratio": 0.394
+        }
+      },
+      "crop": {
+        "bytes": 1794204,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 49.639,
+          "p95Ms": 59.206,
+          "maxMs": 63.36,
+          "meanMs": 50.509
+        },
+        "pageRaf": {
+          "n": 91,
+          "medianMs": 16.7,
+          "p95Ms": 83.3,
+          "maxMs": 100.1,
+          "meanMs": 26.374
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.418,
+          "p95Ratio": 0.39
+        }
+      },
+      "cssfill": {
+        "bytes": 1481715,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 39.638,
+          "p95Ms": 48.626,
+          "maxMs": 49.136,
+          "meanMs": 40.294
+        },
+        "pageRaf": {
+          "n": 145,
+          "medianMs": 16.7,
+          "p95Ms": 16.7,
+          "maxMs": 16.8,
+          "meanMs": 16.666
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.334,
+          "p95Ratio": 0.321
+        }
+      },
+      "cssopacity": {
+        "bytes": 1481705,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 40.087,
+          "p95Ms": 44.797,
+          "maxMs": 56.877,
+          "meanMs": 40.541
+        },
+        "pageRaf": {
+          "n": 145,
+          "medianMs": 16.7,
+          "p95Ms": 16.7,
+          "maxMs": 16.8,
+          "meanMs": 16.666
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.338,
+          "p95Ratio": 0.295
+        }
+      },
+      "csscrop": {
+        "bytes": 1448755,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 41.413,
+          "p95Ms": 47.709,
+          "maxMs": 48.217,
+          "meanMs": 40.7
+        },
+        "pageRaf": {
+          "n": 145,
+          "medianMs": 16.7,
+          "p95Ms": 16.7,
+          "maxMs": 16.8,
+          "meanMs": 16.666
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.349,
+          "p95Ratio": 0.314
         }
       },
       "still": {
         "bytes": 1771643,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 49.718,
-          "p95Ms": 61.519,
-          "maxMs": 67.424,
-          "meanMs": 45.072
+          "medianMs": 33.264,
+          "p95Ms": 45.56,
+          "maxMs": 51.177,
+          "meanMs": 34.663
         }
       }
     }
@@ -562,6 +730,82 @@
       "pass": true
     },
     {
+      "key": "800@1",
+      "name": "crop",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 13539,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 13539,
+        "portraitMeanMaxChannelError": 12.152,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 13539,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 13539,
+        "portraitMeanMaxChannelError": 12.152,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 13539,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 13539,
+        "portraitMeanMaxChannelError": 12.152,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "motion": {
+        "changedPixels": 13539,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 13539,
+        "portraitMeanMaxChannelError": 12.152,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
       "key": "342@2",
       "name": "legacy",
       "rest": {
@@ -731,6 +975,82 @@
         "portraitPixelCount": 73884
       },
       "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 9869,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 9869,
+        "portraitMeanMaxChannelError": 12.159,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 9869,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 9869,
+        "portraitMeanMaxChannelError": 12.159,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 9869,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 9869,
+        "portraitMeanMaxChannelError": 12.159,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "rest": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "motion": {
+        "changedPixels": 9869,
+        "meanMaxChannelError": 5.013,
+        "portraitChangedPixels": 9869,
+        "portraitMeanMaxChannelError": 12.159,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
     }
   ],
   "imageChecks": [
@@ -738,10 +1058,10 @@
       "name": "legacy",
       "key": "800@1",
       "motion": {
-        "changedPixels": 3426,
-        "meanMaxChannelError": 1.914,
-        "portraitChangedPixels": 3426,
-        "portraitMeanMaxChannelError": 4.641,
+        "changedPixels": 3513,
+        "meanMaxChannelError": 1.961,
+        "portraitChangedPixels": 3513,
+        "portraitMeanMaxChannelError": 4.755,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -750,10 +1070,10 @@
       "name": "incumbent",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13687,
-        "meanMaxChannelError": 3.18,
-        "portraitChangedPixels": 13687,
-        "portraitMeanMaxChannelError": 7.708,
+        "changedPixels": 13506,
+        "meanMaxChannelError": 3.373,
+        "portraitChangedPixels": 13506,
+        "portraitMeanMaxChannelError": 8.177,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -762,10 +1082,10 @@
       "name": "maskpaint",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13543,
-        "meanMaxChannelError": 3.407,
-        "portraitChangedPixels": 13543,
-        "portraitMeanMaxChannelError": 8.259,
+        "changedPixels": 13669,
+        "meanMaxChannelError": 3.25,
+        "portraitChangedPixels": 13669,
+        "portraitMeanMaxChannelError": 7.879,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -774,10 +1094,10 @@
       "name": "paint",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13208,
-        "meanMaxChannelError": 2.973,
-        "portraitChangedPixels": 13208,
-        "portraitMeanMaxChannelError": 7.207,
+        "changedPixels": 13538,
+        "meanMaxChannelError": 3.185,
+        "portraitChangedPixels": 13538,
+        "portraitMeanMaxChannelError": 7.722,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -786,10 +1106,10 @@
       "name": "stroke",
       "key": "800@1",
       "motion": {
-        "changedPixels": 14741,
-        "meanMaxChannelError": 3.514,
-        "portraitChangedPixels": 14741,
-        "portraitMeanMaxChannelError": 8.518,
+        "changedPixels": 14520,
+        "meanMaxChannelError": 3.242,
+        "portraitChangedPixels": 14520,
+        "portraitMeanMaxChannelError": 7.86,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -798,10 +1118,10 @@
       "name": "runmask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13743,
-        "meanMaxChannelError": 3.255,
-        "portraitChangedPixels": 13743,
-        "portraitMeanMaxChannelError": 7.891,
+        "changedPixels": 13465,
+        "meanMaxChannelError": 3.495,
+        "portraitChangedPixels": 13465,
+        "portraitMeanMaxChannelError": 8.473,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -810,10 +1130,10 @@
       "name": "compactmask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13594,
-        "meanMaxChannelError": 3.221,
-        "portraitChangedPixels": 13594,
-        "portraitMeanMaxChannelError": 7.807,
+        "changedPixels": 13590,
+        "meanMaxChannelError": 3.485,
+        "portraitChangedPixels": 13590,
+        "portraitMeanMaxChannelError": 8.448,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -822,10 +1142,10 @@
       "name": "coarsemask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13642,
-        "meanMaxChannelError": 3.47,
-        "portraitChangedPixels": 13642,
-        "portraitMeanMaxChannelError": 8.412,
+        "changedPixels": 13847,
+        "meanMaxChannelError": 3.658,
+        "portraitChangedPixels": 13847,
+        "portraitMeanMaxChannelError": 8.868,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -834,10 +1154,58 @@
       "name": "clipmask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13648,
-        "meanMaxChannelError": 3.268,
-        "portraitChangedPixels": 13648,
-        "portraitMeanMaxChannelError": 7.922,
+        "changedPixels": 13603,
+        "meanMaxChannelError": 3.463,
+        "portraitChangedPixels": 13603,
+        "portraitMeanMaxChannelError": 8.395,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "crop",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 13606,
+        "meanMaxChannelError": 3.506,
+        "portraitChangedPixels": 13606,
+        "portraitMeanMaxChannelError": 8.5,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "cssfill",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 13892,
+        "meanMaxChannelError": 4.47,
+        "portraitChangedPixels": 13892,
+        "portraitMeanMaxChannelError": 10.837,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "cssopacity",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 13890,
+        "meanMaxChannelError": 4.407,
+        "portraitChangedPixels": 13890,
+        "portraitMeanMaxChannelError": 10.684,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "name": "csscrop",
+      "key": "800@1",
+      "motion": {
+        "changedPixels": 13790,
+        "meanMaxChannelError": 4.421,
+        "portraitChangedPixels": 13790,
+        "portraitMeanMaxChannelError": 10.717,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -846,10 +1214,10 @@
       "name": "legacy",
       "key": "342@2",
       "motion": {
-        "changedPixels": 2637,
-        "meanMaxChannelError": 1.963,
-        "portraitChangedPixels": 2637,
-        "portraitMeanMaxChannelError": 4.762,
+        "changedPixels": 2659,
+        "meanMaxChannelError": 2.023,
+        "portraitChangedPixels": 2659,
+        "portraitMeanMaxChannelError": 4.908,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -858,10 +1226,10 @@
       "name": "incumbent",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9970,
-        "meanMaxChannelError": 3.257,
-        "portraitChangedPixels": 9970,
-        "portraitMeanMaxChannelError": 7.901,
+        "changedPixels": 9957,
+        "meanMaxChannelError": 3.442,
+        "portraitChangedPixels": 9957,
+        "portraitMeanMaxChannelError": 8.349,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -870,10 +1238,10 @@
       "name": "maskpaint",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9790,
-        "meanMaxChannelError": 3.326,
-        "portraitChangedPixels": 9790,
-        "portraitMeanMaxChannelError": 8.067,
+        "changedPixels": 10023,
+        "meanMaxChannelError": 3.537,
+        "portraitChangedPixels": 10023,
+        "portraitMeanMaxChannelError": 8.579,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -882,10 +1250,10 @@
       "name": "paint",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9715,
-        "meanMaxChannelError": 2.962,
-        "portraitChangedPixels": 9715,
-        "portraitMeanMaxChannelError": 7.185,
+        "changedPixels": 9942,
+        "meanMaxChannelError": 3.298,
+        "portraitChangedPixels": 9942,
+        "portraitMeanMaxChannelError": 7.999,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -894,10 +1262,10 @@
       "name": "stroke",
       "key": "342@2",
       "motion": {
-        "changedPixels": 14398,
-        "meanMaxChannelError": 3.229,
-        "portraitChangedPixels": 14398,
-        "portraitMeanMaxChannelError": 7.833,
+        "changedPixels": 14867,
+        "meanMaxChannelError": 3.521,
+        "portraitChangedPixels": 14867,
+        "portraitMeanMaxChannelError": 8.541,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -906,10 +1274,10 @@
       "name": "runmask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9757,
-        "meanMaxChannelError": 3.361,
-        "portraitChangedPixels": 9757,
-        "portraitMeanMaxChannelError": 8.153,
+        "changedPixels": 9984,
+        "meanMaxChannelError": 3.59,
+        "portraitChangedPixels": 9984,
+        "portraitMeanMaxChannelError": 8.707,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -918,10 +1286,10 @@
       "name": "compactmask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9854,
-        "meanMaxChannelError": 3.335,
-        "portraitChangedPixels": 9854,
-        "portraitMeanMaxChannelError": 8.09,
+        "changedPixels": 9892,
+        "meanMaxChannelError": 3.428,
+        "portraitChangedPixels": 9892,
+        "portraitMeanMaxChannelError": 8.314,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -930,10 +1298,10 @@
       "name": "coarsemask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9939,
-        "meanMaxChannelError": 3.359,
-        "portraitChangedPixels": 9939,
-        "portraitMeanMaxChannelError": 8.147,
+        "changedPixels": 9979,
+        "meanMaxChannelError": 3.461,
+        "portraitChangedPixels": 9979,
+        "portraitMeanMaxChannelError": 8.395,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -942,10 +1310,58 @@
       "name": "clipmask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9907,
-        "meanMaxChannelError": 3.339,
-        "portraitChangedPixels": 9907,
-        "portraitMeanMaxChannelError": 8.098,
+        "changedPixels": 9994,
+        "meanMaxChannelError": 3.607,
+        "portraitChangedPixels": 9994,
+        "portraitMeanMaxChannelError": 8.748,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "crop",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 9957,
+        "meanMaxChannelError": 3.567,
+        "portraitChangedPixels": 9957,
+        "portraitMeanMaxChannelError": 8.653,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "cssfill",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 10056,
+        "meanMaxChannelError": 4.175,
+        "portraitChangedPixels": 10056,
+        "portraitMeanMaxChannelError": 10.126,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "cssopacity",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 10256,
+        "meanMaxChannelError": 4.167,
+        "portraitChangedPixels": 10256,
+        "portraitMeanMaxChannelError": 10.107,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "name": "csscrop",
+      "key": "342@2",
+      "motion": {
+        "changedPixels": 10226,
+        "meanMaxChannelError": 4.563,
+        "portraitChangedPixels": 10226,
+        "portraitMeanMaxChannelError": 11.067,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -967,8 +1383,216 @@
     },
     {
       "key": "800@1",
+      "name": "maskpaint",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "maskpaint",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
       "name": "paint",
       "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 2,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 2,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "paint",
+      "time": 19.833333333333332,
       "error": {
         "changedPixels": 0,
         "meanMaxChannelError": 0,
@@ -993,84 +1617,6 @@
     },
     {
       "key": "800@1",
-      "name": "runmask",
-      "time": 0,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 0,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "coarsemask",
-      "time": 0,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "clipmask",
-      "time": 0,
-      "error": {
-        "changedPixels": 4,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 4,
-        "portraitMeanMaxChannelError": 0.001,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 0.73,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 0.73,
-      "error": {
-        "changedPixels": 2,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 2,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
       "name": "stroke",
       "time": 0.73,
       "error": {
@@ -1084,6 +1630,110 @@
     },
     {
       "key": "800@1",
+      "name": "stroke",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 24609,
+        "meanMaxChannelError": 2.826,
+        "portraitChangedPixels": 24609,
+        "portraitMeanMaxChannelError": 6.851,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 25020,
+        "meanMaxChannelError": 2.859,
+        "portraitChangedPixels": 25020,
+        "portraitMeanMaxChannelError": 6.93,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 23560,
+        "meanMaxChannelError": 2.552,
+        "portraitChangedPixels": 23560,
+        "portraitMeanMaxChannelError": 6.186,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 25296,
+        "meanMaxChannelError": 3.162,
+        "portraitChangedPixels": 25296,
+        "portraitMeanMaxChannelError": 7.664,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 24826,
+        "meanMaxChannelError": 2.758,
+        "portraitChangedPixels": 24826,
+        "portraitMeanMaxChannelError": 6.685,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 25418,
+        "meanMaxChannelError": 2.875,
+        "portraitChangedPixels": 25418,
+        "portraitMeanMaxChannelError": 6.97,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "stroke",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 28322,
+        "meanMaxChannelError": 6.573,
+        "portraitChangedPixels": 28322,
+        "portraitMeanMaxChannelError": 15.933,
+        "portraitPixelCount": 100980
+      },
+      "pass": false
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
       "name": "runmask",
       "time": 0.73,
       "error": {
@@ -1097,8 +1747,216 @@
     },
     {
       "key": "800@1",
+      "name": "runmask",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "runmask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
       "name": "compactmask",
       "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "compactmask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "coarsemask",
+      "time": 0,
       "error": {
         "changedPixels": 0,
         "meanMaxChannelError": 0,
@@ -1123,84 +1981,6 @@
     },
     {
       "key": "800@1",
-      "name": "clipmask",
-      "time": 0.73,
-      "error": {
-        "changedPixels": 2,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 2,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "stroke",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 24609,
-        "meanMaxChannelError": 2.826,
-        "portraitChangedPixels": 24609,
-        "portraitMeanMaxChannelError": 6.851,
-        "portraitPixelCount": 100980
-      },
-      "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "runmask",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
       "name": "coarsemask",
       "time": 2.5,
       "error": {
@@ -1211,84 +1991,6 @@
         "portraitPixelCount": 100980
       },
       "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "clipmask",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 3,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 3,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "stroke",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 25020,
-        "meanMaxChannelError": 2.859,
-        "portraitChangedPixels": 25020,
-        "portraitMeanMaxChannelError": 6.93,
-        "portraitPixelCount": 100980
-      },
-      "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "runmask",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
     },
     {
       "key": "800@1",
@@ -1305,84 +2007,6 @@
     },
     {
       "key": "800@1",
-      "name": "clipmask",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 3,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 3,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "stroke",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 23560,
-        "meanMaxChannelError": 2.552,
-        "portraitChangedPixels": 23560,
-        "portraitMeanMaxChannelError": 6.186,
-        "portraitPixelCount": 100980
-      },
-      "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "runmask",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
       "name": "coarsemask",
       "time": 8.9,
       "error": {
@@ -1393,84 +2017,6 @@
         "portraitPixelCount": 100980
       },
       "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "clipmask",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 1,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 1,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "stroke",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 25296,
-        "meanMaxChannelError": 3.162,
-        "portraitChangedPixels": 25296,
-        "portraitMeanMaxChannelError": 7.664,
-        "portraitPixelCount": 100980
-      },
-      "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "runmask",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
     },
     {
       "key": "800@1",
@@ -1487,84 +2033,6 @@
     },
     {
       "key": "800@1",
-      "name": "clipmask",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 2,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 2,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "stroke",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 24826,
-        "meanMaxChannelError": 2.758,
-        "portraitChangedPixels": 24826,
-        "portraitMeanMaxChannelError": 6.685,
-        "portraitPixelCount": 100980
-      },
-      "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "runmask",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
       "name": "coarsemask",
       "time": 13.2,
       "error": {
@@ -1575,84 +2043,6 @@
         "portraitPixelCount": 100980
       },
       "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "clipmask",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 1,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 1,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "maskpaint",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "paint",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "stroke",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 25418,
-        "meanMaxChannelError": 2.875,
-        "portraitChangedPixels": 25418,
-        "portraitMeanMaxChannelError": 6.97,
-        "portraitPixelCount": 100980
-      },
-      "pass": false
-    },
-    {
-      "key": "800@1",
-      "name": "runmask",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
-    },
-    {
-      "key": "800@1",
-      "name": "compactmask",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 100980
-      },
-      "pass": true
     },
     {
       "key": "800@1",
@@ -1669,12 +2059,597 @@
     },
     {
       "key": "800@1",
+      "name": "coarsemask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 0,
+      "error": {
+        "changedPixels": 4,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 4,
+        "portraitMeanMaxChannelError": 0.001,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 2,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 2,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 3,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 3,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 3,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 3,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 1,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 1,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 2,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 2,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 1,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 1,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
       "name": "clipmask",
       "time": 18.7,
       "error": {
         "changedPixels": 2,
         "meanMaxChannelError": 0,
         "portraitChangedPixels": 2,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "clipmask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 4,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 4,
+        "portraitMeanMaxChannelError": 0.001,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "crop",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssfill",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "cssopacity",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "800@1",
+      "name": "csscrop",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
         "portraitMeanMaxChannelError": 0,
         "portraitPixelCount": 100980
       },
@@ -1695,8 +2670,216 @@
     },
     {
       "key": "342@2",
+      "name": "maskpaint",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "maskpaint",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
       "name": "paint",
       "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "paint",
+      "time": 19.833333333333332,
       "error": {
         "changedPixels": 0,
         "meanMaxChannelError": 0,
@@ -1721,84 +2904,6 @@
     },
     {
       "key": "342@2",
-      "name": "runmask",
-      "time": 0,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 0,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "coarsemask",
-      "time": 0,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "clipmask",
-      "time": 0,
-      "error": {
-        "changedPixels": 1,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 1,
-        "portraitMeanMaxChannelError": 0.001,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 0.73,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 0.73,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
       "name": "stroke",
       "time": 0.73,
       "error": {
@@ -1812,6 +2917,110 @@
     },
     {
       "key": "342@2",
+      "name": "stroke",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 27656,
+        "meanMaxChannelError": 2.603,
+        "portraitChangedPixels": 27656,
+        "portraitMeanMaxChannelError": 6.31,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 27890,
+        "meanMaxChannelError": 2.663,
+        "portraitChangedPixels": 27890,
+        "portraitMeanMaxChannelError": 6.454,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 27278,
+        "meanMaxChannelError": 2.494,
+        "portraitChangedPixels": 27278,
+        "portraitMeanMaxChannelError": 6.044,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 27815,
+        "meanMaxChannelError": 2.625,
+        "portraitChangedPixels": 27815,
+        "portraitMeanMaxChannelError": 6.364,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 27778,
+        "meanMaxChannelError": 2.498,
+        "portraitChangedPixels": 27778,
+        "portraitMeanMaxChannelError": 6.054,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 28734,
+        "meanMaxChannelError": 2.732,
+        "portraitChangedPixels": 28734,
+        "portraitMeanMaxChannelError": 6.624,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "stroke",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 30609,
+        "meanMaxChannelError": 4.94,
+        "portraitChangedPixels": 30609,
+        "portraitMeanMaxChannelError": 11.977,
+        "portraitPixelCount": 73884
+      },
+      "pass": false
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
       "name": "runmask",
       "time": 0.73,
       "error": {
@@ -1825,8 +3034,216 @@
     },
     {
       "key": "342@2",
+      "name": "runmask",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "runmask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
       "name": "compactmask",
       "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "compactmask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "coarsemask",
+      "time": 0,
       "error": {
         "changedPixels": 0,
         "meanMaxChannelError": 0,
@@ -1851,84 +3268,6 @@
     },
     {
       "key": "342@2",
-      "name": "clipmask",
-      "time": 0.73,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "stroke",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 27656,
-        "meanMaxChannelError": 2.603,
-        "portraitChangedPixels": 27656,
-        "portraitMeanMaxChannelError": 6.31,
-        "portraitPixelCount": 73884
-      },
-      "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "runmask",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
       "name": "coarsemask",
       "time": 2.5,
       "error": {
@@ -1939,84 +3278,6 @@
         "portraitPixelCount": 73884
       },
       "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "clipmask",
-      "time": 2.5,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "stroke",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 27890,
-        "meanMaxChannelError": 2.663,
-        "portraitChangedPixels": 27890,
-        "portraitMeanMaxChannelError": 6.454,
-        "portraitPixelCount": 73884
-      },
-      "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "runmask",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
     },
     {
       "key": "342@2",
@@ -2033,84 +3294,6 @@
     },
     {
       "key": "342@2",
-      "name": "clipmask",
-      "time": 5.1,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "stroke",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 27278,
-        "meanMaxChannelError": 2.494,
-        "portraitChangedPixels": 27278,
-        "portraitMeanMaxChannelError": 6.044,
-        "portraitPixelCount": 73884
-      },
-      "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "runmask",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
       "name": "coarsemask",
       "time": 8.9,
       "error": {
@@ -2121,84 +3304,6 @@
         "portraitPixelCount": 73884
       },
       "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "clipmask",
-      "time": 8.9,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "stroke",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 27815,
-        "meanMaxChannelError": 2.625,
-        "portraitChangedPixels": 27815,
-        "portraitMeanMaxChannelError": 6.364,
-        "portraitPixelCount": 73884
-      },
-      "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "runmask",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
     },
     {
       "key": "342@2",
@@ -2215,84 +3320,6 @@
     },
     {
       "key": "342@2",
-      "name": "clipmask",
-      "time": 9.916666666666666,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "stroke",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 27778,
-        "meanMaxChannelError": 2.498,
-        "portraitChangedPixels": 27778,
-        "portraitMeanMaxChannelError": 6.054,
-        "portraitPixelCount": 73884
-      },
-      "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "runmask",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
       "name": "coarsemask",
       "time": 13.2,
       "error": {
@@ -2303,84 +3330,6 @@
         "portraitPixelCount": 73884
       },
       "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "clipmask",
-      "time": 13.2,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "maskpaint",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "paint",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "stroke",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 28734,
-        "meanMaxChannelError": 2.732,
-        "portraitChangedPixels": 28734,
-        "portraitMeanMaxChannelError": 6.624,
-        "portraitPixelCount": 73884
-      },
-      "pass": false
-    },
-    {
-      "key": "342@2",
-      "name": "runmask",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
-    },
-    {
-      "key": "342@2",
-      "name": "compactmask",
-      "time": 18.7,
-      "error": {
-        "changedPixels": 0,
-        "meanMaxChannelError": 0,
-        "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
-        "portraitPixelCount": 73884
-      },
-      "pass": true
     },
     {
       "key": "342@2",
@@ -2397,8 +3346,621 @@
     },
     {
       "key": "342@2",
+      "name": "coarsemask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 0,
+      "error": {
+        "changedPixels": 1,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 1,
+        "portraitMeanMaxChannelError": 0.001,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
       "name": "clipmask",
       "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "clipmask",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 1,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 1,
+        "portraitMeanMaxChannelError": 0.001,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "crop",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssfill",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "cssopacity",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 0,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 0.73,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 2.5,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 5.1,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 8.9,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 9.916666666666666,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 13.2,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 18.7,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "name": "csscrop",
+      "time": 19.833333333333332,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 73884
+      },
+      "pass": true
+    }
+  ],
+  "staticChecks": [
+    {
+      "key": "800@1",
+      "sourceBytes": 1771643,
+      "servedBytes": 944181,
+      "error": {
+        "changedPixels": 0,
+        "meanMaxChannelError": 0,
+        "portraitChangedPixels": 0,
+        "portraitMeanMaxChannelError": 0,
+        "portraitPixelCount": 100980
+      },
+      "pass": true
+    },
+    {
+      "key": "342@2",
+      "sourceBytes": 1771643,
+      "servedBytes": 944181,
       "error": {
         "changedPixels": 0,
         "meanMaxChannelError": 0,
@@ -2412,48 +3974,72 @@
   "reducedMotionVerified": true,
   "candidateScores": [
     {
+      "name": "cssfill",
+      "valid": true,
+      "relativeScore": 0.322,
+      "relativeToIncumbent": 0.725
+    },
+    {
+      "name": "csscrop",
+      "valid": true,
+      "relativeScore": 0.325,
+      "relativeToIncumbent": 0.732
+    },
+    {
+      "name": "cssopacity",
+      "valid": true,
+      "relativeScore": 0.339,
+      "relativeToIncumbent": 0.763
+    },
+    {
       "name": "coarsemask",
       "valid": false,
-      "relativeScore": 0.493,
-      "relativeToIncumbent": 0.888
+      "relativeScore": 0.408,
+      "relativeToIncumbent": 0.917
     },
     {
-      "name": "runmask",
+      "name": "crop",
       "valid": true,
-      "relativeScore": 0.556,
-      "relativeToIncumbent": 1.002
-    },
-    {
-      "name": "compactmask",
-      "valid": true,
-      "relativeScore": 0.561,
-      "relativeToIncumbent": 1.01
-    },
-    {
-      "name": "clipmask",
-      "valid": true,
-      "relativeScore": 0.577,
-      "relativeToIncumbent": 1.039
+      "relativeScore": 0.436,
+      "relativeToIncumbent": 0.982
     },
     {
       "name": "maskpaint",
       "valid": true,
-      "relativeScore": 0.605,
-      "relativeToIncumbent": 1.09
+      "relativeScore": 0.438,
+      "relativeToIncumbent": 0.986
+    },
+    {
+      "name": "runmask",
+      "valid": true,
+      "relativeScore": 0.439,
+      "relativeToIncumbent": 0.988
+    },
+    {
+      "name": "clipmask",
+      "valid": true,
+      "relativeScore": 0.461,
+      "relativeToIncumbent": 1.037
+    },
+    {
+      "name": "compactmask",
+      "valid": true,
+      "relativeScore": 0.464,
+      "relativeToIncumbent": 1.045
     },
     {
       "name": "paint",
       "valid": true,
-      "relativeScore": 0.672,
-      "relativeToIncumbent": 1.211
+      "relativeScore": 0.495,
+      "relativeToIncumbent": 1.114
     },
     {
       "name": "stroke",
       "valid": false,
-      "relativeScore": 0.738,
-      "relativeToIncumbent": 1.33
+      "relativeScore": 0.685,
+      "relativeToIncumbent": 1.542
     }
   ],
-  "selectedRenderer": "maskpaint",
-  "retainedIncumbent": true
+  "selectedRenderer": "cssfill",
+  "retainedIncumbent": false
 }

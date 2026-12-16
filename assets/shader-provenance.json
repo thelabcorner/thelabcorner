@@ -1,6 +1,6 @@
 {
   "mode": "GPU-sampled performance renderer",
-  "renderer": "maskpaint",
+  "renderer": "cssfill",
   "sourceCells": 18594,
   "originalSites": 1536,
   "additionalHairSites": 7142,
@@ -22,10 +22,13 @@
   "widthQuantum": 0,
   "meanWidthErrorSourcePx": 0,
   "maxWidthErrorSourcePx": 0,
-  "bytes": 1827164,
+  "bytes": 1481715,
   "gpuVerified": true,
   "reference": "assets/profile-shader-reference.svg",
   "animatedMaskPaths": 485,
+  "maskRectangles": 8678,
+  "keyframeCount": 115915,
+  "maxTemporalError": 0,
   "staticColorPaths": 13,
   "appearance": "source-exact rect geometry; area-equivalent opacity modulation",
   "limits": [
@@ -39,9 +42,18 @@
   "gpuRenderer": "WebKit WebGL",
   "scope": "Actual WebGL2 dense/sparse field equivalence at 120 zero-cursor timestamps; not GPU-independent raster equivalence. Hair extension uses amplified field.",
   "structuralVerification": true,
-  "measuredFrameTime": true,
+  "measuredFrameTime": false,
+  "encoding": {
+    "tracks": 485,
+    "constant": 1,
+    "forwardSamples": 120,
+    "serializedReverseSamples": 0,
+    "property": "fill-opacity"
+  },
+  "measuredSeekCaptureLatency": true,
   "benchmarkFile": "assets/ncm-performance.json",
-  "selectedRenderer": "maskpaint",
-  "relativeSeekCaptureScore": 0.563,
-  "rendererSelection": "Fastest quality-qualified candidate by weighted geometric mean of paired median/p95 seek+capture latency across desktop and mobile."
+  "selectedRenderer": "cssfill",
+  "relativeSeekCaptureScore": 0.322,
+  "relativeToIncumbent": 0.725,
+  "rendererSelection": "Incumbent retained unless a quality-qualified challenger improves weighted paired median/p95 seek+capture latency by at least 5% across desktop and mobile."
 }
