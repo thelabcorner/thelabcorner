@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "github": {
+    "asOf": "2026-12-15",
+    "publicRepos": 72,
+    "originalRepos": 62,
+    "stars": 22,
+    "forks": 2,
+    "recent": 33,
+    "languages": [
+      {
+        "name": "TypeScript",
+        "count": 20
+      },
+      {
+        "name": "JavaScript",
+        "count": 18
+      },
+      {
+        "name": "HTML",
+        "count": 5
+      },
+      {
+        "name": "Python",
+        "count": 4
+      },
+      {
+        "name": "C",
+        "count": 3
+      }
+    ]
+  },
+  "waka": {
+    "archivedAt": "2026-11-01",
+    "source": "output@9c5b0564375b51e582294a05fb2b8ac1bc24c537:images/wakatime_weekly_language_stats.svg",
+    "languages": [
+      {
+        "name": "TypeScript",
+        "seconds": 15540
+      },
+      {
+        "name": "Markdown",
+        "seconds": 9360
+      },
+      {
+        "name": "JavaScript",
+        "seconds": 2280
+      },
+      {
+        "name": "JSON",
+        "seconds": 540
+      },
+      {
+        "name": "Other",
+        "seconds": 480
+      }
+    ]
+  }
+}

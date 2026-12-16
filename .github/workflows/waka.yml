@@ -1,23 +1,53 @@
-name: Wakatime Charts
-
-permissions:
-  contents: write
-
+name: Refresh profile analytics
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
-
-jobs:
-  update-charts:
-    name: Update wakatime stats charts
-    runs-on: [self-hosted, personal-pool, homelab]
-    if: github.repository == 'thelabcorner/thelabcorner'
-    steps:
-      - uses: dvjn/wakatime-charts@master
-        with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          BRANCH_NAME: output
+    - cron: '43 10 * * *'
+  push:
+    branches: ['main']
+    paths:
+      - 'tools/collect-profile-stats.mjs'
+      - 'tools/build-profile-stats.mjs'
+      - 'tools/verify-profile-stats.mjs'
+      - '.github/workflows/waka.yml'
+permissions:
+  contents: write
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: profile-analytics-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'thelabcorner/thelabcorner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm install --no-save --package-lock=false --ignore-scripts @fontsource/inter@5.3.2 playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Refresh aggregate statistics
+        env:
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/collect-profile-stats.mjs
+      - run: node tools/build-profile-stats.mjs
+      - run: node tools/verify-profile-stats.mjs
+      - name: Publish verified analytics
+        run: |
+          git add -- assets/stats
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh public profile analytics'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+          done
+          exit 1
