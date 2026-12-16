@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {chromium} from 'playwright';
 import {compile} from './build-ncm-hero.mjs';
 import {compilePerformance} from './build-ncm-performance.mjs';
+import {cssAlternate,cropAndMinify,stripHiddenStill} from './optimize-ncm-encoding.mjs';
 const root=resolve(import.meta.dirname,'..');
 const shader=readFileSync(resolve(root,'tools/ncm-wave.frag'),'utf8');
 const still=readFileSync(resolve(root,'assets/profile-still.svg'),'utf8');
@@ -50,12 +51,24 @@ const preview=resolve(root,'.preview');mkdirSync(preview,{recursive:true});
 writeFileSync(resolve(root,'assets/profile-shader-reference.svg'),reference.svg);
 writeFileSync(resolve(root,'assets/shader-reference-provenance.json'),JSON.stringify({...reference.report,...proof},null,2)+'\n');
 const candidates={};
+const publishCandidate=(mode,r,provenance)=>{
+ if(Buffer.byteLength(r.svg)>2500000)throw Error("Performance hero exceeds size budget: "+mode);
+ writeFileSync(resolve(preview,"ncm-"+mode+".svg"),r.svg);
+ writeFileSync(resolve(preview,"ncm-"+mode+".json"),JSON.stringify(provenance,null,2)+"\n");
+ candidates[mode]=provenance;
+};
 for(const mode of ['maskpaint','paint','stroke','runmask','compactmask','coarsemask','clipmask']){
  const r=compilePerformance(still,sites,{sampler,mode});
  if(r.svg.length>2500000)throw Error('Performance hero exceeds size budget: '+mode);
  const provenance={...r.report,...proof,structuralVerification:true,measuredFrameTime:false};
- writeFileSync(resolve(preview,'ncm-'+mode+'.svg'),r.svg);
- writeFileSync(resolve(preview,'ncm-'+mode+'.json'),JSON.stringify(provenance,null,2)+'\n');
- candidates[mode]=provenance;
+ publishCandidate(mode,r,provenance);
+ if(mode==='maskpaint'){
+  const crop=cropAndMinify(r.svg);
+  for(const [name,encoded] of Object.entries({crop,cssfill:cssAlternate(r.svg),cssopacity:cssAlternate(r.svg,{property:'opacity'}),csscrop:cssAlternate(crop.svg)})){
+   publishCandidate(name,encoded,{...provenance,renderer:name,bytes:Buffer.byteLength(encoded.svg),encoding:encoded.report,...(name==='csscrop'?{viewportCulling:crop.report}:{})});
+  }
+ }
 }
-console.log(JSON.stringify({reference:reference.report,candidates,...proof},null,2));
+const staticAsset=stripHiddenStill(still);
+writeFileSync(resolve(root,'assets/profile-static.svg'),staticAsset.svg);
+console.log(JSON.stringify({reference:reference.report,candidates,staticAsset:staticAsset.report,...proof},null,2));

@@ -9,6 +9,9 @@ on:
       - 'tools/build-ncm-hero.mjs'
       - 'tools/build-ncm-performance.mjs'
       - 'tools/test-ncm-performance.mjs'
+      - 'tools/optimize-ncm-encoding.mjs'
+      - 'tools/test-ncm-encoding.mjs'
+      - 'assets/profile-still.svg'
       - 'tools/benchmark-ncm.mjs'
       - 'tools/verify-ncm-image.mjs'
       - '.github/workflows/profile-ncm.yml'
@@ -21,7 +24,7 @@ jobs:
   compile:
     if: github.repository == 'thelabcorner/thelabcorner'
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +36,7 @@ jobs:
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1 pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
       - run: git show 3149d32f893482f502b137211f25435a3bc73ac4:assets/profile.svg > "$RUNNER_TEMP/ncm-before.svg"
-      - run: node --test tools/test-ncm-performance.mjs
+      - run: node --test tools/test-ncm-performance.mjs tools/test-ncm-encoding.mjs
       - run: node tools/capture-ncm-webgl.mjs
       - run: node tools/benchmark-ncm.mjs "$RUNNER_TEMP/ncm-before.svg"
       - run: node tools/verify-ncm-image.mjs
@@ -51,7 +54,7 @@ jobs:
         run: cp .preview/ncm-performance.json assets/ncm-performance.json
       - name: Publish verified headshot
         run: |
-          git add -- assets/profile.svg assets/shader-provenance.json assets/profile-shader-reference.svg assets/shader-reference-provenance.json assets/ncm-performance.json
+          git add -- assets/profile.svg assets/profile-static.svg assets/shader-provenance.json assets/profile-shader-reference.svg assets/shader-reference-provenance.json assets/ncm-performance.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

@@ -8,7 +8,7 @@ import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 const root=resolve(import.meta.dirname,'..'),preview=resolve(root,'.preview');
 const baseline=process.argv[2];if(!baseline)throw Error('Usage: node tools/benchmark-ncm.mjs <previous.svg>');
-const candidates=['maskpaint','paint','stroke','runmask','compactmask','coarsemask','clipmask'];const assets={legacy:readFileSync(baseline),incumbent:readFileSync(resolve(root,'assets/profile.svg')),...Object.fromEntries(candidates.map(n=>[n,readFileSync(resolve(preview,'ncm-'+n+'.svg'))])),still:readFileSync(resolve(root,'assets/profile-still.svg'))};
+const candidates=['maskpaint','paint','stroke','runmask','compactmask','coarsemask','clipmask','crop','cssfill','cssopacity','csscrop'];const assets={legacy:readFileSync(baseline),incumbent:readFileSync(resolve(root,'assets/profile.svg')),...Object.fromEntries(candidates.map(n=>[n,readFileSync(resolve(preview,'ncm-'+n+'.svg'))])),still:readFileSync(resolve(root,'assets/profile-still.svg')),slimstill:readFileSync(resolve(root,'assets/profile-static.svg'))};
 const server=createServer((req,res)=>{
  const u=new URL(req.url,'http://127.0.0.1'),parts=u.pathname.split('/').filter(Boolean),name=parts[1],asset=assets[name];
  if(!asset){res.statusCode=404;return res.end();}
@@ -18,7 +18,7 @@ const server=createServer((req,res)=>{
  const width=Number(u.searchParams.get('w'))||800;
  const css='<style>html,body{margin:0;background:#0d1117;overflow:hidden}img,svg{display:block;width:'+width+'px;height:auto}</style>';
  if(parts[0]==='inline')return res.end('<!doctype html>'+css+asset.toString('utf8'));
- if(parts[0]==='image')return res.end('<!doctype html>'+css+'<picture><source media="(prefers-reduced-motion: reduce)" srcset="/svg/still"><img src="/svg/'+name+'" alt="profile"></picture>');
+ if(parts[0]==='image')return res.end('<!doctype html>'+css+'<picture><source media="(prefers-reduced-motion: reduce)" srcset="/svg/slimstill"><img src="/svg/'+name+'" alt="profile"></picture>');
  res.statusCode=404;res.end();
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -35,43 +35,62 @@ function diff(a,b){
 }
 async function pageFor(width,dpr){return browser.newPage({viewport:{width,height:Math.ceil(width*420/1100)},deviceScaleFactor:dpr,reducedMotion:'no-preference'});}
 async function seek(page,t){
- await page.evaluate(t=>{const svg=document.querySelector('svg');svg.setCurrentTime(t);},t);
+ await page.evaluate(t=>{const svg=document.querySelector('svg');svg.setCurrentTime(t);for(const a of document.getAnimations())a.currentTime=t*1000;},t);
  return page.screenshot({animations:'allow'});
 }
-const result={method:'Controlled inline SVG seeks with PNG screenshot capture; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.',browser:browser.version(),variants:{},geometryChecks:[],imageChecks:[],incumbentFidelity:[]};
+const result={method:'Single-active-document controlled SVG/CSS seeks with PNG screenshot capture, three balanced-order rounds; image-context motion and rAF responsiveness separately measured. Timings are not pure renderer FPS.',browser:browser.version(),variants:{},geometryChecks:[],imageChecks:[],incumbentFidelity:[],staticChecks:[]};
 try{
  for(const config of [{width:800,dpr:1},{width:342,dpr:2}]){
   const key=config.width+'@'+config.dpr;
-  const names=['legacy','incumbent',...candidates,'still'],pages={};
-  try{
-   for(const name of names){const p=pages[name]=await pageFor(config.width,config.dpr);await p.goto(url+'/inline/'+name+'?w='+config.width);await p.evaluate(()=>{const svg=document.querySelector('svg');svg.pauseAnimations();svg.setCurrentTime(0);});}
-   const staticZero=await seek(pages.still,0);
-   for(const name of names.filter(x=>x!=='still')){
-    const zero=await seek(pages[name],0),later=await seek(pages[name],2.5),motion=diff(zero,later),rest=diff(staticZero,zero);
-    const pass=motion.portraitChangedPixels>=25&&(name==='legacy'||name==='incumbent'||rest.portraitMeanMaxChannelError<=8);
-    result.geometryChecks.push({key,name,rest,motion,pass});
-    mkdirSync(preview,{recursive:true});writeFileSync(resolve(preview,'ncm-'+name+'-'+key+'-rest.png'),zero);writeFileSync(resolve(preview,'ncm-'+name+'-'+key+'-motion.png'),later);
-    if((name==='legacy'||name==='incumbent')&&!pass)throw Error('Invalid baseline motion at '+key+': '+name);
-   }
-   // Compare all challenger phases to the actual incumbent animation, not
-   // merely to a still image. Include the turnaround and reverse traversal.
-   for(const t of [0,.73,2.5,5.1,8.9,119/12,13.2,18.7]){
-    const anchor=await seek(pages.incumbent,t);
-    for(const name of candidates){
-     const error=diff(anchor,await seek(pages[name],t));
-     const pass=error.portraitMeanMaxChannelError<=1.5&&error.portraitChangedPixels/error.portraitPixelCount<=.15;
-     result.incumbentFidelity.push({key,name,time:t,error,pass});
+  const names=['legacy','incumbent',...candidates,'still'];
+   const p=await pageFor(config.width,config.dpr);
+   const load=async name=>{
+    await p.goto(url+'/inline/'+name+'?w='+config.width);
+    await p.evaluate(async()=>{
+     const svg=document.querySelector('svg');svg.pauseAnimations();
+     const a=document.getAnimations();for(const x of a)x.pause();
+     await Promise.all(a.map(x=>x.ready));for(const x of a)x.currentTime=0;
+     svg.setCurrentTime(0);
+    });
+   };
+   try{
+    await load('still');const staticZero=await seek(p,0);
+    await load('slimstill');const reduced=await seek(p,0),error=diff(staticZero,reduced);
+    // Compare the complete decoded screenshot, not just the thresholded count.
+    const pass=PNG.sync.read(staticZero).data.equals(PNG.sync.read(reduced).data);
+    result.staticChecks.push({key,sourceBytes:assets.still.length,servedBytes:assets.slimstill.length,error,pass});
+    if(!pass)throw Error('Static fallback changed pixels at '+key);
+    const phases=[0,.73,2.5,5.1,8.9,119/12,13.2,18.7,238/12];
+    await load('incumbent');const anchors=[];
+    for(const t of phases)anchors.push(await seek(p,t));
+ for(const name of names.filter(x=>x!=='still')){
+     await load(name);
+     const zero=await seek(p,0),later=await seek(p,2.5),motion=diff(zero,later),rest=diff(staticZero,zero);
+     const pass=motion.portraitChangedPixels>=25&&(name==='legacy'||name==='incumbent'||rest.portraitMeanMaxChannelError<=8);
+     result.geometryChecks.push({key,name,rest,motion,pass});
+     mkdirSync(preview,{recursive:true});writeFileSync(resolve(preview,'ncm-'+name+'-'+key+'-rest.png'),zero);writeFileSync(resolve(preview,'ncm-'+name+'-'+key+'-motion.png'),later);
+     if((name==='legacy'||name==='incumbent')&&!pass)throw Error('Invalid baseline motion at '+key+': '+name);
+     if(candidates.includes(name))for(let i=0;i<phases.length;i++){
+      const t=phases[i],error=diff(anchors[i],await seek(p,t));
+      const pass=error.portraitMeanMaxChannelError<=1.5&&error.portraitChangedPixels/error.portraitPixelCount<=.15;
+      result.incumbentFidelity.push({key,name,time:t,error,pass});
+     }
     }
-   }
-   // Interleave variants and reverse ordering on the second round to reduce drift.
-   const times=[.32,.73,1.11,1.8,2.4,3.2,4.1,5.1,6.0,7.2,8.1,9.1];
-   const timings=Object.fromEntries(names.map(x=>[x,[]]));
-   for(let roundIndex=0;roundIndex<2;roundIndex++)for(const t of times)for(const name of (roundIndex?names.slice().reverse():names)){
-    const begin=performance.now();await seek(pages[name],t);timings[name].push(performance.now()-begin);
-   }
-   result.variants[key]=Object.fromEntries(names.map(name=>[name,{bytes:assets[name].length,seekAndCapture:stats(timings[name])}]));
-  }finally{await Promise.all(Object.values(pages).map(p=>p.close()));}
-  for(const name of ['legacy','incumbent',...candidates]){
+    // Avoid background-tab throttling, tab-switch overhead and concurrent
+    // renderer memory pressure: only one live document during timing.
+    // Three balanced-order rounds, with a non-timed warmup after navigation.
+    const times=[.41,1.32,2.14,4.31,6.52,8.03,10.23,16.63];
+    const timings=Object.fromEntries(names.map(x=>[x,[]]));
+    for(let ri=0;ri<3;ri++){
+     const order=ri===0?names:ri===1?names.slice().reverse():[...names.slice(Math.floor(names.length/2)),...names.slice(0,Math.floor(names.length/2))];
+  for(const name of order){
+      await load(name);await seek(p,.11);
+      for(const t of times){const begin=performance.now();await seek(p,t);timings[name].push(performance.now()-begin);}
+     }
+    }
+    result.variants[key]=Object.fromEntries(names.map(name=>[name,{bytes:assets[name].length,seekAndCapture:stats(timings[name])}]));
+   }finally{await p.close();}
+for(const name of ['legacy','incumbent',...candidates]){
    const p=await pageFor(config.width,config.dpr);
    try{
     await p.goto(url+'/image/'+name+'?w='+config.width);const img=p.locator('img');await img.evaluate(e=>e.decode());
@@ -100,7 +119,7 @@ try{
  }
  scores.sort((a,b)=>a.relativeScore-b.relativeScore);
  const incumbent={name:'incumbent',valid:true,relativeScore:1,relativeToIncumbent:1};
- const challenger=scores.find(x=>x.valid&&x.relativeToIncumbent<=.95);
+ const challenger=scores.find(x=>x.valid&&x.relativeToIncumbent<=.95&&Object.values(result.variants).every(v=>v[x.name].seekAndCapture.medianMs<=1.05*v.incumbent.seekAndCapture.medianMs&&v[x.name].seekAndCapture.p95Ms<=1.10*v.incumbent.seekAndCapture.p95Ms));
  const winner=challenger||incumbent;
  result.candidateScores=scores;result.selectedRenderer=winner.name==='incumbent'?JSON.parse(readFileSync(resolve(root,'assets/shader-provenance.json'),'utf8')).renderer:winner.name;result.retainedIncumbent=winner.name==='incumbent';
  mkdirSync(preview,{recursive:true});writeFileSync(resolve(preview,'ncm-performance.json'),JSON.stringify(result,null,2)+'\n');

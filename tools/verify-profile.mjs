@@ -8,7 +8,7 @@ const {chromium}=require('playwright-core'),{PNG}=require('pngjs');
 const chrome=['C:/Program Files/Google/Chrome/Application/chrome.exe','C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'].find(existsSync);
 const browser=await chromium.launch({executablePath:chrome,headless:true});
 const out=resolve(root,'.preview');mkdirSync(out,{recursive:true});
-const html='<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;padding:24px;background:#0d1117}img{display:block;width:100%;max-width:800px;margin:auto}</style></head><body><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-still.svg"><img src="../assets/profile.svg" alt="jackson cummings"></picture></body></html>';
+const html='<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;padding:24px;background:#0d1117}img{display:block;width:100%;max-width:800px;margin:auto}</style></head><body><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-static.svg"><img src="../assets/profile.svg" alt="jackson cummings"></picture></body></html>';
 writeFileSync(resolve(out,'index.html'),html);
 const url=pathToFileURL(resolve(out,'index.html')).href;
 function diff(a,b){const A=PNG.sync.read(a),B=PNG.sync.read(b);let changed=0,mae=0;for(let i=0;i<A.data.length;i+=4){const d=Math.max(...[0,1,2].map(k=>Math.abs(A.data[i+k]-B.data[i+k])));if(d>1)changed++;mae+=d;}return{changedPixels:changed,meanMaxChannelDifference:mae/(A.width*A.height),width:A.width,height:A.height};}

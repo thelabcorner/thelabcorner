@@ -1,4 +1,4 @@
-<p align="center"><a href="https://thedabcorner.site"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.svg"><img src="assets/profile.svg" alt="jackson cummings — software · science · design" width="100%"></picture></a></p>
+<p align="center"><a href="https://thedabcorner.site"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-static.svg"><img src="assets/profile.svg" alt="jackson cummings — software · science · design" width="100%"></picture></a></p>
 
 <p align="center"><a href="https://github.com/thelabcorner/openfork"><picture><source media="(max-width: 600px)" srcset="assets/projects/openfork-mobile.svg"><img src="assets/projects/openfork.svg" alt="openfork — ai development environment" width="100%"></picture></a></p>
 

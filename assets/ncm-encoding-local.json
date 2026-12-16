@@ -1,0 +1,1923 @@
+{
+  "browser": "141.0.7390.37",
+  "platform": "win32",
+  "configs": {
+    "800@1": {
+      "incumbent": {
+        "bytes": 1827164,
+        "cssAnimations": 0,
+        "maxROI": 0,
+        "maxChanged": 0,
+        "worst": 0,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 50.1757000000016,
+          "p95": 67.78189999999995,
+          "mean": 53.484870833333424
+        },
+        "imageMotion": {
+          "mae": 3.6404125816993465,
+          "changed": 13929,
+          "max": 179,
+          "roiMAE": 8.825242622301445,
+          "roiChanged": 0.1379382055852644
+        }
+      },
+      "cssfill": {
+        "bytes": 1481665,
+        "cssAnimations": 484,
+        "maxROI": 0.00013864131511190334,
+        "maxChanged": 0,
+        "worst": 0.00005718954248366013,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00005718954248366013,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.00013864131511190334,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 48.79689999999937,
+          "p95": 52.08179999999993,
+          "mean": 46.49398333333337
+        },
+        "imageMotion": {
+          "mae": 4.88859068627451,
+          "changed": 13919,
+          "max": 179,
+          "roiMAE": 11.851128936423054,
+          "roiChanged": 0.1378391760744702
+        }
+      },
+      "cssopacity": {
+        "bytes": 1481655,
+        "cssAnimations": 484,
+        "maxROI": 0.00013864131511190334,
+        "maxChanged": 0,
+        "worst": 0.00005718954248366013,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00005718954248366013,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.00013864131511190334,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 49.32170000000042,
+          "p95": 50.826200000001336,
+          "mean": 47.21633333333333
+        },
+        "imageMotion": {
+          "mae": 4.392794117647059,
+          "changed": 13974,
+          "max": 179,
+          "roiMAE": 10.649197860962566,
+          "roiChanged": 0.1383838383838384
+        }
+      },
+      "crop": {
+        "bytes": 1794204,
+        "cssAnimations": 0,
+        "maxROI": 0,
+        "maxChanged": 0,
+        "worst": 0,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 49.97810000000027,
+          "p95": 67.27700000000004,
+          "mean": 51.835516666666685
+        },
+        "imageMotion": {
+          "mae": 3.3486478758169933,
+          "changed": 13748,
+          "max": 179,
+          "roiMAE": 8.117934244404832,
+          "roiChanged": 0.1361457714398891
+        }
+      },
+      "csscrop": {
+        "bytes": 1448705,
+        "cssAnimations": 484,
+        "maxROI": 0.00013864131511190334,
+        "maxChanged": 0,
+        "worst": 0.00005718954248366013,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00005718954248366013,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.00013864131511190334,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 49.39810000000034,
+          "p95": 51.35659999999916,
+          "mean": 45.168287499999906
+        },
+        "imageMotion": {
+          "mae": 3.8532107843137253,
+          "changed": 13936,
+          "max": 179,
+          "roiMAE": 9.341117052881758,
+          "roiChanged": 0.13800752624282037
+        }
+      },
+      "vectorcache": {
+        "bytes": 2097462,
+        "cssAnimations": 0,
+        "maxROI": 0.0033273915626856805,
+        "maxChanged": 0,
+        "worst": 0.001380718954248366,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0.001380718954248366,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0033273915626856805,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 50.035900000000765,
+          "p95": 66.6298999999999,
+          "mean": 51.38255833333309
+        },
+        "imageMotion": {
+          "mae": 4.250816993464053,
+          "changed": 13773,
+          "max": 179,
+          "roiMAE": 10.305010893246187,
+          "roiChanged": 0.13639334521687463
+        }
+      },
+      "vectorcachecolor": {
+        "bytes": 2216421,
+        "cssAnimations": 0,
+        "maxROI": 12.733095662507427,
+        "maxChanged": 0.2773321449792038,
+        "worst": 5.252410130718954,
+        "pass": false,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 5.252410130718954,
+            "changed": 28005,
+            "max": 135,
+            "roiMAE": 12.733095662507427,
+            "roiChanged": 0.2773321449792038
+          },
+          {
+            "t": 0.73,
+            "mae": 2.901515522875817,
+            "changed": 22575,
+            "max": 135,
+            "roiMAE": 7.033957219251337,
+            "roiChanged": 0.22355912061794414
+          },
+          {
+            "t": 2.5,
+            "mae": 2.2038643790849672,
+            "changed": 18136,
+            "max": 135,
+            "roiMAE": 5.342681719152307,
+            "roiChanged": 0.17959992077639136
+          },
+          {
+            "t": 5.1,
+            "mae": 2.132328431372549,
+            "changed": 18335,
+            "max": 135,
+            "roiMAE": 5.169261239849475,
+            "roiChanged": 0.18157060804119626
+          },
+          {
+            "t": 8.9,
+            "mae": 2.0361233660130718,
+            "changed": 17093,
+            "max": 135,
+            "roiMAE": 4.936036838978016,
+            "roiChanged": 0.16927114280055455
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 2.2753799019607843,
+            "changed": 18488,
+            "max": 135,
+            "roiMAE": 5.516052683699742,
+            "roiChanged": 0.1830857595563478
+          },
+          {
+            "t": 13.2,
+            "mae": 2.0389787581699346,
+            "changed": 17836,
+            "max": 135,
+            "roiMAE": 4.942959001782532,
+            "roiChanged": 0.17662903545256486
+          },
+          {
+            "t": 18.7,
+            "mae": 2.3441217320261436,
+            "changed": 20191,
+            "max": 135,
+            "roiMAE": 5.68269954446425,
+            "roiChanged": 0.1999504852446029
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 5.252410130718954,
+            "changed": 28005,
+            "max": 135,
+            "roiMAE": 12.733095662507427,
+            "roiChanged": 0.2773321449792038
+          }
+        ]
+      },
+      "still": {
+        "bytes": 1771643,
+        "slimBytes": 944181,
+        "diff": {
+          "mae": 0,
+          "changed": 0,
+          "max": 0,
+          "roiMAE": 0,
+          "roiChanged": 0
+        }
+      }
+    },
+    "342@2": {
+      "incumbent": {
+        "bytes": 1827164,
+        "cssAnimations": 0,
+        "maxROI": 0,
+        "maxChanged": 0,
+        "worst": 0,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 55.39310000000114,
+          "p95": 76.07759999999689,
+          "mean": 57.61551250000063
+        },
+        "imageMotion": {
+          "mae": 3.2674713182447213,
+          "changed": 9848,
+          "max": 179,
+          "roiMAE": 7.925355963402089,
+          "roiChanged": 0.1332900221969574
+        }
+      },
+      "cssfill": {
+        "bytes": 1481665,
+        "cssAnimations": 484,
+        "maxROI": 0.0002571598722321477,
+        "maxChanged": 0,
+        "worst": 0.00010602205258693808,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00010602205258693808,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0002571598722321477,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 49.978299999995215,
+          "p95": 61.3521000000037,
+          "mean": 49.93859166666774
+        },
+        "imageMotion": {
+          "mae": 3.954499799116111,
+          "changed": 10163,
+          "max": 179,
+          "roiMAE": 9.591765470196524,
+          "roiChanged": 0.13755346218396405
+        }
+      },
+      "cssopacity": {
+        "bytes": 1481655,
+        "cssAnimations": 484,
+        "maxROI": 0.0002571598722321477,
+        "maxChanged": 0,
+        "worst": 0.00010602205258693808,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00010602205258693808,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0002571598722321477,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 50.10450000000128,
+          "p95": 56.35070000000269,
+          "mean": 50.60545416666658
+        },
+        "imageMotion": {
+          "mae": 4.241255970715593,
+          "changed": 10010,
+          "max": 179,
+          "roiMAE": 10.287301716203778,
+          "roiChanged": 0.1354826484759894
+        }
+      },
+      "crop": {
+        "bytes": 1794204,
+        "cssAnimations": 0,
+        "maxROI": 0,
+        "maxChanged": 0,
+        "worst": 0,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 56.49859999999899,
+          "p95": 67.77760000000126,
+          "mean": 57.98026666666677
+        },
+        "imageMotion": {
+          "mae": 3.523045846167582,
+          "changed": 9989,
+          "max": 179,
+          "roiMAE": 8.545260137512859,
+          "roiChanged": 0.1351984191435223
+        }
+      },
+      "csscrop": {
+        "bytes": 1448705,
+        "cssAnimations": 484,
+        "maxROI": 0.0002571598722321477,
+        "maxChanged": 0,
+        "worst": 0.00010602205258693808,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00010602205258693808,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.0002571598722321477,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 49.807300000000396,
+          "p95": 50.790799999995215,
+          "mean": 49.24906666666751
+        },
+        "imageMotion": {
+          "mae": 3.5994152046783627,
+          "changed": 9958,
+          "max": 179,
+          "roiMAE": 8.73049645390071,
+          "roiChanged": 0.13477884250988034
+        }
+      },
+      "vectorcache": {
+        "bytes": 2097462,
+        "cssAnimations": 0,
+        "maxROI": 0.005143197444642954,
+        "maxChanged": 0,
+        "worst": 0.0021260211597696533,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0.0020925405115843044,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005061989063938065,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0.0020981206196151957,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005075523794055546,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0.00211486094370787,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005116127984407991,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0.002103700727646087,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005089058524173028,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0.0021260211597696533,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005143197444642954,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0.00211486094370787,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005116127984407991,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.002103700727646087,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005089058524173028,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0.0020925405115843044,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005061989063938065,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0.0020925405115843044,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.005061989063938065,
+            "roiChanged": 0
+          }
+        ],
+        "seekCapture": {
+          "n": 24,
+          "median": 50.42699999999604,
+          "p95": 67.38410000000295,
+          "mean": 53.67419166666635
+        },
+        "imageMotion": {
+          "mae": 4.377103700727646,
+          "changed": 10096,
+          "max": 179,
+          "roiMAE": 10.616804720913866,
+          "roiChanged": 0.1366466352660928
+        }
+      },
+      "vectorcachecolor": {
+        "bytes": 2216421,
+        "cssAnimations": 0,
+        "maxROI": 14.106707812246224,
+        "maxChanged": 0.29013047479833254,
+        "worst": 5.815928976384983,
+        "pass": false,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 5.815928976384983,
+            "changed": 21436,
+            "max": 135,
+            "roiMAE": 14.106707812246224,
+            "roiChanged": 0.29013047479833254
+          },
+          {
+            "t": 0.73,
+            "mae": 3.2156376947457703,
+            "changed": 17407,
+            "max": 135,
+            "roiMAE": 7.799618320610687,
+            "roiChanged": 0.23559904715499974
+          },
+          {
+            "t": 2.5,
+            "mae": 2.441587429132628,
+            "changed": 14068,
+            "max": 135,
+            "roiMAE": 5.922134697634129,
+            "roiChanged": 0.19040658329272914
+          },
+          {
+            "t": 5.1,
+            "mae": 2.4073255658229544,
+            "changed": 14133,
+            "max": 135,
+            "roiMAE": 5.839031454712793,
+            "roiChanged": 0.19128634075036544
+          },
+          {
+            "t": 8.9,
+            "mae": 2.262901209767421,
+            "changed": 13274,
+            "max": 135,
+            "roiMAE": 5.4887255698121376,
+            "roiChanged": 0.17966000757944886
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 2.5217791616445693,
+            "changed": 14214,
+            "max": 135,
+            "roiMAE": 6.116642304152455,
+            "roiChanged": 0.19238265388988143
+          },
+          {
+            "t": 13.2,
+            "mae": 2.2752555689478147,
+            "changed": 13816,
+            "max": 135,
+            "roiMAE": 5.518691462292242,
+            "roiChanged": 0.1869958313031238
+          },
+          {
+            "t": 18.7,
+            "mae": 2.5925907325565825,
+            "changed": 15523,
+            "max": 135,
+            "roiMAE": 6.288398029343295,
+            "roiChanged": 0.21009961561366466
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 5.815928976384983,
+            "changed": 21436,
+            "max": 135,
+            "roiMAE": 14.106707812246224,
+            "roiChanged": 0.29013047479833254
+          }
+        ]
+      },
+      "still": {
+        "bytes": 1771643,
+        "slimBytes": 944181,
+        "diff": {
+          "mae": 0,
+          "changed": 0,
+          "max": 0,
+          "roiMAE": 0,
+          "roiChanged": 0
+        }
+      }
+    },
+    "1100@2": {
+      "incumbent": {
+        "bytes": 1827164,
+        "cssAnimations": 0,
+        "maxROI": 0,
+        "maxChanged": 0,
+        "worst": 0,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ]
+      },
+      "cssfill": {
+        "bytes": 1481665,
+        "cssAnimations": 484,
+        "maxROI": 0.00023024594453165882,
+        "maxChanged": 0,
+        "worst": 0.00009523809523809524,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00009523809523809524,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.00023024594453165882,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ]
+      },
+      "cssopacity": {
+        "bytes": 1481655,
+        "cssAnimations": 484,
+        "maxROI": 0.00023024594453165882,
+        "maxChanged": 0,
+        "worst": 0.00009523809523809524,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00009523809523809524,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.00023024594453165882,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ]
+      },
+      "crop": {
+        "bytes": 1794204,
+        "cssAnimations": 0,
+        "maxROI": 0,
+        "maxChanged": 0,
+        "worst": 0,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ]
+      },
+      "csscrop": {
+        "bytes": 1448705,
+        "cssAnimations": 484,
+        "maxROI": 0.00023024594453165882,
+        "maxChanged": 0,
+        "worst": 0.00009523809523809524,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 0.73,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 2.5,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 5.1,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 8.9,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 13.2,
+            "mae": 0.00009523809523809524,
+            "changed": 0,
+            "max": 1,
+            "roiMAE": 0.00023024594453165882,
+            "roiChanged": 0
+          },
+          {
+            "t": 18.7,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0,
+            "changed": 0,
+            "max": 0,
+            "roiMAE": 0,
+            "roiChanged": 0
+          }
+        ]
+      },
+      "vectorcache": {
+        "bytes": 2097462,
+        "cssAnimations": 0,
+        "maxROI": 0.00045918367346938773,
+        "maxChanged": 0.000014390371533228676,
+        "worst": 0.00018993506493506494,
+        "pass": true,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 0.73,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 2.5,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 5.1,
+            "mae": 0.00018993506493506494,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.00045918367346938773,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 8.9,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0.00018993506493506494,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.00045918367346938773,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 13.2,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 18.7,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 0.0001893939393939394,
+            "changed": 11,
+            "max": 5,
+            "roiMAE": 0.0004578754578754579,
+            "roiChanged": 0.000014390371533228676
+          }
+        ]
+      },
+      "vectorcachecolor": {
+        "bytes": 2216421,
+        "cssAnimations": 0,
+        "maxROI": 5.072761643118786,
+        "maxChanged": 0.1354945054945055,
+        "worst": 2.0982786796536796,
+        "pass": false,
+        "checks": [
+          {
+            "t": 0,
+            "mae": 2.0982786796536796,
+            "changed": 103572,
+            "max": 135,
+            "roiMAE": 5.072761643118786,
+            "roiChanged": 0.1354945054945055
+          },
+          {
+            "t": 0.73,
+            "mae": 1.1513035714285715,
+            "changed": 82147,
+            "max": 133,
+            "roiMAE": 2.7833712715855574,
+            "roiChanged": 0.10746598639455782
+          },
+          {
+            "t": 2.5,
+            "mae": 0.8825075757575758,
+            "changed": 65502,
+            "max": 134,
+            "roiMAE": 2.1335347985347983,
+            "roiChanged": 0.08569073783359497
+          },
+          {
+            "t": 5.1,
+            "mae": 0.8557023809523809,
+            "changed": 65550,
+            "max": 130,
+            "roiMAE": 2.068731030873888,
+            "roiChanged": 0.08575353218210362
+          },
+          {
+            "t": 8.9,
+            "mae": 0.8139291125541126,
+            "changed": 61785,
+            "max": 134,
+            "roiMAE": 1.967740711669283,
+            "roiChanged": 0.08082810047095762
+          },
+          {
+            "t": 9.916666666666666,
+            "mae": 0.9055357142857143,
+            "changed": 66501,
+            "max": 135,
+            "roiMAE": 2.1892072213500784,
+            "roiChanged": 0.08699764521193093
+          },
+          {
+            "t": 13.2,
+            "mae": 0.818034090909091,
+            "changed": 63934,
+            "max": 132,
+            "roiMAE": 1.9776648351648352,
+            "roiChanged": 0.08363945578231292
+          },
+          {
+            "t": 18.7,
+            "mae": 0.9305432900432901,
+            "changed": 72246,
+            "max": 133,
+            "roiMAE": 2.249665096807954,
+            "roiChanged": 0.09451334379905808
+          },
+          {
+            "t": 19.833333333333332,
+            "mae": 2.0982786796536796,
+            "changed": 103572,
+            "max": 135,
+            "roiMAE": 5.072761643118786,
+            "roiChanged": 0.1354945054945055
+          }
+        ]
+      },
+      "still": {
+        "bytes": 1771643,
+        "slimBytes": 944181,
+        "diff": {
+          "mae": 0,
+          "changed": 0,
+          "max": 0,
+          "roiMAE": 0,
+          "roiChanged": 0
+        }
+      }
+    }
+  }
+}
