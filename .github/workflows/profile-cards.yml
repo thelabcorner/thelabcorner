@@ -4,12 +4,12 @@ on:
   schedule:
     - cron: '19 9 * * *'
   push:
-    branches: ['profile/mosaic-recovery']
+    branches: ['main', 'profile/mosaic-recovery']
     paths: ['tools/mosaic-layout.mjs', 'tools/phasor-motif.mjs', 'tools/phasor-motif-data.json', 'tools/generate-phasor-motif.mjs', 'tools/verify-phasor-motif.mjs', 'tools/build-mosaic.mjs', 'tools/verify-mosaic.mjs', '.github/workflows/profile-cards.yml']
 permissions:
   contents: write
 concurrency:
-  group: profile-card-refresh-${{ github.ref }}
+  group: profile-publication-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   refresh:
@@ -25,7 +25,14 @@ jobs:
       - run: npm ci
       - run: npm install --no-save --package-lock=false --ignore-scripts @fontsource/inter@5.3.2 playwright@1.56.1 pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
-      - run: node tools/build-mosaic.mjs
+      - name: Build cards from committed metadata on push
+        if: github.event_name == 'push'
+        run: node tools/build-mosaic.mjs --offline
+      - name: Refresh public commit metadata
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/build-mosaic.mjs
       - run: node tools/verify-phasor-motif.mjs
       - run: node tools/verify-mosaic.mjs
       - name: Publish validated cards
@@ -35,4 +42,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore: refresh verified public project cards'
-          git push
+          for attempt in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+            if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then exit 0; fi
+          done
+          exit 1
