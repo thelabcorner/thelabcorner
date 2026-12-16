@@ -54,10 +54,11 @@ async function github(){
 if(process.argv[1]&&resolve(process.argv[1])===resolve(import.meta.filename)){
  fs.mkdirSync(out,{recursive:true});
  const p=resolve(out,'snapshot.json'),prior=fs.existsSync(p)?JSON.parse(fs.readFileSync(p,'utf8')):{schema:1};
- const next={...prior,schema:1};let failures=0;
+ const next={...prior,schema:1};let failures=0;const statuses=[];
  for(const [name,fn] of [['waka',waka],['github',github]]){
-  try{next[name]=await fn();console.log(name+' refreshed');}catch(e){failures++;console.warn(name+' refresh failed: '+(e.message||'unknown error')+'; retaining prior aggregate if available');}
+  try{next[name]=await fn();console.log(name+' refreshed');statuses.push([name,'Fresh']);}catch(e){failures++;console.warn(name+' refresh failed: '+(e.message||'unknown error')+'; retaining prior aggregate if available');statuses.push([name,prior[name]?'Cached':'Unavailable']);if(process.env.GITHUB_ACTIONS==='true')console.log('::warning title=Analytics source unavailable::'+name+' refresh failed; '+(prior[name]?'using cached aggregate':'no cached aggregate'));}
  }
  fs.writeFileSync(p,JSON.stringify(next,null,2)+'\n');
+ if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Analytics refresh\n\n| Source | State |\n| --- | --- |\n'+statuses.map(([name,state])=>'| '+name+' | '+state+' |').join('\n')+'\n');
  if(failures&&args.includes('--strict'))process.exitCode=1;
 }

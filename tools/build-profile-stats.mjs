@@ -32,7 +32,8 @@ async function render(kind,data,mobile){
  rect(pad,25,5,27,accent,'none',2);
  t('heading',pad+14,19,210,43,title,31,colors.fg,600,-1.1);
  const stale=data?.days&&Date.now()-Date.parse(data.end+'T23:59:59Z')>3*86400000;
- const status=kind==='waka'?(data?.days?(stale?'CACHED ACTIVITY':'CODING ACTIVITY'):'ARCHIVED DATA'):'PUBLIC PORTFOLIO';
+ const zero=!!data?.days&&data.seconds===0;
+ const status=kind==='waka'?(data?.days?(stale?'CACHED ACTIVITY':zero?'NO TRACKED ACTIVITY':'CODING ACTIVITY'):data?.archivedAt?'ARCHIVED DATA':'AWAITING DATA'):'PUBLIC PORTFOLIO';
  t('eyebrow',mobile?pad:W-205,mobile?62:27,mobile?inner:180,21,status,11,(data?.days&&!stale)||kind==='github'?colors.sub:colors.amber,600,.8);
  const sep=mobile?88:69;rule(pad,sep,W-pad,sep);
  if(kind==='waka'){
@@ -40,7 +41,7 @@ async function render(kind,data,mobile){
   const total=data?.seconds??data?.languages?.reduce((s,l)=>s+l.seconds,0);
   const leftX=pad,leftW=mobile?inner:278,midX=mobile?pad:326,midW=mobile?inner:344,rightX=mobile?pad:706,rightW=mobile?inner:370;
   t('metric-label',leftX,sep+13,leftW,19,archived?'Archived language time':'Tracked coding time · 7 days',12,colors.muted,500);
-  t('metric',leftX,sep+34,leftW,62,total===undefined?'—':duration(total),mobile?43:48,colors.fg,600,-1.8);
+  t('metric',leftX,sep+34,leftW,62,total===undefined?'—':total===0?'0m':duration(total),mobile?43:48,colors.fg,600,-1.8);
   const date=data?.days?data.start+' — '+data.end:data?.archivedAt?'Snapshot · '+data.archivedAt:'Awaiting OAuth connection';
   t('date',leftX,sep+101,leftW,23,date,12,colors.sub);
   if(!mobile){rule(303,sep+15,303,H-25);rule(683,sep+15,683,H-25);}
@@ -64,6 +65,10 @@ async function render(kind,data,mobile){
   const ry=mobile? (data?.days?325:285):sep+15;
   // Mobile has three compact rows; desktop has five and a full chart.
   t('lang-title',rightX,ry,rightW,20,'Language breakdown',13,colors.fg,500);
+  if(!rows.length){
+   t('lang-empty',rightX,ry+29,rightW,22,zero?'No languages recorded':'No language data available',13,colors.muted,500);
+   t('lang-empty-detail',rightX,ry+54,rightW,20,zero?'For this reporting period':'Waiting for source data',12,colors.sub);
+  }
   const max=Math.max(1,...rows.map(l=>l.seconds));
   rows.forEach((l,i)=>{
    const y=ry+25+i*(mobile?22:25),lw=mobile?125:132,bw=rightW-lw-66;
@@ -97,7 +102,7 @@ async function render(kind,data,mobile){
   if(mobile)t('github-date',pad,H-26,inner,20,g.asOf?'Public repos · '+g.asOf:'Awaiting data',11,colors.sub);
  }
  await Promise.all(jobs);
- const desc=kind==='waka'?(data?.days?'WakaTime last seven completed days, daily activity and top languages': 'Archived WakaTime language totals; live update unavailable'):'Public GitHub repository counts, stars, recent activity and primary languages';
+ const desc=kind==='waka'?(data?.days?'WakaTime '+data.start+' through '+data.end+': '+duration(data.seconds)+' tracked; '+(data.seconds===0?'no activity recorded':'daily activity and top languages') : 'Archived WakaTime language totals; live update unavailable'):'Public GitHub repository counts, stars, recent activity and primary languages';
  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-labelledby="title desc"><title id="title">'+esc(title)+'</title><desc id="desc">'+esc(desc)+'</desc>'+parts.join('')+'</svg>\n';
 }
 const data=JSON.parse(fs.readFileSync(snapshot,'utf8'));
