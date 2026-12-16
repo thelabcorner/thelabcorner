@@ -1,3 +1,4 @@
+import {phasorArt} from './phasor-motif.mjs';
 export const projects=[
   {
     "repo": "openfork",
@@ -249,7 +250,7 @@ function motif(n,still){
  if(n==="agents")return b(12,15,136,110,d,8)+b(22,26,116,88)+l("M22 40H138M56 40V114")+[50,69,88].map((y,i)=>b(32,y,14,12,i===0?m:z,2)).join("")+l("M67 51H120M67 62H108M67 84H127M67 95H112")+l("M67 73H100",h,2.2)+o(129,33,2,h);
  if(n==="curves")return l("M18 99C47 7 112 132 142 40",h,1.8)+l("M25 31C62 105 107 10 134 110",m,1.5)+l("M18 99L47 7M112 132L142 40M25 31L62 105M107 10L134 110",d)+[[18,99],[47,7],[112,132],[142,40],[25,31],[62,105],[107,10],[134,110]].map(([x,y])=>b(x-2,y-2,4,4,m,1)).join("");
  if(n==="window")return b(13,20,134,100)+l("M13 36H147M39 36V120M39 98H147")+[22,29,36].map(x=>o(x,28,2)).join("")+b(53,46,64,47,m,0)+l("M55 54L80 49L111 65L105 88L63 87Z",h)+l("M80 49V87M55 54L105 88M63 87L111 65",m)+l("M21 48H31M21 59H31M21 70H31M21 81H31M21 92H31",m);
- if(n==="phase")return `<g fill="none" stroke="${z}" stroke-width="1.2"><circle cx="80" cy="70" r="45"/><circle cx="80" cy="70" r="31"/><path d="M22 70H138M80 12V128" stroke-dasharray="2 5"/></g><g transform="translate(80 70)"><g>${l("M0 0H45",m)}${o(45,0,4,h)}${still?"":'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>'}</g></g>`+o(80,70,3,h);
+ if(n==="phase")return phasorArt(still);
  if(n==="dither"){let s="";for(let y=18;y<=122;y+=4)for(let x=28;x<=132;x+=4){const X=x-80,Y=y-70,r=Math.hypot(X,Y),q=Math.abs(Math.sin(x*12.9898+y*78.233)*43758.5453)%1;if(Math.abs(r-38)<9&&q<.8){const v=.25+.75*(.5+.5*Math.cos(Math.atan2(Y,X)));s+=`<rect x="${x}" y="${y}" width="2.6" height="2.6" fill="${m}" opacity="${v.toFixed(2)}">${still?"":`<animate attributeName="opacity" values="${v.toFixed(2)};${(1.05-v*.8).toFixed(2)};${v.toFixed(2)}" dur="6s" repeatCount="indefinite"/>`}</rect>`;}}return s;}
  if(n==="transport")return b(14,47,42,46)+b(104,47,42,46)+l("M56 59H104M56 81H104",m)+l("M69 55L76 59L69 63M91 77L84 81L91 85",h,1.8)+o(35,70,5,h)+o(125,70,5,h)+l("M35 47V30H125V47M35 93V110H125V93",d);
  if(n==="pdf")return b(18,30,46,80)+b(96,30,46,80,m)+l("M25 41H55M25 50H52M25 59H56M25 83H55M25 91H49")+b(26,65,28,13,d,1)+l("M103 41H135M103 50H128M103 59H135M103 83H135M103 91H130",m)+b(104,65,29,13,m,1)+l("M66 70H93M87 64L93 70L87 76",h,1.7);
@@ -266,7 +267,7 @@ function motif(n,still){
 function nativeText(r){return `<g id="${r.id}" data-box="${r.x} ${r.y} ${r.w} ${r.h}"><text x="${r.x}" y="${r.y+r.size}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="${r.size}" font-weight="${r.weight}" fill="${r.color}" letter-spacing="${r.spacing||0}">${esc(r.value)}</text></g>`;}
 
 async function render(p,m,mode,typography=nativeText){
- const mobile=mode==="mobile",W=p.wide?(mobile?700:1100):(mobile?360:540),H=mobile?242:200,pad=mobile?22:30,artW=p.motif==="warp"?280:160,scale=p.motif==="warp"?(mobile?.86:1.10):p.motif==="chemistry"?(mobile?.61:.91):p.wide?(mobile?1.2:1.03):(mobile?.61:.84),ax=W-pad-artW*scale-4,ay=mobile&&!p.wide?H-pad-140*scale:(H-140*scale)/2;
+ const mobile=mode==="mobile",W=p.wide?(mobile?700:1100):(mobile?360:540),H=mobile?242:200,pad=mobile?22:30,artW=p.motif==="warp"?280:p.motif==="phase"?190:160,scale=p.motif==="warp"?(mobile?.86:1.10):p.motif==="chemistry"?(mobile?.61:.91):p.motif==="phase"?(mobile?.61:.84):p.wide?(mobile?1.2:1.03):(mobile?.61:.84),ax=W-pad-artW*scale-4,ay=mobile&&!p.wide?H-pad-140*scale:(H-140*scale)/2;
  const title=p.wide?(mobile?42:48):(mobile?(p.name.length>12?29:34):(p.name.length>12?35:40)),hw=mobile&&!p.wide?W-pad*2-12:ax-pad-16,fw=ax-pad-10;
  const label=p.footer?.[0]||(m?.authored?"last commit":"latest commit"),value=p.footer?.[1]||(m?m.date.slice(0,10).replaceAll("-",".")+" · "+m.sha.slice(0,7):"not publicly available");
  const rows=[{id:"name",x:pad,y:pad-5,w:hw,h:title+9,size:title,weight:600,color:"#f4f4f5",spacing:-1.45,value:p.name},{id:"description",x:pad,y:pad+title+7,w:hw,h:31,size:mobile?17:19,weight:400,color:"#a1a1aa",spacing:-.25,value:p.desc},{id:"commit-label",x:pad,y:H-pad-46,w:fw,h:20,size:13,weight:500,color:"#a1a1aa",value:label},{id:"commit-value",x:pad,y:H-pad-24,w:fw,h:23,size:16,weight:500,color:"#d4d4d8",spacing:-.1,value}];
@@ -275,7 +276,7 @@ async function render(p,m,mode,typography=nativeText){
 }
 
 function readme(projects){
- const hero='<a href="https://thedabcorner.site"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.svg"><img src="assets/profile.svg" alt="jackson cummings — software · science · design" width="100%"></picture></a>';
+ const hero='<a href="https://thedabcorner.site"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-static.svg"><img src="assets/profile.svg" alt="jackson cummings — software · science · design" width="100%"></picture></a>';
  const pic=p=>`<a href="${p.url}"><picture><source media="(max-width: 600px)" srcset="${asset(p,"mobile")}">${modes(p).includes("still")?`<source media="(prefers-reduced-motion: reduce)" srcset="${asset(p,"still")}">`:""}<img src="${asset(p,"desktop")}" alt="${esc(p.name+" — "+p.desc)}" width="${p.wide?"100%":"49%"}"></picture></a>`;
  const rows=[hero];let r=[];for(const p of projects){if(p.wide){if(r.length){rows.push(r.join(" "));r=[];}rows.push(pic(p));}else{r.push(pic(p));if(r.length===2){rows.push(r.join(" "));r=[];}}}if(r.length)rows.push(r.join(" "));return rows.map(x=>`<p align="center">${x}</p>`).join("\n\n")+"\n";
 }

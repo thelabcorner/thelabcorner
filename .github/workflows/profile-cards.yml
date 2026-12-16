@@ -5,7 +5,7 @@ on:
     - cron: '19 9 * * *'
   push:
     branches: ['profile/mosaic-recovery']
-    paths: ['tools/mosaic-layout.mjs', 'tools/build-mosaic.mjs', 'tools/verify-mosaic.mjs', '.github/workflows/profile-cards.yml']
+    paths: ['tools/mosaic-layout.mjs', 'tools/phasor-motif.mjs', 'tools/phasor-motif-data.json', 'tools/generate-phasor-motif.mjs', 'tools/verify-phasor-motif.mjs', 'tools/build-mosaic.mjs', 'tools/verify-mosaic.mjs', '.github/workflows/profile-cards.yml']
 permissions:
   contents: write
 concurrency:
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   refresh:
     if: github.repository == 'thelabcorner/thelabcorner'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -26,6 +26,7 @@ jobs:
       - run: npm install --no-save --package-lock=false --ignore-scripts @fontsource/inter@5.3.2 playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node tools/build-mosaic.mjs
+      - run: node tools/verify-phasor-motif.mjs
       - run: node tools/verify-mosaic.mjs
       - name: Publish validated cards
         run: |
