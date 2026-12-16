@@ -6,11 +6,11 @@
     "originalRepos": 62,
     "stars": 22,
     "forks": 2,
-    "recent": 33,
+    "recent": 34,
     "languages": [
       {
         "name": "TypeScript",
-        "count": 20
+        "count": 19
       },
       {
         "name": "JavaScript",
@@ -31,29 +31,39 @@
     ]
   },
   "waka": {
-    "archivedAt": "2026-11-01",
-    "source": "output@9c5b0564375b51e582294a05fb2b8ac1bc24c537:images/wakatime_weekly_language_stats.svg",
-    "languages": [
+    "start": "2026-12-08",
+    "end": "2026-12-14",
+    "seconds": 0,
+    "days": [
       {
-        "name": "TypeScript",
-        "seconds": 15540
+        "date": "2026-12-08",
+        "seconds": 0
       },
       {
-        "name": "Markdown",
-        "seconds": 9360
+        "date": "2026-12-09",
+        "seconds": 0
       },
       {
-        "name": "JavaScript",
-        "seconds": 2280
+        "date": "2026-12-10",
+        "seconds": 0
       },
       {
-        "name": "JSON",
-        "seconds": 540
+        "date": "2026-12-11",
+        "seconds": 0
       },
       {
-        "name": "Other",
-        "seconds": 480
+        "date": "2026-12-12",
+        "seconds": 0
+      },
+      {
+        "date": "2026-12-13",
+        "seconds": 0
+      },
+      {
+        "date": "2026-12-14",
+        "seconds": 0
       }
-    ]
+    ],
+    "languages": []
   }
 }
