@@ -7,212 +7,27 @@
         "bytes": 2616815,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 100.076,
-          "p95Ms": 122.138,
-          "maxMs": 125.005,
-          "meanMs": 104.036
+          "medianMs": 133.845,
+          "p95Ms": 152.265,
+          "maxMs": 303.567,
+          "meanMs": 142.819
         },
         "pageRaf": {
-          "n": 53,
-          "medianMs": 50,
-          "p95Ms": 50.1,
-          "maxMs": 66.7,
-          "meanMs": 46.225
+          "n": 39,
+          "medianMs": 66.6,
+          "p95Ms": 66.7,
+          "maxMs": 66.8,
+          "meanMs": 62.387
         }
       },
       "incumbent": {
-        "bytes": 1827164,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 49.772,
-          "p95Ms": 52.994,
-          "maxMs": 66.452,
-          "meanMs": 48.427
-        },
-        "pageRaf": {
-          "n": 88,
-          "medianMs": 16.7,
-          "p95Ms": 83.4,
-          "maxMs": 100,
-          "meanMs": 28.03
-        }
-      },
-      "maskpaint": {
-        "bytes": 1827164,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 49.881,
-          "p95Ms": 53.617,
-          "maxMs": 69.669,
-          "meanMs": 49.298
-        },
-        "pageRaf": {
-          "n": 90,
-          "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100,
-          "meanMs": 27.777
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.498,
-          "p95Ratio": 0.439
-        }
-      },
-      "paint": {
-        "bytes": 1726178,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 50.294,
-          "p95Ms": 84.058,
-          "maxMs": 84.152,
-          "meanMs": 57.23
-        },
-        "pageRaf": {
-          "n": 78,
-          "medianMs": 16.7,
-          "p95Ms": 133.3,
-          "maxMs": 166.8,
-          "meanMs": 30.981
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.503,
-          "p95Ratio": 0.688
-        }
-      },
-      "stroke": {
-        "bytes": 1550689,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 67.033,
-          "p95Ms": 83.71,
-          "maxMs": 84.47,
-          "meanMs": 70.757
-        },
-        "pageRaf": {
-          "n": 37,
-          "medianMs": 16.7,
-          "p95Ms": 183.4,
-          "maxMs": 200,
-          "meanMs": 65.314
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.67,
-          "p95Ratio": 0.685
-        }
-      },
-      "runmask": {
-        "bytes": 1777020,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 49.825,
-          "p95Ms": 53.323,
-          "maxMs": 63.918,
-          "meanMs": 47.813
-        },
-        "pageRaf": {
-          "n": 89,
-          "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100,
-          "meanMs": 27.153
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.498,
-          "p95Ratio": 0.437
-        }
-      },
-      "compactmask": {
-        "bytes": 1773865,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 50.04,
-          "p95Ms": 66.321,
-          "maxMs": 66.47,
-          "meanMs": 50.106
-        },
-        "pageRaf": {
-          "n": 91,
-          "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100,
-          "meanMs": 26.738
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.5,
-          "p95Ratio": 0.543
-        }
-      },
-      "coarsemask": {
-        "bytes": 1595743,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 47.544,
-          "p95Ms": 50.76,
-          "maxMs": 51.346,
-          "meanMs": 43.007
-        },
-        "pageRaf": {
-          "n": 96,
-          "medianMs": 16.7,
-          "p95Ms": 66.7,
-          "maxMs": 83.3,
-          "meanMs": 25.346
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.475,
-          "p95Ratio": 0.416
-        }
-      },
-      "clipmask": {
-        "bytes": 1774013,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 49.921,
-          "p95Ms": 66.573,
-          "maxMs": 67.629,
-          "meanMs": 50.675
-        },
-        "pageRaf": {
-          "n": 89,
-          "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100.1,
-          "meanMs": 27.715
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.499,
-          "p95Ratio": 0.545
-        }
-      },
-      "crop": {
-        "bytes": 1794204,
-        "seekAndCapture": {
-          "n": 24,
-          "medianMs": 49.743,
-          "p95Ms": 50.547,
-          "maxMs": 51.251,
-          "meanMs": 48.487
-        },
-        "pageRaf": {
-          "n": 89,
-          "medianMs": 16.7,
-          "p95Ms": 83.4,
-          "maxMs": 100,
-          "meanMs": 27.715
-        },
-        "relativeToLegacy": {
-          "medianRatio": 0.497,
-          "p95Ratio": 0.414
-        }
-      },
-      "cssfill": {
         "bytes": 1481715,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 33.379,
-          "p95Ms": 34.582,
-          "maxMs": 49.209,
-          "meanMs": 34.019
+          "medianMs": 50.644,
+          "p95Ms": 81.629,
+          "maxMs": 103.716,
+          "meanMs": 56.837
         },
         "pageRaf": {
           "n": 145,
@@ -220,20 +35,205 @@
           "p95Ms": 16.7,
           "maxMs": 16.8,
           "meanMs": 16.666
+        }
+      },
+      "maskpaint": {
+        "bytes": 1827164,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.716,
+          "p95Ms": 83.428,
+          "maxMs": 83.435,
+          "meanMs": 65.92
+        },
+        "pageRaf": {
+          "n": 99,
+          "medianMs": 16.7,
+          "p95Ms": 66.6,
+          "maxMs": 66.7,
+          "meanMs": 24.745
         },
         "relativeToLegacy": {
-          "medianRatio": 0.334,
-          "p95Ratio": 0.283
+          "medianRatio": 0.498,
+          "p95Ratio": 0.548
+        }
+      },
+      "paint": {
+        "bytes": 1726178,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 82.729,
+          "p95Ms": 100.612,
+          "maxMs": 116.526,
+          "meanMs": 79.144
+        },
+        "pageRaf": {
+          "n": 71,
+          "medianMs": 16.7,
+          "p95Ms": 116.7,
+          "maxMs": 149.9,
+          "meanMs": 33.803
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.618,
+          "p95Ratio": 0.661
+        }
+      },
+      "stroke": {
+        "bytes": 1550689,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 100.336,
+          "p95Ms": 133.575,
+          "maxMs": 133.891,
+          "meanMs": 104.11
+        },
+        "pageRaf": {
+          "n": 36,
+          "medianMs": 16.7,
+          "p95Ms": 183.3,
+          "maxMs": 183.3,
+          "meanMs": 70.831
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.75,
+          "p95Ratio": 0.877
+        }
+      },
+      "runmask": {
+        "bytes": 1777020,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.623,
+          "p95Ms": 83.519,
+          "maxMs": 83.559,
+          "meanMs": 64.511
+        },
+        "pageRaf": {
+          "n": 97,
+          "medianMs": 16.7,
+          "p95Ms": 66.6,
+          "maxMs": 66.7,
+          "meanMs": 25.085
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.498,
+          "p95Ratio": 0.549
+        }
+      },
+      "compactmask": {
+        "bytes": 1773865,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.553,
+          "p95Ms": 68.907,
+          "maxMs": 83.198,
+          "meanMs": 64.534
+        },
+        "pageRaf": {
+          "n": 101,
+          "medianMs": 16.7,
+          "p95Ms": 50,
+          "maxMs": 66.7,
+          "meanMs": 23.927
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.497,
+          "p95Ratio": 0.453
+        }
+      },
+      "coarsemask": {
+        "bytes": 1595743,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 49.978,
+          "p95Ms": 67.407,
+          "maxMs": 68.239,
+          "meanMs": 54.929
+        },
+        "pageRaf": {
+          "n": 113,
+          "medianMs": 16.7,
+          "p95Ms": 50,
+          "maxMs": 50.1,
+          "meanMs": 21.386
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.373,
+          "p95Ratio": 0.443
+        }
+      },
+      "clipmask": {
+        "bytes": 1774013,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.442,
+          "p95Ms": 68.279,
+          "maxMs": 83.53,
+          "meanMs": 63.111
+        },
+        "pageRaf": {
+          "n": 102,
+          "medianMs": 16.7,
+          "p95Ms": 50,
+          "maxMs": 66.7,
+          "meanMs": 23.692
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.496,
+          "p95Ratio": 0.448
+        }
+      },
+      "crop": {
+        "bytes": 1794204,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 66.492,
+          "p95Ms": 83.283,
+          "maxMs": 85.275,
+          "meanMs": 63.879
+        },
+        "pageRaf": {
+          "n": 102,
+          "medianMs": 16.7,
+          "p95Ms": 50.1,
+          "maxMs": 66.7,
+          "meanMs": 23.529
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.497,
+          "p95Ratio": 0.547
+        }
+      },
+      "cssfill": {
+        "bytes": 1481715,
+        "seekAndCapture": {
+          "n": 24,
+          "medianMs": 50.211,
+          "p95Ms": 53.939,
+          "maxMs": 54.255,
+          "meanMs": 50.405
+        },
+        "pageRaf": {
+          "n": 141,
+          "medianMs": 16.7,
+          "p95Ms": 16.8,
+          "maxMs": 33.4,
+          "meanMs": 17.138
+        },
+        "relativeToLegacy": {
+          "medianRatio": 0.375,
+          "p95Ratio": 0.354
         }
       },
       "cssopacity": {
         "bytes": 1481705,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 33.233,
-          "p95Ms": 49.597,
-          "maxMs": 49.783,
-          "meanMs": 34.645
+          "medianMs": 50.118,
+          "p95Ms": 57.907,
+          "maxMs": 62.495,
+          "meanMs": 51.119
         },
         "pageRaf": {
           "n": 145,
@@ -243,39 +243,39 @@
           "meanMs": 16.666
         },
         "relativeToLegacy": {
-          "medianRatio": 0.332,
-          "p95Ratio": 0.406
+          "medianRatio": 0.374,
+          "p95Ratio": 0.38
         }
       },
       "csscrop": {
         "bytes": 1448755,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 33.244,
-          "p95Ms": 34.678,
-          "maxMs": 45.337,
-          "meanMs": 33.775
+          "medianMs": 50.093,
+          "p95Ms": 53.355,
+          "maxMs": 53.658,
+          "meanMs": 50.035
         },
         "pageRaf": {
           "n": 145,
           "medianMs": 16.7,
-          "p95Ms": 16.7,
+          "p95Ms": 16.8,
           "maxMs": 16.8,
           "meanMs": 16.666
         },
         "relativeToLegacy": {
-          "medianRatio": 0.332,
-          "p95Ratio": 0.284
+          "medianRatio": 0.374,
+          "p95Ratio": 0.35
         }
       },
       "still": {
         "bytes": 1771643,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 33.078,
-          "p95Ms": 34.591,
-          "maxMs": 34.669,
-          "meanMs": 30.451
+          "medianMs": 33.429,
+          "p95Ms": 34.51,
+          "maxMs": 34.546,
+          "meanMs": 33.205
         }
       }
     },
@@ -284,212 +284,212 @@
         "bytes": 2616815,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 118.667,
-          "p95Ms": 151.715,
-          "maxMs": 163.109,
-          "meanMs": 124.839
+          "medianMs": 169.486,
+          "p95Ms": 201.511,
+          "maxMs": 201.842,
+          "meanMs": 177.826
         },
         "pageRaf": {
-          "n": 60,
-          "medianMs": 33.4,
-          "p95Ms": 50.1,
-          "maxMs": 50.1,
-          "meanMs": 40.555
+          "n": 41,
+          "medianMs": 66.6,
+          "p95Ms": 66.7,
+          "maxMs": 66.8,
+          "meanMs": 58.939
         }
       },
       "incumbent": {
-        "bytes": 1827164,
+        "bytes": 1481715,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 50.087,
-          "p95Ms": 61.558,
-          "maxMs": 64.579,
-          "meanMs": 50.681
+          "medianMs": 54.276,
+          "p95Ms": 68.211,
+          "maxMs": 70.6,
+          "meanMs": 58.101
         },
         "pageRaf": {
-          "n": 90,
+          "n": 145,
           "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100,
-          "meanMs": 27.591
+          "p95Ms": 16.7,
+          "maxMs": 16.8,
+          "meanMs": 16.666
         }
       },
       "maskpaint": {
         "bytes": 1827164,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 49.965,
-          "p95Ms": 56.312,
-          "maxMs": 60.591,
-          "meanMs": 50.656
+          "medianMs": 66.71,
+          "p95Ms": 79.412,
+          "maxMs": 79.514,
+          "meanMs": 66.478
         },
         "pageRaf": {
-          "n": 87,
+          "n": 100,
           "medianMs": 16.7,
-          "p95Ms": 83.4,
-          "maxMs": 100,
-          "meanMs": 27.968
+          "p95Ms": 66.6,
+          "maxMs": 66.7,
+          "meanMs": 24.165
         },
         "relativeToLegacy": {
-          "medianRatio": 0.421,
-          "p95Ratio": 0.371
+          "medianRatio": 0.394,
+          "p95Ratio": 0.394
         }
       },
       "paint": {
         "bytes": 1726178,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 51.722,
-          "p95Ms": 66.428,
-          "maxMs": 66.811,
-          "meanMs": 54.873
+          "medianMs": 82.573,
+          "p95Ms": 133.336,
+          "maxMs": 136.493,
+          "meanMs": 83.629
         },
         "pageRaf": {
-          "n": 77,
+          "n": 81,
           "medianMs": 16.7,
-          "p95Ms": 149.9,
-          "maxMs": 166.7,
-          "meanMs": 31.384
+          "p95Ms": 116.6,
+          "maxMs": 133.3,
+          "meanMs": 30.04
         },
         "relativeToLegacy": {
-          "medianRatio": 0.436,
-          "p95Ratio": 0.438
+          "medianRatio": 0.487,
+          "p95Ratio": 0.662
         }
       },
       "stroke": {
         "bytes": 1550689,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 77.906,
-          "p95Ms": 117.1,
-          "maxMs": 124.18,
-          "meanMs": 85.55
+          "medianMs": 116.737,
+          "p95Ms": 134.011,
+          "maxMs": 305.968,
+          "meanMs": 127.012
         },
         "pageRaf": {
-          "n": 35,
+          "n": 36,
           "medianMs": 16.7,
-          "p95Ms": 183.3,
-          "maxMs": 183.3,
-          "meanMs": 69.046
+          "p95Ms": 166.7,
+          "maxMs": 183.4,
+          "meanMs": 67.589
         },
         "relativeToLegacy": {
-          "medianRatio": 0.657,
-          "p95Ratio": 0.772
+          "medianRatio": 0.689,
+          "p95Ratio": 0.665
         }
       },
       "runmask": {
         "bytes": 1777020,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 49.806,
-          "p95Ms": 57.479,
-          "maxMs": 59.917,
-          "meanMs": 50.061
+          "medianMs": 66.618,
+          "p95Ms": 76.825,
+          "maxMs": 78.701,
+          "meanMs": 66.066
         },
         "pageRaf": {
-          "n": 89,
+          "n": 99,
           "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100.1,
-          "meanMs": 27.715
+          "p95Ms": 50,
+          "maxMs": 66.7,
+          "meanMs": 24.41
         },
         "relativeToLegacy": {
-          "medianRatio": 0.42,
-          "p95Ratio": 0.379
+          "medianRatio": 0.393,
+          "p95Ratio": 0.381
         }
       },
       "compactmask": {
         "bytes": 1773865,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 50.774,
-          "p95Ms": 60.966,
-          "maxMs": 65.16,
-          "meanMs": 53.35
+          "medianMs": 66.242,
+          "p95Ms": 77.735,
+          "maxMs": 80.31,
+          "meanMs": 65.442
         },
         "pageRaf": {
-          "n": 86,
+          "n": 101,
           "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100.1,
-          "meanMs": 28.1
+          "p95Ms": 50.1,
+          "maxMs": 66.8,
+          "meanMs": 24.091
         },
         "relativeToLegacy": {
-          "medianRatio": 0.428,
-          "p95Ratio": 0.402
+          "medianRatio": 0.391,
+          "p95Ratio": 0.386
         }
       },
       "coarsemask": {
         "bytes": 1595743,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 44.104,
-          "p95Ms": 54.1,
-          "maxMs": 64.478,
-          "meanMs": 45.781
+          "medianMs": 56.39,
+          "p95Ms": 76.659,
+          "maxMs": 76.847,
+          "meanMs": 58.608
         },
         "pageRaf": {
-          "n": 101,
+          "n": 127,
           "medianMs": 16.7,
-          "p95Ms": 66.7,
-          "maxMs": 83.4,
-          "meanMs": 24.256
+          "p95Ms": 33.4,
+          "maxMs": 50.1,
+          "meanMs": 19.028
         },
         "relativeToLegacy": {
-          "medianRatio": 0.372,
-          "p95Ratio": 0.357
+          "medianRatio": 0.333,
+          "p95Ratio": 0.38
         }
       },
       "clipmask": {
         "bytes": 1774013,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 50.275,
-          "p95Ms": 59.709,
-          "maxMs": 64.867,
-          "meanMs": 51.397
+          "medianMs": 66.59,
+          "p95Ms": 75.777,
+          "maxMs": 77.52,
+          "meanMs": 64.915
         },
         "pageRaf": {
-          "n": 90,
+          "n": 101,
           "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100,
-          "meanMs": 27.777
+          "p95Ms": 50.1,
+          "maxMs": 66.7,
+          "meanMs": 23.927
         },
         "relativeToLegacy": {
-          "medianRatio": 0.424,
-          "p95Ratio": 0.394
+          "medianRatio": 0.393,
+          "p95Ratio": 0.376
         }
       },
       "crop": {
         "bytes": 1794204,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 49.639,
-          "p95Ms": 59.206,
-          "maxMs": 63.36,
-          "meanMs": 50.509
+          "medianMs": 66.557,
+          "p95Ms": 77.068,
+          "maxMs": 83.578,
+          "meanMs": 66.495
         },
         "pageRaf": {
-          "n": 91,
+          "n": 97,
           "medianMs": 16.7,
-          "p95Ms": 83.3,
-          "maxMs": 100.1,
-          "meanMs": 26.374
+          "p95Ms": 66.6,
+          "maxMs": 66.7,
+          "meanMs": 25.086
         },
         "relativeToLegacy": {
-          "medianRatio": 0.418,
-          "p95Ratio": 0.39
+          "medianRatio": 0.393,
+          "p95Ratio": 0.382
         }
       },
       "cssfill": {
         "bytes": 1481715,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 39.638,
-          "p95Ms": 48.626,
-          "maxMs": 49.136,
-          "meanMs": 40.294
+          "medianMs": 62.541,
+          "p95Ms": 71.17,
+          "maxMs": 71.186,
+          "meanMs": 60.308
         },
         "pageRaf": {
           "n": 145,
@@ -499,18 +499,18 @@
           "meanMs": 16.666
         },
         "relativeToLegacy": {
-          "medianRatio": 0.334,
-          "p95Ratio": 0.321
+          "medianRatio": 0.369,
+          "p95Ratio": 0.353
         }
       },
       "cssopacity": {
         "bytes": 1481705,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 40.087,
-          "p95Ms": 44.797,
-          "maxMs": 56.877,
-          "meanMs": 40.541
+          "medianMs": 62.157,
+          "p95Ms": 70.274,
+          "maxMs": 70.797,
+          "meanMs": 58.627
         },
         "pageRaf": {
           "n": 145,
@@ -520,39 +520,39 @@
           "meanMs": 16.666
         },
         "relativeToLegacy": {
-          "medianRatio": 0.338,
-          "p95Ratio": 0.295
+          "medianRatio": 0.367,
+          "p95Ratio": 0.349
         }
       },
       "csscrop": {
         "bytes": 1448755,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 41.413,
-          "p95Ms": 47.709,
-          "maxMs": 48.217,
-          "meanMs": 40.7
+          "medianMs": 62.154,
+          "p95Ms": 66.827,
+          "maxMs": 70.865,
+          "meanMs": 59.565
         },
         "pageRaf": {
-          "n": 145,
+          "n": 144,
           "medianMs": 16.7,
           "p95Ms": 16.7,
           "maxMs": 16.8,
-          "meanMs": 16.666
+          "meanMs": 16.667
         },
         "relativeToLegacy": {
-          "medianRatio": 0.349,
-          "p95Ratio": 0.314
+          "medianRatio": 0.367,
+          "p95Ratio": 0.332
         }
       },
       "still": {
         "bytes": 1771643,
         "seekAndCapture": {
           "n": 24,
-          "medianMs": 33.264,
-          "p95Ms": 45.56,
-          "maxMs": 51.177,
-          "meanMs": 34.663
+          "medianMs": 50.064,
+          "p95Ms": 66.693,
+          "maxMs": 66.927,
+          "meanMs": 52.725
         }
       }
     }
@@ -1058,10 +1058,10 @@
       "name": "legacy",
       "key": "800@1",
       "motion": {
-        "changedPixels": 3513,
-        "meanMaxChannelError": 1.961,
-        "portraitChangedPixels": 3513,
-        "portraitMeanMaxChannelError": 4.755,
+        "changedPixels": 3634,
+        "meanMaxChannelError": 2.004,
+        "portraitChangedPixels": 3634,
+        "portraitMeanMaxChannelError": 4.858,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1070,10 +1070,10 @@
       "name": "incumbent",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13506,
-        "meanMaxChannelError": 3.373,
-        "portraitChangedPixels": 13506,
-        "portraitMeanMaxChannelError": 8.177,
+        "changedPixels": 13995,
+        "meanMaxChannelError": 4.029,
+        "portraitChangedPixels": 13995,
+        "portraitMeanMaxChannelError": 9.766,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1082,10 +1082,10 @@
       "name": "maskpaint",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13669,
-        "meanMaxChannelError": 3.25,
-        "portraitChangedPixels": 13669,
-        "portraitMeanMaxChannelError": 7.879,
+        "changedPixels": 13518,
+        "meanMaxChannelError": 3.207,
+        "portraitChangedPixels": 13518,
+        "portraitMeanMaxChannelError": 7.774,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1094,10 +1094,10 @@
       "name": "paint",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13538,
-        "meanMaxChannelError": 3.185,
-        "portraitChangedPixels": 13538,
-        "portraitMeanMaxChannelError": 7.722,
+        "changedPixels": 13026,
+        "meanMaxChannelError": 2.909,
+        "portraitChangedPixels": 13026,
+        "portraitMeanMaxChannelError": 7.052,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1106,10 +1106,10 @@
       "name": "stroke",
       "key": "800@1",
       "motion": {
-        "changedPixels": 14520,
-        "meanMaxChannelError": 3.242,
-        "portraitChangedPixels": 14520,
-        "portraitMeanMaxChannelError": 7.86,
+        "changedPixels": 15113,
+        "meanMaxChannelError": 3.03,
+        "portraitChangedPixels": 15113,
+        "portraitMeanMaxChannelError": 7.344,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1118,10 +1118,10 @@
       "name": "runmask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13465,
-        "meanMaxChannelError": 3.495,
-        "portraitChangedPixels": 13465,
-        "portraitMeanMaxChannelError": 8.473,
+        "changedPixels": 13345,
+        "meanMaxChannelError": 2.982,
+        "portraitChangedPixels": 13345,
+        "portraitMeanMaxChannelError": 7.23,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1130,10 +1130,10 @@
       "name": "compactmask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13590,
-        "meanMaxChannelError": 3.485,
-        "portraitChangedPixels": 13590,
-        "portraitMeanMaxChannelError": 8.448,
+        "changedPixels": 13445,
+        "meanMaxChannelError": 3.152,
+        "portraitChangedPixels": 13445,
+        "portraitMeanMaxChannelError": 7.641,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1142,10 +1142,10 @@
       "name": "coarsemask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13847,
-        "meanMaxChannelError": 3.658,
-        "portraitChangedPixels": 13847,
-        "portraitMeanMaxChannelError": 8.868,
+        "changedPixels": 13550,
+        "meanMaxChannelError": 3.381,
+        "portraitChangedPixels": 13550,
+        "portraitMeanMaxChannelError": 8.197,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1154,10 +1154,10 @@
       "name": "clipmask",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13603,
-        "meanMaxChannelError": 3.463,
-        "portraitChangedPixels": 13603,
-        "portraitMeanMaxChannelError": 8.395,
+        "changedPixels": 13767,
+        "meanMaxChannelError": 3.308,
+        "portraitChangedPixels": 13767,
+        "portraitMeanMaxChannelError": 8.019,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1166,10 +1166,10 @@
       "name": "crop",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13606,
-        "meanMaxChannelError": 3.506,
-        "portraitChangedPixels": 13606,
-        "portraitMeanMaxChannelError": 8.5,
+        "changedPixels": 13730,
+        "meanMaxChannelError": 3.255,
+        "portraitChangedPixels": 13730,
+        "portraitMeanMaxChannelError": 7.892,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1178,10 +1178,10 @@
       "name": "cssfill",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13892,
-        "meanMaxChannelError": 4.47,
-        "portraitChangedPixels": 13892,
-        "portraitMeanMaxChannelError": 10.837,
+        "changedPixels": 13528,
+        "meanMaxChannelError": 3.165,
+        "portraitChangedPixels": 13528,
+        "portraitMeanMaxChannelError": 7.672,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1190,10 +1190,10 @@
       "name": "cssopacity",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13890,
-        "meanMaxChannelError": 4.407,
-        "portraitChangedPixels": 13890,
-        "portraitMeanMaxChannelError": 10.684,
+        "changedPixels": 13618,
+        "meanMaxChannelError": 3.202,
+        "portraitChangedPixels": 13618,
+        "portraitMeanMaxChannelError": 7.763,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1202,10 +1202,10 @@
       "name": "csscrop",
       "key": "800@1",
       "motion": {
-        "changedPixels": 13790,
-        "meanMaxChannelError": 4.421,
-        "portraitChangedPixels": 13790,
-        "portraitMeanMaxChannelError": 10.717,
+        "changedPixels": 13940,
+        "meanMaxChannelError": 3.932,
+        "portraitChangedPixels": 13940,
+        "portraitMeanMaxChannelError": 9.532,
         "portraitPixelCount": 100980
       },
       "pass": true
@@ -1214,10 +1214,10 @@
       "name": "legacy",
       "key": "342@2",
       "motion": {
-        "changedPixels": 2659,
-        "meanMaxChannelError": 2.023,
-        "portraitChangedPixels": 2659,
-        "portraitMeanMaxChannelError": 4.908,
+        "changedPixels": 2931,
+        "meanMaxChannelError": 2.226,
+        "portraitChangedPixels": 2931,
+        "portraitMeanMaxChannelError": 5.398,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1226,10 +1226,10 @@
       "name": "incumbent",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9957,
-        "meanMaxChannelError": 3.442,
-        "portraitChangedPixels": 9957,
-        "portraitMeanMaxChannelError": 8.349,
+        "changedPixels": 9854,
+        "meanMaxChannelError": 3.201,
+        "portraitChangedPixels": 9854,
+        "portraitMeanMaxChannelError": 7.765,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1238,10 +1238,10 @@
       "name": "maskpaint",
       "key": "342@2",
       "motion": {
-        "changedPixels": 10023,
-        "meanMaxChannelError": 3.537,
-        "portraitChangedPixels": 10023,
-        "portraitMeanMaxChannelError": 8.579,
+        "changedPixels": 9789,
+        "meanMaxChannelError": 3.068,
+        "portraitChangedPixels": 9789,
+        "portraitMeanMaxChannelError": 7.442,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1250,10 +1250,10 @@
       "name": "paint",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9942,
-        "meanMaxChannelError": 3.298,
-        "portraitChangedPixels": 9942,
-        "portraitMeanMaxChannelError": 7.999,
+        "changedPixels": 9474,
+        "meanMaxChannelError": 2.902,
+        "portraitChangedPixels": 9474,
+        "portraitMeanMaxChannelError": 7.039,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1262,10 +1262,10 @@
       "name": "stroke",
       "key": "342@2",
       "motion": {
-        "changedPixels": 14867,
-        "meanMaxChannelError": 3.521,
-        "portraitChangedPixels": 14867,
-        "portraitMeanMaxChannelError": 8.541,
+        "changedPixels": 14699,
+        "meanMaxChannelError": 3.125,
+        "portraitChangedPixels": 14699,
+        "portraitMeanMaxChannelError": 7.58,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1274,10 +1274,10 @@
       "name": "runmask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9984,
-        "meanMaxChannelError": 3.59,
-        "portraitChangedPixels": 9984,
-        "portraitMeanMaxChannelError": 8.707,
+        "changedPixels": 9910,
+        "meanMaxChannelError": 3.218,
+        "portraitChangedPixels": 9910,
+        "portraitMeanMaxChannelError": 7.805,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1286,10 +1286,10 @@
       "name": "compactmask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9892,
-        "meanMaxChannelError": 3.428,
-        "portraitChangedPixels": 9892,
-        "portraitMeanMaxChannelError": 8.314,
+        "changedPixels": 9986,
+        "meanMaxChannelError": 3.175,
+        "portraitChangedPixels": 9986,
+        "portraitMeanMaxChannelError": 7.702,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1298,10 +1298,10 @@
       "name": "coarsemask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9979,
-        "meanMaxChannelError": 3.461,
-        "portraitChangedPixels": 9979,
-        "portraitMeanMaxChannelError": 8.395,
+        "changedPixels": 9964,
+        "meanMaxChannelError": 2.953,
+        "portraitChangedPixels": 9964,
+        "portraitMeanMaxChannelError": 7.163,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1310,10 +1310,10 @@
       "name": "clipmask",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9994,
-        "meanMaxChannelError": 3.607,
-        "portraitChangedPixels": 9994,
-        "portraitMeanMaxChannelError": 8.748,
+        "changedPixels": 9696,
+        "meanMaxChannelError": 3.036,
+        "portraitChangedPixels": 9696,
+        "portraitMeanMaxChannelError": 7.364,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1322,10 +1322,10 @@
       "name": "crop",
       "key": "342@2",
       "motion": {
-        "changedPixels": 9957,
-        "meanMaxChannelError": 3.567,
-        "portraitChangedPixels": 9957,
-        "portraitMeanMaxChannelError": 8.653,
+        "changedPixels": 9860,
+        "meanMaxChannelError": 3.143,
+        "portraitChangedPixels": 9860,
+        "portraitMeanMaxChannelError": 7.623,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1334,10 +1334,10 @@
       "name": "cssfill",
       "key": "342@2",
       "motion": {
-        "changedPixels": 10056,
-        "meanMaxChannelError": 4.175,
-        "portraitChangedPixels": 10056,
-        "portraitMeanMaxChannelError": 10.126,
+        "changedPixels": 10226,
+        "meanMaxChannelError": 3.757,
+        "portraitChangedPixels": 10226,
+        "portraitMeanMaxChannelError": 9.114,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1346,10 +1346,10 @@
       "name": "cssopacity",
       "key": "342@2",
       "motion": {
-        "changedPixels": 10256,
-        "meanMaxChannelError": 4.167,
-        "portraitChangedPixels": 10256,
-        "portraitMeanMaxChannelError": 10.107,
+        "changedPixels": 10159,
+        "meanMaxChannelError": 3.664,
+        "portraitChangedPixels": 10159,
+        "portraitMeanMaxChannelError": 8.888,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1358,10 +1358,10 @@
       "name": "csscrop",
       "key": "342@2",
       "motion": {
-        "changedPixels": 10226,
-        "meanMaxChannelError": 4.563,
-        "portraitChangedPixels": 10226,
-        "portraitMeanMaxChannelError": 11.067,
+        "changedPixels": 10133,
+        "meanMaxChannelError": 3.676,
+        "portraitChangedPixels": 10133,
+        "portraitMeanMaxChannelError": 8.917,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -1685,9 +1685,9 @@
       "name": "stroke",
       "time": 13.2,
       "error": {
-        "changedPixels": 24826,
+        "changedPixels": 24827,
         "meanMaxChannelError": 2.758,
-        "portraitChangedPixels": 24826,
+        "portraitChangedPixels": 24827,
         "portraitMeanMaxChannelError": 6.685,
         "portraitPixelCount": 100980
       },
@@ -2858,7 +2858,7 @@
         "changedPixels": 0,
         "meanMaxChannelError": 0,
         "portraitChangedPixels": 0,
-        "portraitMeanMaxChannelError": 0,
+        "portraitMeanMaxChannelError": 0.001,
         "portraitPixelCount": 73884
       },
       "pass": true
@@ -2972,10 +2972,10 @@
       "name": "stroke",
       "time": 13.2,
       "error": {
-        "changedPixels": 27778,
+        "changedPixels": 27777,
         "meanMaxChannelError": 2.498,
-        "portraitChangedPixels": 27778,
-        "portraitMeanMaxChannelError": 6.054,
+        "portraitChangedPixels": 27777,
+        "portraitMeanMaxChannelError": 6.055,
         "portraitPixelCount": 73884
       },
       "pass": false
@@ -3974,72 +3974,72 @@
   "reducedMotionVerified": true,
   "candidateScores": [
     {
-      "name": "cssfill",
-      "valid": true,
-      "relativeScore": 0.322,
-      "relativeToIncumbent": 0.725
-    },
-    {
       "name": "csscrop",
       "valid": true,
-      "relativeScore": 0.325,
-      "relativeToIncumbent": 0.732
+      "relativeScore": 0.36,
+      "relativeToIncumbent": 0.963
+    },
+    {
+      "name": "cssfill",
+      "valid": true,
+      "relativeScore": 0.366,
+      "relativeToIncumbent": 0.978
     },
     {
       "name": "cssopacity",
       "valid": true,
-      "relativeScore": 0.339,
-      "relativeToIncumbent": 0.763
+      "relativeScore": 0.368,
+      "relativeToIncumbent": 0.986
     },
     {
       "name": "coarsemask",
       "valid": false,
-      "relativeScore": 0.408,
-      "relativeToIncumbent": 0.917
-    },
-    {
-      "name": "crop",
-      "valid": true,
-      "relativeScore": 0.436,
-      "relativeToIncumbent": 0.982
-    },
-    {
-      "name": "maskpaint",
-      "valid": true,
-      "relativeScore": 0.438,
-      "relativeToIncumbent": 0.986
-    },
-    {
-      "name": "runmask",
-      "valid": true,
-      "relativeScore": 0.439,
-      "relativeToIncumbent": 0.988
+      "relativeScore": 0.372,
+      "relativeToIncumbent": 0.995
     },
     {
       "name": "clipmask",
       "valid": true,
-      "relativeScore": 0.461,
-      "relativeToIncumbent": 1.037
+      "relativeScore": 0.431,
+      "relativeToIncumbent": 1.152
     },
     {
       "name": "compactmask",
       "valid": true,
-      "relativeScore": 0.464,
-      "relativeToIncumbent": 1.045
+      "relativeScore": 0.433,
+      "relativeToIncumbent": 1.158
+    },
+    {
+      "name": "crop",
+      "valid": true,
+      "relativeScore": 0.447,
+      "relativeToIncumbent": 1.197
+    },
+    {
+      "name": "runmask",
+      "valid": true,
+      "relativeScore": 0.448,
+      "relativeToIncumbent": 1.198
+    },
+    {
+      "name": "maskpaint",
+      "valid": true,
+      "relativeScore": 0.45,
+      "relativeToIncumbent": 1.206
     },
     {
       "name": "paint",
       "valid": true,
-      "relativeScore": 0.495,
-      "relativeToIncumbent": 1.114
+      "relativeScore": 0.586,
+      "relativeToIncumbent": 1.568
     },
     {
       "name": "stroke",
       "valid": false,
-      "relativeScore": 0.685,
-      "relativeToIncumbent": 1.542
+      "relativeScore": 0.734,
+      "relativeToIncumbent": 1.965
     }
   ],
   "selectedRenderer": "cssfill",
-  "retainedIncumbent": false
+  "retainedIncumbent": true
 }
