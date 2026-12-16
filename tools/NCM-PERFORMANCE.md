@@ -27,3 +27,35 @@ The crop candidate removes only rectangular subpaths wholly outside the authored
 The static fallback is generated separately from the authored profile-still.svg by removing its explicitly hidden source master and transplanting the one externally referenced clip. It is compared pixel-for-pixel with the master before publication. The authored master remains the compiler input.
 
 Local evidence in assets/ncm-encoding-local.json covers nine phases at 800@1, 342@2 and 1100@2. CI uses one live document for timing (no tab-switch or simultaneous renderer interference), three balanced-order rounds, a warmup, and per-resolution median/p95 regression guards in addition to the 5% aggregate threshold. Timing includes PNG readback, and does not establish display FPS.
+
+## Free-running FPS certification
+
+The prior seek-and-screenshot score is not an FPS measurement. The FPS harness now runs the SVG as a normal image in a single active page, records timestamped Chromium compositor DrawFrame and GPU DrawAndSwap events without screenshots during tracing, then separately measures changing image payload delivery via CDP screencast. The full-profile configurations use the actual README HTML and all 14 project cards with responsive image sources. The benchmark records asset hashes, browser, OS, CPU, GPU and marked trace duration. The measured compositor/swap rates are not physical monitor scanout; screencast delivery is also subject to capture overhead.
+
+Local Chrome 159 tests on the Windows workstation:
+
+| Case | Draw FPS | P95 draw gap (ms) |
+| --- | ---: | ---: |
+| Old SMIL coverage mask (image) | 12.76 | 127.82 |
+| Published CSS coverage mask (image) | 41.63 | 44.77 |
+| Published CSS coverage mask (inline) | 60.04 | 16.79 |
+| Minimal CSS rectangle (image) | 45.62 | 40.06 |
+| Minimal CSS rectangle (inline) | 60.01 | 16.82 |
+| Full README desktop | 43.35 | 42.61 |
+| Full README mobile viewport | 42.08 | 42.86 |
+
+These results identify a major SVG-as-image scheduling constraint in this Chromium configuration; they do not establish a universal browser ceiling. Reducing circles into compound paths approximately halved measured document paint and raster work but did not improve frame delivery and changed the facial detail. The weighted Ward trajectory clustering, direct-color CSS renderer, index-coded vector filter and precomputed raster coverage atlas are retained as reproducible experiments, not as the published image. No tested alternative demonstrated a repeatable fidelity-qualified FPS improvement across the full README.
+
+The CI publication gate now checks two reversed-order free-running frame-delivery trials at desktop/mobile hero and full-profile sizes. It requires at least 95% of incumbent draw and swap throughput, no more than 110% of incumbent P95 draw gap, and at least 90% of incumbent changing screencast delivery. Missing or mismatched evidence fails closed; a rejected candidate is restored to the previously published SVG. The thresholds are conservative noise margins rather than claims of statistical significance.
+
+Reproduce:
+```sh
+node tools/benchmark-ncm-fps.mjs --variants=incumbent,controlcss,controlsmil --configs=800@1-hero,800@1-inlineplay --seconds=4
+node tools/build-ncm-vector-fps.mjs
+node tools/build-ncm-ward.mjs
+node tools/build-ncm-lut.mjs
+node tools/build-ncm-atlas.mjs
+node tools/build-ncm-circle-batches.mjs
+```
+
+The experiment builders consume .preview/ncm-maskpaint.svg (and related candidates) from capture-ncm-webgl.mjs. Local evidence: assets/ncm-fps-local.json. The current primary asset remains fully vector; the experimental atlas samples only the coverage mask and was not published because it failed fidelity checks.

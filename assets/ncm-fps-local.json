@@ -1,0 +1,3591 @@
+{
+  "schema": 1,
+  "scope": "Windows workstation Chrome 159 headless; free-running compositor and separate CDP screencast. Display swap is a proxy, not physical scanout. First historical run used pre-CSS maskpaint, later runs used published cssfill. Full profile uses actual README HTML and local assets, not GitHub shell.",
+  "reports": {
+    "historical": {
+      "browser": "159.0.8154.59",
+      "platform": "win32",
+      "traceSeconds": 4,
+      "method": "Actual compositor DrawFrame/Display::DrawAndSwap rates in a marked free-running CDP trace; separate screencast delivery and pixel evidence; headless Chrome, not physical scanout.",
+      "configs": {
+        "800@1-hero": {
+          "incumbent": {
+            "bytes": 1827164,
+            "fidelity": {
+              "maxMAE": 0.0001287383640324817,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.075,
+              "wallSeconds": 4.075,
+              "traceEvents": 43711,
+              "rendererTree": "52112:1",
+              "drawFrames": 52,
+              "drawFPS": 12.762,
+              "drawGap": {
+                "n": 51,
+                "medianMs": 77.855,
+                "p95Ms": 127.82,
+                "totalMs": 3949.846
+              },
+              "beginFrames": 112,
+              "beginFPS": 27.486,
+              "beginIntervalMs": 16.698,
+              "swapFrames": 53,
+              "swapFPS": 13.007,
+              "swapGap": {
+                "n": 52,
+                "medianMs": 76.982,
+                "p95Ms": 127.823,
+                "totalMs": 3949.831
+              },
+              "expectedMissedIntervals": 185,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 62,
+                "STATE_NO_UPDATE_DESIRED": 47,
+                "STATE_DROPPED": 12
+              },
+              "documentPaint": {
+                "n": 51,
+                "medianMs": 1.251,
+                "p95Ms": 2.133,
+                "totalMs": 71.553
+              },
+              "rasterWork": {
+                "n": 103,
+                "medianMs": 0.456,
+                "p95Ms": 0.703,
+                "totalMs": 49.378
+              }
+            },
+            "stream": {
+              "delivered": 25,
+              "changedPayloads": 25,
+              "wallSeconds": 4.004,
+              "deliveredFPS": 6.244,
+              "changedPayloadFPS": 6.244,
+              "timestampSpan": 3.881,
+              "encodedBytes": 934960,
+              "ackErrors": 0
+            }
+          },
+          "csscrop": {
+            "bytes": 1448755,
+            "fidelity": {
+              "maxMAE": 0.00014854426619132502,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.00014854426619132502,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.008,
+              "traceEvents": 68979,
+              "rendererTree": "52112:1",
+              "drawFrames": 169,
+              "drawFPS": 42.164,
+              "drawGap": {
+                "n": 168,
+                "medianMs": 18.947,
+                "p95Ms": 45.053,
+                "totalMs": 3996.223
+              },
+              "beginFrames": 205,
+              "beginFPS": 51.146,
+              "beginIntervalMs": 16.673,
+              "swapFrames": 169,
+              "swapFPS": 42.164,
+              "swapGap": {
+                "n": 168,
+                "medianMs": 18.866,
+                "p95Ms": 45.163,
+                "totalMs": 3996.145
+              },
+              "expectedMissedIntervals": 64,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 169,
+                "STATE_NO_UPDATE_DESIRED": 35
+              },
+              "documentPaint": {
+                "n": 168,
+                "medianMs": 1.401,
+                "p95Ms": 2.217,
+                "totalMs": 253.632
+              },
+              "rasterWork": {
+                "n": 338,
+                "medianMs": 0.45,
+                "p95Ms": 0.666,
+                "totalMs": 156.918
+              }
+            },
+            "stream": {
+              "delivered": 163,
+              "changedPayloads": 163,
+              "wallSeconds": 4.008,
+              "deliveredFPS": 40.664,
+              "changedPayloadFPS": 40.664,
+              "timestampSpan": 3.983,
+              "encodedBytes": 6096476,
+              "ackErrors": 0
+            }
+          },
+          "atlas24": {
+            "bytes": 2780460,
+            "fidelity": {
+              "maxMAE": 7.362962962962963,
+              "maxChanged": 0.24472172707466824,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 2.726044761338879,
+                  "roiChanged": 0.1904832640126758
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 5.568112497524262,
+                  "roiChanged": 0.2217567835214894
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 7.242414339473163,
+                  "roiChanged": 0.24243414537532185
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 7.362962962962963,
+                  "roiChanged": 0.24472172707466824
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 7.27671816201228,
+                  "roiChanged": 0.24306793424440484
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 6.561982570806101,
+                  "roiChanged": 0.23396712220241633
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 6.481293325410973,
+                  "roiChanged": 0.22949098831451772
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 6.118706674589028,
+                  "roiChanged": 0.22896613190730838
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.011,
+              "wallSeconds": 4.011,
+              "traceEvents": 47601,
+              "rendererTree": "52112:1",
+              "drawFrames": 97,
+              "drawFPS": 24.181,
+              "drawGap": {
+                "n": 96,
+                "medianMs": 39.562,
+                "p95Ms": 61.558,
+                "totalMs": 3981.317
+              },
+              "beginFrames": 172,
+              "beginFPS": 42.878,
+              "beginIntervalMs": 16.679,
+              "swapFrames": 98,
+              "swapFPS": 24.43,
+              "swapGap": {
+                "n": 97,
+                "medianMs": 39.561,
+                "p95Ms": 61.573,
+                "totalMs": 3981.264
+              },
+              "expectedMissedIntervals": 154,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 112,
+                "STATE_NO_UPDATE_DESIRED": 58,
+                "STATE_DROPPED": 4
+              },
+              "documentPaint": {
+                "n": 97,
+                "medianMs": 1.084,
+                "p95Ms": 1.841,
+                "totalMs": 114.344
+              },
+              "rasterWork": {
+                "n": 192,
+                "medianMs": 0.386,
+                "p95Ms": 0.729,
+                "totalMs": 82.425
+              }
+            },
+            "stream": {
+              "delivered": 96,
+              "changedPayloads": 96,
+              "wallSeconds": 4.008,
+              "deliveredFPS": 23.95,
+              "changedPayloadFPS": 23.95,
+              "timestampSpan": 3.974,
+              "encodedBytes": 3629060,
+              "ackErrors": 0
+            }
+          },
+          "atlas30": {
+            "bytes": 3246160,
+            "fidelity": {
+              "maxMAE": 7.32037037037037,
+              "maxChanged": 0.24564270152505446,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 4.167954050306991,
+                  "roiChanged": 0.20682313329372154
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 5.574440483264013,
+                  "roiChanged": 0.22449990097048922
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 7.310209942562884,
+                  "roiChanged": 0.24219647454941573
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 7.32037037037037,
+                  "roiChanged": 0.24458308575955634
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 7.251277480689246,
+                  "roiChanged": 0.24564270152505446
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 6.748187759952466,
+                  "roiChanged": 0.23282828282828283
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 6.399098831451773,
+                  "roiChanged": 0.23148148148148148
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 6.116042780748663,
+                  "roiChanged": 0.22964943553178846
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.008,
+              "traceEvents": 56531,
+              "rendererTree": "52112:1",
+              "drawFrames": 120,
+              "drawFPS": 29.939,
+              "drawGap": {
+                "n": 119,
+                "medianMs": 31.46,
+                "p95Ms": 50.382,
+                "totalMs": 3956.018
+              },
+              "beginFrames": 189,
+              "beginFPS": 47.154,
+              "beginIntervalMs": 16.675,
+              "swapFrames": 121,
+              "swapFPS": 30.189,
+              "swapGap": {
+                "n": 120,
+                "medianMs": 31.307,
+                "p95Ms": 49.37,
+                "totalMs": 3955.975
+              },
+              "expectedMissedIntervals": 117,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 138,
+                "STATE_NO_UPDATE_DESIRED": 50
+              },
+              "documentPaint": {
+                "n": 121,
+                "medianMs": 1.188,
+                "p95Ms": 1.801,
+                "totalMs": 153.291
+              },
+              "rasterWork": {
+                "n": 240,
+                "medianMs": 0.418,
+                "p95Ms": 0.61,
+                "totalMs": 102.33
+              }
+            },
+            "stream": {
+              "delivered": 121,
+              "changedPayloads": 121,
+              "wallSeconds": 4.013,
+              "deliveredFPS": 30.149,
+              "changedPayloadFPS": 30.149,
+              "timestampSpan": 3.995,
+              "encodedBytes": 4572812,
+              "ackErrors": 0
+            }
+          },
+          "atlas60": {
+            "bytes": 5488748,
+            "fidelity": {
+              "maxMAE": 7.067419290948703,
+              "maxChanged": 0.2404040404040404,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 5.170825906120024,
+                  "roiChanged": 0.2129431570608041
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 4.873786888492771,
+                  "roiChanged": 0.21851851851851853
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 6.748940384234502,
+                  "roiChanged": 0.23469994058229351
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 7.067419290948703,
+                  "roiChanged": 0.24033471974648446
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 6.971935036640919,
+                  "roiChanged": 0.2404040404040404
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 6.693127351950881,
+                  "roiChanged": 0.23740344622697565
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 6.857961972667855,
+                  "roiChanged": 0.23055060408001585
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 5.97843137254902,
+                  "roiChanged": 0.2282036046741929
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.008,
+              "traceEvents": 79312,
+              "rendererTree": "52112:1",
+              "drawFrames": 186,
+              "drawFPS": 46.404,
+              "drawGap": {
+                "n": 185,
+                "medianMs": 16.935,
+                "p95Ms": 43.499,
+                "totalMs": 3973.287
+              },
+              "beginFrames": 214,
+              "beginFPS": 53.39,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 186,
+              "swapFPS": 46.404,
+              "swapGap": {
+                "n": 185,
+                "medianMs": 16.953,
+                "p95Ms": 43.502,
+                "totalMs": 3973.267
+              },
+              "expectedMissedIntervals": 50,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 188,
+                "STATE_NO_UPDATE_DESIRED": 26
+              },
+              "documentPaint": {
+                "n": 186,
+                "medianMs": 1.193,
+                "p95Ms": 1.968,
+                "totalMs": 239.041
+              },
+              "rasterWork": {
+                "n": 372,
+                "medianMs": 0.44,
+                "p95Ms": 0.658,
+                "totalMs": 167.06
+              }
+            },
+            "stream": {
+              "delivered": 179,
+              "changedPayloads": 179,
+              "wallSeconds": 4.001,
+              "deliveredFPS": 44.739,
+              "changedPayloadFPS": 44.739,
+              "timestampSpan": 3.997,
+              "encodedBytes": 6763536,
+              "ackErrors": 0
+            }
+          },
+          "still": {
+            "bytes": 944181,
+            "trace": {
+              "seconds": 4.003,
+              "wallSeconds": 4.002,
+              "traceEvents": 575,
+              "rendererTree": null,
+              "drawFrames": 0,
+              "drawFPS": 0,
+              "drawGap": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              },
+              "beginFrames": 0,
+              "beginFPS": 0,
+              "beginIntervalMs": 16.667,
+              "swapFrames": 1,
+              "swapFPS": 0.25,
+              "swapGap": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              },
+              "expectedMissedIntervals": 0,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 1
+              },
+              "documentPaint": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              },
+              "rasterWork": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              }
+            },
+            "stream": {
+              "delivered": 1,
+              "changedPayloads": 1,
+              "wallSeconds": 4.011,
+              "deliveredFPS": 0.249,
+              "changedPayloadFPS": 0.249,
+              "timestampSpan": 0,
+              "encodedBytes": 40788,
+              "ackErrors": 0
+            }
+          }
+        }
+      },
+      "gpu": {
+        "devices": [
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.22621.5415"
+          }
+        ],
+        "featureStatus": {
+          "2d_canvas": "enabled",
+          "direct_rendering_display_compositor": "disabled_off_ok",
+          "gpu_compositing": "enabled",
+          "multiple_raster_threads": "enabled_on",
+          "opengl": "enabled_on",
+          "rasterization": "enabled",
+          "skia_graphite": "enabled_on",
+          "trees_in_viz": "disabled_off",
+          "video_decode": "enabled",
+          "video_encode": "enabled",
+          "webgl": "enabled",
+          "webgpu": "enabled",
+          "webnn": "disabled_off"
+        }
+      },
+      "incumbentCommit": "4d3e82fe06dcf2240e8ba43045bd1f1f8a6b007b"
+    },
+    "vector": {
+      "browser": "159.0.8154.59",
+      "platform": "win32",
+      "traceSeconds": 4,
+      "method": "Actual compositor DrawFrame/Display::DrawAndSwap rates in a marked free-running CDP trace; separate screencast delivery and pixel evidence; headless Chrome, not physical scanout.",
+      "configs": {
+        "800@1-hero": {
+          "incumbent": {
+            "bytes": 1481715,
+            "fidelity": {
+              "maxMAE": 0.00014854426619132502,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.00014854426619132502,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.004,
+              "wallSeconds": 4.003,
+              "traceEvents": 68116,
+              "rendererTree": "48232:1",
+              "drawFrames": 166,
+              "drawFPS": 41.461,
+              "drawGap": {
+                "n": 165,
+                "medianMs": 19.178,
+                "p95Ms": 45.819,
+                "totalMs": 3993.115
+              },
+              "beginFrames": 203,
+              "beginFPS": 50.702,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 167,
+              "swapFPS": 41.711,
+              "swapGap": {
+                "n": 166,
+                "medianMs": 19.064,
+                "p95Ms": 45.892,
+                "totalMs": 3993.021
+              },
+              "expectedMissedIntervals": 65,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 165,
+                "STATE_NO_UPDATE_DESIRED": 37
+              },
+              "documentPaint": {
+                "n": 165,
+                "medianMs": 1.409,
+                "p95Ms": 2.231,
+                "totalMs": 242.758
+              },
+              "rasterWork": {
+                "n": 331,
+                "medianMs": 0.489,
+                "p95Ms": 0.683,
+                "totalMs": 165.143
+              }
+            },
+            "stream": {
+              "delivered": 167,
+              "changedPayloads": 167,
+              "wallSeconds": 4.007,
+              "deliveredFPS": 41.677,
+              "changedPayloadFPS": 41.677,
+              "timestampSpan": 4.002,
+              "encodedBytes": 6247588,
+              "ackErrors": 0
+            }
+          },
+          "csscrop": {
+            "bytes": 1448755,
+            "fidelity": {
+              "maxMAE": 0.00014854426619132502,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.00014854426619132502,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.00003961180431768667,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.013,
+              "wallSeconds": 4.012,
+              "traceEvents": 66540,
+              "rendererTree": "48232:1",
+              "drawFrames": 161,
+              "drawFPS": 40.124,
+              "drawGap": {
+                "n": 160,
+                "medianMs": 20.129,
+                "p95Ms": 44.92,
+                "totalMs": 3999.534
+              },
+              "beginFrames": 202,
+              "beginFPS": 50.342,
+              "beginIntervalMs": 16.673,
+              "swapFrames": 161,
+              "swapFPS": 40.124,
+              "swapGap": {
+                "n": 160,
+                "medianMs": 20.18,
+                "p95Ms": 44.81,
+                "totalMs": 3999.544
+              },
+              "expectedMissedIntervals": 71,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 162,
+                "STATE_NO_UPDATE_DESIRED": 39
+              },
+              "documentPaint": {
+                "n": 161,
+                "medianMs": 1.541,
+                "p95Ms": 2.817,
+                "totalMs": 281.587
+              },
+              "rasterWork": {
+                "n": 322,
+                "medianMs": 0.493,
+                "p95Ms": 0.694,
+                "totalMs": 161.974
+              }
+            },
+            "stream": {
+              "delivered": 167,
+              "changedPayloads": 167,
+              "wallSeconds": 4.002,
+              "deliveredFPS": 41.726,
+              "changedPayloadFPS": 41.726,
+              "timestampSpan": 3.979,
+              "encodedBytes": 6245472,
+              "ackErrors": 0
+            }
+          },
+          "directcss": {
+            "bytes": 1384612,
+            "fidelity": {
+              "maxMAE": 1.618736383442266,
+              "maxChanged": 0.07674787086551793,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 1.618736383442266,
+                  "roiChanged": 0.05674390968508616
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.2343929490988315,
+                  "roiChanged": 0.07674787086551793
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.1184194890077244,
+                  "roiChanged": 0.07083580907110319
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.1106258665082194,
+                  "roiChanged": 0.07155872449990097
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.0863438304614774,
+                  "roiChanged": 0.07089522677757971
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.133184789067142,
+                  "roiChanged": 0.07052881758764112
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.1038918597742127,
+                  "roiChanged": 0.07182610417904535
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.139879183996831,
+                  "roiChanged": 0.07512378688849278
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.031,
+              "wallSeconds": 4.031,
+              "traceEvents": 70261,
+              "rendererTree": "48232:1",
+              "drawFrames": 170,
+              "drawFPS": 42.174,
+              "drawGap": {
+                "n": 169,
+                "medianMs": 19.951,
+                "p95Ms": 48.739,
+                "totalMs": 3990.541
+              },
+              "beginFrames": 218,
+              "beginFPS": 54.082,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 171,
+              "swapFPS": 42.422,
+              "swapGap": {
+                "n": 170,
+                "medianMs": 19.859,
+                "p95Ms": 48.723,
+                "totalMs": 3990.389
+              },
+              "expectedMissedIntervals": 53,
+              "pipelineStates": {
+                "STATE_NO_UPDATE_DESIRED": 21,
+                "STATE_PRESENTED_ALL": 194,
+                "STATE_DROPPED": 4
+              },
+              "documentPaint": {
+                "n": 170,
+                "medianMs": 2.758,
+                "p95Ms": 3.431,
+                "totalMs": 481.571
+              },
+              "rasterWork": {
+                "n": 340,
+                "medianMs": 1.107,
+                "p95Ms": 1.602,
+                "totalMs": 370.001
+              }
+            },
+            "stream": {
+              "delivered": 166,
+              "changedPayloads": 166,
+              "wallSeconds": 4.008,
+              "deliveredFPS": 41.414,
+              "changedPayloadFPS": 41.414,
+              "timestampSpan": 3.961,
+              "encodedBytes": 6307328,
+              "ackErrors": 0
+            }
+          },
+          "directclip": {
+            "bytes": 1391592,
+            "fidelity": {
+              "maxMAE": 1.6306100217864923,
+              "maxChanged": 0.07760942760942761,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 1.6306100217864923,
+                  "roiChanged": 0.057625272331154685
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.2557239057239058,
+                  "roiChanged": 0.07760942760942761
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.137205387205387,
+                  "roiChanged": 0.07112299465240642
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.129778173895821,
+                  "roiChanged": 0.0722618340265399
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.1037631214101802,
+                  "roiChanged": 0.07149930679342444
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.1504060209942564,
+                  "roiChanged": 0.07114280055456526
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.1223905723905725,
+                  "roiChanged": 0.07249950485244602
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.159912854030501,
+                  "roiChanged": 0.07581699346405228
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.019,
+              "wallSeconds": 4.019,
+              "traceEvents": 71768,
+              "rendererTree": "48232:1",
+              "drawFrames": 174,
+              "drawFPS": 43.297,
+              "drawGap": {
+                "n": 173,
+                "medianMs": 20.559,
+                "p95Ms": 49.864,
+                "totalMs": 3996.772
+              },
+              "beginFrames": 222,
+              "beginFPS": 55.241,
+              "beginIntervalMs": 16.668,
+              "swapFrames": 175,
+              "swapFPS": 43.546,
+              "swapGap": {
+                "n": 174,
+                "medianMs": 20.37,
+                "p95Ms": 49.974,
+                "totalMs": 3996.675
+              },
+              "expectedMissedIntervals": 39,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 204,
+                "STATE_NO_UPDATE_DESIRED": 17,
+                "STATE_DROPPED": 1
+              },
+              "documentPaint": {
+                "n": 173,
+                "medianMs": 2.951,
+                "p95Ms": 3.567,
+                "totalMs": 520.842
+              },
+              "rasterWork": {
+                "n": 348,
+                "medianMs": 1.156,
+                "p95Ms": 1.709,
+                "totalMs": 401.301
+              }
+            },
+            "stream": {
+              "delivered": 144,
+              "changedPayloads": 144,
+              "wallSeconds": 4.015,
+              "deliveredFPS": 35.863,
+              "changedPayloadFPS": 35.863,
+              "timestampSpan": 3.972,
+              "encodedBytes": 5471272,
+              "ackErrors": 0
+            }
+          },
+          "directopacity": {
+            "bytes": 1384602,
+            "fidelity": {
+              "maxMAE": 8.761764705882353,
+              "maxChanged": 0.3139928698752228,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 8.761764705882353,
+                  "roiChanged": 0.3139928698752228
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 4.360011883541295,
+                  "roiChanged": 0.2505050505050505
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 3.500960586254704,
+                  "roiChanged": 0.21264606852842147
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 3.406575559516736,
+                  "roiChanged": 0.21081402257872847
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 3.25205981382452,
+                  "roiChanged": 0.20551594375123786
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 3.580154486036839,
+                  "roiChanged": 0.21428995840760548
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 3.314983164983165,
+                  "roiChanged": 0.2080411962764904
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 3.6752822341057634,
+                  "roiChanged": 0.22556941968706676
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.007,
+              "traceEvents": 70806,
+              "rendererTree": "48232:1",
+              "drawFrames": 161,
+              "drawFPS": 40.174,
+              "drawGap": {
+                "n": 160,
+                "medianMs": 20.674,
+                "p95Ms": 44.987,
+                "totalMs": 3952.705
+              },
+              "beginFrames": 207,
+              "beginFPS": 51.653,
+              "beginIntervalMs": 16.671,
+              "swapFrames": 161,
+              "swapFPS": 40.174,
+              "swapGap": {
+                "n": 160,
+                "medianMs": 20.5,
+                "p95Ms": 44.68,
+                "totalMs": 3952.698
+              },
+              "expectedMissedIntervals": 66,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 171,
+                "STATE_NO_UPDATE_DESIRED": 33,
+                "STATE_DROPPED": 2
+              },
+              "documentPaint": {
+                "n": 161,
+                "medianMs": 0.912,
+                "p95Ms": 1.286,
+                "totalMs": 154.034
+              },
+              "rasterWork": {
+                "n": 322,
+                "medianMs": 1.566,
+                "p95Ms": 2.006,
+                "totalMs": 480.803
+              }
+            },
+            "stream": {
+              "delivered": 160,
+              "changedPayloads": 160,
+              "wallSeconds": 4.003,
+              "deliveredFPS": 39.967,
+              "changedPayloadFPS": 39.967,
+              "timestampSpan": 3.983,
+              "encodedBytes": 6075072,
+              "ackErrors": 0
+            }
+          },
+          "cssrun": {
+            "bytes": 1431571,
+            "fidelity": {
+              "maxMAE": 0.0004555357496533967,
+              "maxChanged": 0.00004951475539710834,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0004555357496533967,
+                  "roiChanged": 0.00004951475539710834
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.0004258268964151317,
+                  "roiChanged": 0.00003961180431768667
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.00014854426619132502,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.00024757377698554167,
+                  "roiChanged": 0.000019805902158843335
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000029708853238265002,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0.000019805902158843335
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.00029708853238265005,
+                  "roiChanged": 0.000019805902158843335
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.0003069914834620717,
+                  "roiChanged": 0.00003961180431768667
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.007,
+              "traceEvents": 69403,
+              "rendererTree": "48232:1",
+              "drawFrames": 170,
+              "drawFPS": 42.42,
+              "drawGap": {
+                "n": 169,
+                "medianMs": 18.642,
+                "p95Ms": 44.226,
+                "totalMs": 3982.987
+              },
+              "beginFrames": 205,
+              "beginFPS": 51.153,
+              "beginIntervalMs": 16.668,
+              "swapFrames": 170,
+              "swapFPS": 42.42,
+              "swapGap": {
+                "n": 169,
+                "medianMs": 18.654,
+                "p95Ms": 44.229,
+                "totalMs": 3982.955
+              },
+              "expectedMissedIntervals": 62,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 169,
+                "STATE_NO_UPDATE_DESIRED": 35
+              },
+              "documentPaint": {
+                "n": 170,
+                "medianMs": 1.384,
+                "p95Ms": 2.067,
+                "totalMs": 246.363
+              },
+              "rasterWork": {
+                "n": 340,
+                "medianMs": 0.502,
+                "p95Ms": 0.675,
+                "totalMs": 171.11
+              }
+            },
+            "stream": {
+              "delivered": 169,
+              "changedPayloads": 169,
+              "wallSeconds": 4.005,
+              "deliveredFPS": 42.2,
+              "changedPayloadFPS": 42.2,
+              "timestampSpan": 3.969,
+              "encodedBytes": 6320476,
+              "ackErrors": 0
+            }
+          },
+          "directcrop": {
+            "bytes": 1359542,
+            "fidelity": {
+              "maxMAE": 1.6310655575361457,
+              "maxChanged": 0.07762923351158646,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 1.6310655575361457,
+                  "roiChanged": 0.05764507823331353
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.2561497326203208,
+                  "roiChanged": 0.07762923351158646
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.137621311150723,
+                  "roiChanged": 0.07114280055456526
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.130204000792236,
+                  "roiChanged": 0.07228163992869875
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.1041889483065954,
+                  "roiChanged": 0.07151911269558328
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.1508318478906714,
+                  "roiChanged": 0.0711626064567241
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.1228163992869875,
+                  "roiChanged": 0.07251931075460487
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.1603386809269163,
+                  "roiChanged": 0.07583679936621113
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.008,
+              "traceEvents": 76133,
+              "rendererTree": "48232:1",
+              "drawFrames": 188,
+              "drawFPS": 46.903,
+              "drawGap": {
+                "n": 187,
+                "medianMs": 19.137,
+                "p95Ms": 41.488,
+                "totalMs": 3980.202
+              },
+              "beginFrames": 224,
+              "beginFPS": 55.885,
+              "beginIntervalMs": 16.668,
+              "swapFrames": 188,
+              "swapFPS": 46.903,
+              "swapGap": {
+                "n": 187,
+                "medianMs": 19.107,
+                "p95Ms": 41.487,
+                "totalMs": 3980.191
+              },
+              "expectedMissedIntervals": 33,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 207,
+                "STATE_NO_UPDATE_DESIRED": 16
+              },
+              "documentPaint": {
+                "n": 189,
+                "medianMs": 3.111,
+                "p95Ms": 3.786,
+                "totalMs": 595.989
+              },
+              "rasterWork": {
+                "n": 376,
+                "medianMs": 1.164,
+                "p95Ms": 1.775,
+                "totalMs": 436.184
+              }
+            },
+            "stream": {
+              "delivered": 143,
+              "changedPayloads": 143,
+              "wallSeconds": 4.014,
+              "deliveredFPS": 35.625,
+              "changedPayloadFPS": 35.625,
+              "timestampSpan": 3.969,
+              "encodedBytes": 5429508,
+              "ackErrors": 0
+            }
+          },
+          "cssruncrop": {
+            "bytes": 1398788,
+            "fidelity": {
+              "maxMAE": 0.0004555357496533967,
+              "maxChanged": 0.00004951475539710834,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0004555357496533967,
+                  "roiChanged": 0.00004951475539710834
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.0004258268964151317,
+                  "roiChanged": 0.00003961180431768667
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.00014854426619132502,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.00024757377698554167,
+                  "roiChanged": 0.000019805902158843335
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000029708853238265002,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0.000019805902158843335
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.00029708853238265005,
+                  "roiChanged": 0.000019805902158843335
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.0003069914834620717,
+                  "roiChanged": 0.00003961180431768667
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.007,
+              "wallSeconds": 4.007,
+              "traceEvents": 69447,
+              "rendererTree": "48232:1",
+              "drawFrames": 169,
+              "drawFPS": 42.174,
+              "drawGap": {
+                "n": 168,
+                "medianMs": 18.685,
+                "p95Ms": 43.924,
+                "totalMs": 3984.964
+              },
+              "beginFrames": 206,
+              "beginFPS": 51.408,
+              "beginIntervalMs": 16.671,
+              "swapFrames": 170,
+              "swapFPS": 42.424,
+              "swapGap": {
+                "n": 169,
+                "medianMs": 18.712,
+                "p95Ms": 43.951,
+                "totalMs": 3984.952
+              },
+              "expectedMissedIntervals": 63,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 170,
+                "STATE_NO_UPDATE_DESIRED": 35
+              },
+              "documentPaint": {
+                "n": 169,
+                "medianMs": 1.509,
+                "p95Ms": 2.083,
+                "totalMs": 263.125
+              },
+              "rasterWork": {
+                "n": 338,
+                "medianMs": 0.494,
+                "p95Ms": 0.692,
+                "totalMs": 167.718
+              }
+            },
+            "stream": {
+              "delivered": 169,
+              "changedPayloads": 169,
+              "wallSeconds": 4.007,
+              "deliveredFPS": 42.177,
+              "changedPayloadFPS": 42.177,
+              "timestampSpan": 4.003,
+              "encodedBytes": 6321948,
+              "ackErrors": 0
+            }
+          }
+        }
+      },
+      "gpu": {
+        "devices": [
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.22621.5415"
+          }
+        ],
+        "featureStatus": {
+          "2d_canvas": "enabled",
+          "direct_rendering_display_compositor": "disabled_off_ok",
+          "gpu_compositing": "enabled",
+          "multiple_raster_threads": "enabled_on",
+          "opengl": "enabled_on",
+          "rasterization": "enabled",
+          "skia_graphite": "enabled_on",
+          "trees_in_viz": "disabled_off",
+          "video_decode": "enabled",
+          "video_encode": "enabled",
+          "webgl": "enabled",
+          "webgpu": "enabled",
+          "webnn": "disabled_off"
+        }
+      },
+      "incumbentCommit": "68614b8"
+    },
+    "advanced": {
+      "browser": "159.0.8154.59",
+      "channel": "chrome",
+      "platform": "win32",
+      "os": "10.0.22631",
+      "cpu": "AMD Ryzen 9 5900X 12-Core Processor            ",
+      "logicalCPUs": 24,
+      "commit": "68614b8671270c0c911a4003fadc5c47a0acb521",
+      "assetHashes": {
+        "incumbent": "22ff9025fd4e7ae0fb9b19a7578a7a50a2882574407eac3c2c87eec0eeba9673",
+        "still": "4a3d0111e124195a0138ddb5b72b10d33b832b9ab9643584416af2eb4dbdd3ea",
+        "lut2": "41976f5bd21607c84aa76bfc7cb46fece79059960b89e565497b97d7f8e77685",
+        "lut3": "385fad4481f782ea3f71cc54674bf2ef555d43cf21ce5a2d1832732a537fa97b",
+        "luttable": "04d287d4f6ac72b09eb822638f43bede1543dec9c7d1cb733d74b745246866a1",
+        "ward400": "194537b310a3ad2698522ddca6dadae58e5bc0d600424f846ff5e4c8a64afaae",
+        "ward350": "38b77e91b5de3416edadf88852deb058d6388f3c90d7d698a166045e960c9fa1",
+        "ward300": "faa8f5de728ea23a136997d544c627c79bedf8e813cd152d21435fe5f3615b72",
+        "ward250": "2452742d3342fcebd70642e8d2782b41bad5b46d5039ebd971688ffd7dfb1304"
+      },
+      "traceSeconds": 4,
+      "method": "Actual compositor DrawFrame/Display::DrawAndSwap rates in a marked free-running CDP trace; separate screencast delivery and pixel evidence; headless Chrome, not physical scanout.",
+      "configs": {
+        "800@1-hero": {
+          "incumbent": {
+            "bytes": 1481715,
+            "fidelity": {
+              "maxMAE": 0.0001287383640324817,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.018,
+              "wallSeconds": 4.018,
+              "traceEvents": 68919,
+              "rendererTree": "46264:1",
+              "drawFrames": 168,
+              "drawFPS": 41.813,
+              "drawGap": {
+                "n": 167,
+                "medianMs": 18.883,
+                "p95Ms": 44.045,
+                "totalMs": 4005.133
+              },
+              "beginFrames": 204,
+              "beginFPS": 50.773,
+              "beginIntervalMs": 16.674,
+              "swapFrames": 168,
+              "swapFPS": 41.813,
+              "swapGap": {
+                "n": 167,
+                "medianMs": 18.93,
+                "p95Ms": 44.062,
+                "totalMs": 4005.018
+              },
+              "expectedMissedIntervals": 64,
+              "pipelineStates": {
+                "STATE_NO_UPDATE_DESIRED": 37,
+                "STATE_PRESENTED_ALL": 166
+              },
+              "documentPaint": {
+                "n": 167,
+                "medianMs": 1.344,
+                "p95Ms": 2.013,
+                "totalMs": 234.815
+              },
+              "rasterWork": {
+                "n": 334,
+                "medianMs": 0.459,
+                "p95Ms": 0.643,
+                "totalMs": 155.166
+              }
+            },
+            "stream": {
+              "delivered": 166,
+              "changedPayloads": 166,
+              "wallSeconds": 4.006,
+              "deliveredFPS": 41.44,
+              "changedPayloadFPS": 41.44,
+              "timestampSpan": 3.983,
+              "encodedBytes": 6208920,
+              "ackErrors": 0
+            }
+          },
+          "lut2": {
+            "bytes": 1763350,
+            "fidelity": {
+              "maxMAE": 3.3009704892057834,
+              "maxChanged": 0.10790255496137849,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.10386215092097445,
+                  "roiChanged": 0.00136660724896019
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 2.9651515151515153,
+                  "roiChanged": 0.10790255496137849
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 3.3009704892057834,
+                  "roiChanged": 0.10288175876411171
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 3.1878490790255496,
+                  "roiChanged": 0.10395127748068925
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 2.869092889681125,
+                  "roiChanged": 0.09989106753812636
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 3.1331055654585067,
+                  "roiChanged": 0.10171321053673994
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 2.8630223806694395,
+                  "roiChanged": 0.09921766686472569
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 3.105189146365617,
+                  "roiChanged": 0.1051693404634581
+                }
+              ]
+            }
+          },
+          "lut3": {
+            "bytes": 1763961,
+            "fidelity": {
+              "maxMAE": 1.971538918597742,
+              "maxChanged": 0.06979599920776391,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.005614973262032086,
+                  "roiChanged": 0.00020796197266785503
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.7420677361853834,
+                  "roiChanged": 0.06786492374727669
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.8890473361061597,
+                  "roiChanged": 0.06833036244800951
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.9092394533571004,
+                  "roiChanged": 0.06922162804515745
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.85188156070509,
+                  "roiChanged": 0.06621113091701326
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.971538918597742,
+                  "roiChanged": 0.0663200633788869
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.7403842345018816,
+                  "roiChanged": 0.06616161616161616
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.9303723509605863,
+                  "roiChanged": 0.06979599920776391
+                }
+              ]
+            }
+          },
+          "luttable": {
+            "bytes": 1774864,
+            "fidelity": {
+              "maxMAE": 1.6832937215290156,
+              "maxChanged": 0.06408199643493762,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0026044761338878987,
+                  "roiChanged": 0.00020796197266785503
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.4832739156268568,
+                  "roiChanged": 0.06209150326797386
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.6832937215290156,
+                  "roiChanged": 0.06408199643493762
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.6432857991681522,
+                  "roiChanged": 0.06297286591404239
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.6045454545454545,
+                  "roiChanged": 0.062398494751435926
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.6636363636363636,
+                  "roiChanged": 0.061794414735591205
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.5651119033471974,
+                  "roiChanged": 0.06253713606654783
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.667775797187562,
+                  "roiChanged": 0.06399286987522282
+                }
+              ]
+            }
+          },
+          "ward400": {
+            "bytes": 1423709,
+            "fidelity": {
+              "maxMAE": 0.08361061596355714,
+              "maxChanged": 0.007694592988710636,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0022083580907110317,
+                  "roiChanged": 0.0001881560705090117
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.08361061596355714,
+                  "roiChanged": 0.006486432957021193
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.07338086749851455,
+                  "roiChanged": 0.0064369182016240836
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.08123390770449594,
+                  "roiChanged": 0.007694592988710636
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.06353733412556942,
+                  "roiChanged": 0.0046444840562487625
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.07426223014458308,
+                  "roiChanged": 0.005684293919588038
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.0722618340265399,
+                  "roiChanged": 0.00570409982174688
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.08213507625272332,
+                  "roiChanged": 0.006674589027530204
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.009,
+              "wallSeconds": 4.009,
+              "traceEvents": 68333,
+              "rendererTree": "46264:1",
+              "drawFrames": 166,
+              "drawFPS": 41.41,
+              "drawGap": {
+                "n": 165,
+                "medianMs": 18.566,
+                "p95Ms": 44.021,
+                "totalMs": 3983.151
+              },
+              "beginFrames": 205,
+              "beginFPS": 51.139,
+              "beginIntervalMs": 16.672,
+              "swapFrames": 166,
+              "swapFPS": 41.41,
+              "swapGap": {
+                "n": 165,
+                "medianMs": 18.603,
+                "p95Ms": 44.035,
+                "totalMs": 3983.131
+              },
+              "expectedMissedIntervals": 71,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 169,
+                "STATE_NO_UPDATE_DESIRED": 35
+              },
+              "documentPaint": {
+                "n": 166,
+                "medianMs": 1.364,
+                "p95Ms": 2.073,
+                "totalMs": 244.968
+              },
+              "rasterWork": {
+                "n": 332,
+                "medianMs": 0.451,
+                "p95Ms": 0.663,
+                "totalMs": 155.023
+              }
+            },
+            "stream": {
+              "delivered": 166,
+              "changedPayloads": 166,
+              "wallSeconds": 4.015,
+              "deliveredFPS": 41.345,
+              "changedPayloadFPS": 41.345,
+              "timestampSpan": 3.987,
+              "encodedBytes": 6209784,
+              "ackErrors": 0
+            }
+          },
+          "ward350": {
+            "bytes": 1385179,
+            "fidelity": {
+              "maxMAE": 0.19376114081996434,
+              "maxChanged": 0.02023172905525847,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0024856407209348386,
+                  "roiChanged": 0.00020796197266785503
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.1697464844523668,
+                  "roiChanged": 0.01645870469399881
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.18442265795206972,
+                  "roiChanged": 0.01710239651416122
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.14006734006734006,
+                  "roiChanged": 0.014240443652208359
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.12799564270152505,
+                  "roiChanged": 0.01140819964349376
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.15860566448801744,
+                  "roiChanged": 0.014795008912655972
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.14964349376114083,
+                  "roiChanged": 0.015894236482471777
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.19376114081996434,
+                  "roiChanged": 0.02023172905525847
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.009,
+              "wallSeconds": 4.009,
+              "traceEvents": 69211,
+              "rendererTree": "46264:1",
+              "drawFrames": 169,
+              "drawFPS": 42.157,
+              "drawGap": {
+                "n": 168,
+                "medianMs": 18.314,
+                "p95Ms": 44.14,
+                "totalMs": 3982.9
+              },
+              "beginFrames": 206,
+              "beginFPS": 51.387,
+              "beginIntervalMs": 16.671,
+              "swapFrames": 170,
+              "swapFPS": 42.407,
+              "swapGap": {
+                "n": 169,
+                "medianMs": 18.23,
+                "p95Ms": 44.156,
+                "totalMs": 3982.826
+              },
+              "expectedMissedIntervals": 63,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 171,
+                "STATE_NO_UPDATE_DESIRED": 34
+              },
+              "documentPaint": {
+                "n": 169,
+                "medianMs": 1.31,
+                "p95Ms": 1.814,
+                "totalMs": 228.696
+              },
+              "rasterWork": {
+                "n": 338,
+                "medianMs": 0.437,
+                "p95Ms": 0.611,
+                "totalMs": 151.322
+              }
+            },
+            "stream": {
+              "delivered": 168,
+              "changedPayloads": 168,
+              "wallSeconds": 4.013,
+              "deliveredFPS": 41.862,
+              "changedPayloadFPS": 41.862,
+              "timestampSpan": 3.964,
+              "encodedBytes": 6283244,
+              "ackErrors": 0
+            }
+          },
+          "ward300": {
+            "bytes": 1347058,
+            "fidelity": {
+              "maxMAE": 0.48765102000396116,
+              "maxChanged": 0.04960388195682313,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0024856407209348386,
+                  "roiChanged": 0.00020796197266785503
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.40961576549811846,
+                  "roiChanged": 0.041117052881758764
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.4442859972271737,
+                  "roiChanged": 0.04276094276094276
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.3699742523271935,
+                  "roiChanged": 0.03680926916221034
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.3479500891265597,
+                  "roiChanged": 0.03137254901960784
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.444315706080412,
+                  "roiChanged": 0.038334323628441275
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.27405426817191525,
+                  "roiChanged": 0.03133293721529016
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.48765102000396116,
+                  "roiChanged": 0.04960388195682313
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.007,
+              "traceEvents": 71002,
+              "rendererTree": "46264:1",
+              "drawFrames": 175,
+              "drawFPS": 43.666,
+              "drawGap": {
+                "n": 174,
+                "medianMs": 17.558,
+                "p95Ms": 43.863,
+                "totalMs": 3966.894
+              },
+              "beginFrames": 208,
+              "beginFPS": 51.9,
+              "beginIntervalMs": 16.672,
+              "swapFrames": 175,
+              "swapFPS": 43.666,
+              "swapGap": {
+                "n": 174,
+                "medianMs": 17.513,
+                "p95Ms": 43.838,
+                "totalMs": 3966.777
+              },
+              "expectedMissedIntervals": 58,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 175,
+                "STATE_NO_UPDATE_DESIRED": 32
+              },
+              "documentPaint": {
+                "n": 175,
+                "medianMs": 1.315,
+                "p95Ms": 1.845,
+                "totalMs": 234.901
+              },
+              "rasterWork": {
+                "n": 350,
+                "medianMs": 0.432,
+                "p95Ms": 0.622,
+                "totalMs": 155.95
+              }
+            },
+            "stream": {
+              "delivered": 168,
+              "changedPayloads": 168,
+              "wallSeconds": 4.013,
+              "deliveredFPS": 41.861,
+              "changedPayloadFPS": 41.861,
+              "timestampSpan": 4.01,
+              "encodedBytes": 6278744,
+              "ackErrors": 0
+            }
+          },
+          "ward250": {
+            "bytes": 1308641,
+            "fidelity": {
+              "maxMAE": 0.841453753218459,
+              "maxChanged": 0.07924341453753218,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0024856407209348386,
+                  "roiChanged": 0.00020796197266785503
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.6310952663893841,
+                  "roiChanged": 0.06395325807090513
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.7521093285799169,
+                  "roiChanged": 0.06875618934442464
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.6846009110714993,
+                  "roiChanged": 0.06388393741334918
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.6217963953258071,
+                  "roiChanged": 0.06266587443058032
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.7214497920380273,
+                  "roiChanged": 0.06305208952267775
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.5025945731828084,
+                  "roiChanged": 0.056862745098039215
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.841453753218459,
+                  "roiChanged": 0.07924341453753218
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.002,
+              "wallSeconds": 4.002,
+              "traceEvents": 69054,
+              "rendererTree": "46264:1",
+              "drawFrames": 169,
+              "drawFPS": 42.226,
+              "drawGap": {
+                "n": 168,
+                "medianMs": 17.862,
+                "p95Ms": 44.09,
+                "totalMs": 3983.044
+              },
+              "beginFrames": 205,
+              "beginFPS": 51.221,
+              "beginIntervalMs": 16.671,
+              "swapFrames": 169,
+              "swapFPS": 42.226,
+              "swapGap": {
+                "n": 168,
+                "medianMs": 17.871,
+                "p95Ms": 44.114,
+                "totalMs": 3982.994
+              },
+              "expectedMissedIntervals": 69,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 169,
+                "STATE_NO_UPDATE_DESIRED": 35
+              },
+              "documentPaint": {
+                "n": 169,
+                "medianMs": 1.203,
+                "p95Ms": 2.019,
+                "totalMs": 218.135
+              },
+              "rasterWork": {
+                "n": 338,
+                "medianMs": 0.395,
+                "p95Ms": 0.556,
+                "totalMs": 137.46
+              }
+            },
+            "stream": {
+              "delivered": 165,
+              "changedPayloads": 165,
+              "wallSeconds": 4.001,
+              "deliveredFPS": 41.239,
+              "changedPayloadFPS": 41.239,
+              "timestampSpan": 3.976,
+              "encodedBytes": 6166384,
+              "ackErrors": 0
+            }
+          }
+        }
+      },
+      "gpu": {
+        "devices": [
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.22621.5415"
+          }
+        ],
+        "featureStatus": {
+          "2d_canvas": "enabled",
+          "direct_rendering_display_compositor": "disabled_off_ok",
+          "gpu_compositing": "enabled",
+          "multiple_raster_threads": "enabled_on",
+          "opengl": "enabled_on",
+          "rasterization": "enabled",
+          "skia_graphite": "enabled_on",
+          "trees_in_viz": "disabled_off",
+          "video_decode": "enabled",
+          "video_encode": "enabled",
+          "webgl": "enabled",
+          "webgpu": "enabled",
+          "webnn": "disabled_off"
+        }
+      }
+    },
+    "batches": {
+      "browser": "159.0.8154.59",
+      "channel": "chrome",
+      "platform": "win32",
+      "os": "10.0.22631",
+      "cpu": "AMD Ryzen 9 5900X 12-Core Processor            ",
+      "logicalCPUs": 24,
+      "commit": "68614b8671270c0c911a4003fadc5c47a0acb521",
+      "assetHashes": {
+        "incumbent": "22ff9025fd4e7ae0fb9b19a7578a7a50a2882574407eac3c2c87eec0eeba9673",
+        "still": "4a3d0111e124195a0138ddb5b72b10d33b832b9ab9643584416af2eb4dbdd3ea",
+        "batchcircle": "d4b81aacb1167083490e1825eab6bb65ca52860455cda97c9512dfa4cf53770d",
+        "batchrun": "5f4609591d4e93ff197006f3dffd7099f270ca1842d28fca90b8414b7d29aecc",
+        "batchward": "05546cd5af320391e766f435316f1e07628ff192ad865a7933a10caaab8e769a"
+      },
+      "traceSeconds": 4,
+      "method": "Actual compositor DrawFrame/Display::DrawAndSwap rates in a marked free-running CDP trace; separate screencast delivery and pixel evidence; headless Chrome, not physical scanout.",
+      "configs": {
+        "800@1-hero": {
+          "incumbent": {
+            "bytes": 1481715,
+            "fidelity": {
+              "maxMAE": 0.0001287383640324817,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.014,
+              "wallSeconds": 4.014,
+              "traceEvents": 67953,
+              "rendererTree": "49116:1",
+              "drawFrames": 165,
+              "drawFPS": 41.109,
+              "drawGap": {
+                "n": 164,
+                "medianMs": 19.02,
+                "p95Ms": 43.563,
+                "totalMs": 4001.236
+              },
+              "beginFrames": 203,
+              "beginFPS": 50.577,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 165,
+              "swapFPS": 41.109,
+              "swapGap": {
+                "n": 164,
+                "medianMs": 18.958,
+                "p95Ms": 43.526,
+                "totalMs": 4001.517
+              },
+              "expectedMissedIntervals": 69,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 166,
+                "STATE_NO_UPDATE_DESIRED": 37
+              },
+              "documentPaint": {
+                "n": 164,
+                "medianMs": 1.352,
+                "p95Ms": 2.022,
+                "totalMs": 234.694
+              },
+              "rasterWork": {
+                "n": 328,
+                "medianMs": 0.457,
+                "p95Ms": 0.608,
+                "totalMs": 150.957
+              }
+            },
+            "stream": {
+              "delivered": 166,
+              "changedPayloads": 166,
+              "wallSeconds": 4.001,
+              "deliveredFPS": 41.491,
+              "changedPayloadFPS": 41.491,
+              "timestampSpan": 4.001,
+              "encodedBytes": 6208828,
+              "ackErrors": 0
+            }
+          },
+          "batchcircle": {
+            "bytes": 1490986,
+            "fidelity": {
+              "maxMAE": 1.3011091305208953,
+              "maxChanged": 0.0658150128738364,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 1.3011091305208953,
+                  "roiChanged": 0.06579520697167757
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.301010101010101,
+                  "roiChanged": 0.06579520697167757
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.3010695187165775,
+                  "roiChanged": 0.06579520697167757
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.301010101010101,
+                  "roiChanged": 0.06579520697167757
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.3010001980590216,
+                  "roiChanged": 0.06580510992275698
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.3010001980590216,
+                  "roiChanged": 0.06579520697167757
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.30102990691226,
+                  "roiChanged": 0.0658150128738364
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.3010992275698159,
+                  "roiChanged": 0.0658150128738364
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.015,
+              "wallSeconds": 4.015,
+              "traceEvents": 66138,
+              "rendererTree": "49116:1",
+              "drawFrames": 158,
+              "drawFPS": 39.352,
+              "drawGap": {
+                "n": 157,
+                "medianMs": 22.096,
+                "p95Ms": 42.523,
+                "totalMs": 3982.053
+              },
+              "beginFrames": 203,
+              "beginFPS": 50.56,
+              "beginIntervalMs": 16.676,
+              "swapFrames": 159,
+              "swapFPS": 39.601,
+              "swapGap": {
+                "n": 158,
+                "medianMs": 21.868,
+                "p95Ms": 42.519,
+                "totalMs": 3982.004
+              },
+              "expectedMissedIntervals": 76,
+              "pipelineStates": {
+                "STATE_NO_UPDATE_DESIRED": 37,
+                "STATE_PRESENTED_ALL": 165
+              },
+              "documentPaint": {
+                "n": 158,
+                "medianMs": 0.593,
+                "p95Ms": 1.234,
+                "totalMs": 105.445
+              },
+              "rasterWork": {
+                "n": 316,
+                "medianMs": 0.191,
+                "p95Ms": 0.338,
+                "totalMs": 60.217
+              }
+            },
+            "stream": {
+              "delivered": 170,
+              "changedPayloads": 170,
+              "wallSeconds": 4.013,
+              "deliveredFPS": 42.362,
+              "changedPayloadFPS": 42.362,
+              "timestampSpan": 4.001,
+              "encodedBytes": 6371188,
+              "ackErrors": 0
+            }
+          },
+          "batchrun": {
+            "bytes": 1408059,
+            "fidelity": {
+              "maxMAE": 1.3014359279065162,
+              "maxChanged": 0.06585462467815409,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 1.3014359279065162,
+                  "roiChanged": 0.06584472172707467
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.301287383640325,
+                  "roiChanged": 0.06583481877599524
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.30119825708061,
+                  "roiChanged": 0.06579520697167757
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.3012180629827688,
+                  "roiChanged": 0.0658150128738364
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.301010101010101,
+                  "roiChanged": 0.06580510992275698
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.3010893246187363,
+                  "roiChanged": 0.0658150128738364
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.3013071895424837,
+                  "roiChanged": 0.06583481877599524
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.3013666072489602,
+                  "roiChanged": 0.06585462467815409
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.011,
+              "wallSeconds": 4.011,
+              "traceEvents": 66137,
+              "rendererTree": "49116:1",
+              "drawFrames": 159,
+              "drawFPS": 39.644,
+              "drawGap": {
+                "n": 158,
+                "medianMs": 19.661,
+                "p95Ms": 42.755,
+                "totalMs": 3982.918
+              },
+              "beginFrames": 202,
+              "beginFPS": 50.365,
+              "beginIntervalMs": 16.671,
+              "swapFrames": 160,
+              "swapFPS": 39.893,
+              "swapGap": {
+                "n": 159,
+                "medianMs": 19.655,
+                "p95Ms": 42.885,
+                "totalMs": 3982.924
+              },
+              "expectedMissedIntervals": 80,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 162,
+                "STATE_NO_UPDATE_DESIRED": 39
+              },
+              "documentPaint": {
+                "n": 159,
+                "medianMs": 0.539,
+                "p95Ms": 0.801,
+                "totalMs": 89.693
+              },
+              "rasterWork": {
+                "n": 318,
+                "medianMs": 0.197,
+                "p95Ms": 0.337,
+                "totalMs": 66.304
+              }
+            },
+            "stream": {
+              "delivered": 159,
+              "changedPayloads": 159,
+              "wallSeconds": 4.014,
+              "deliveredFPS": 39.608,
+              "changedPayloadFPS": 39.608,
+              "timestampSpan": 3.962,
+              "encodedBytes": 5958540,
+              "ackErrors": 0
+            }
+          },
+          "batchward": {
+            "bytes": 1356329,
+            "fidelity": {
+              "maxMAE": 1.7883343236284412,
+              "maxChanged": 0.11534957417310358,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 1.3034660328777976,
+                  "roiChanged": 0.06600316894434541
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 1.7104080015844723,
+                  "roiChanged": 0.1069023569023569
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 1.745256486432957,
+                  "roiChanged": 0.1085462467815409
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 1.6705783323430383,
+                  "roiChanged": 0.10259457318280847
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 1.6487126163596753,
+                  "roiChanged": 0.09716775599128541
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 1.745068330362448,
+                  "roiChanged": 0.10410972469796
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 1.5747573776985542,
+                  "roiChanged": 0.09712814418696772
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 1.7883343236284412,
+                  "roiChanged": 0.11534957417310358
+                }
+              ]
+            }
+          }
+        }
+      },
+      "gpu": {
+        "devices": [
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.22621.5415"
+          }
+        ],
+        "featureStatus": {
+          "2d_canvas": "enabled",
+          "direct_rendering_display_compositor": "disabled_off_ok",
+          "gpu_compositing": "enabled",
+          "multiple_raster_threads": "enabled_on",
+          "opengl": "enabled_on",
+          "rasterization": "enabled",
+          "skia_graphite": "enabled_on",
+          "trees_in_viz": "disabled_off",
+          "video_decode": "enabled",
+          "video_encode": "enabled",
+          "webgl": "enabled",
+          "webgpu": "enabled",
+          "webnn": "disabled_off"
+        }
+      }
+    },
+    "controls": {
+      "browser": "159.0.8154.59",
+      "channel": "chrome",
+      "platform": "win32",
+      "os": "10.0.22631",
+      "cpu": "AMD Ryzen 9 5900X 12-Core Processor            ",
+      "logicalCPUs": 24,
+      "commit": "68614b8671270c0c911a4003fadc5c47a0acb521",
+      "assetHashes": {
+        "incumbent": "22ff9025fd4e7ae0fb9b19a7578a7a50a2882574407eac3c2c87eec0eeba9673",
+        "still": "4a3d0111e124195a0138ddb5b72b10d33b832b9ab9643584416af2eb4dbdd3ea",
+        "controlcss": "866d2f2a76ec1c194e099561c70d11f43126d718dfe942bfe820fc4aaae211be",
+        "controlsmil": "a5e690d9a3c51935bab8f4256d4b6ffe37684684d30a0578da2d9ae70d0b67cc"
+      },
+      "traceSeconds": 4,
+      "method": "Actual compositor DrawFrame/Display::DrawAndSwap rates in a marked free-running CDP trace; separate screencast delivery and pixel evidence; headless Chrome, not physical scanout.",
+      "configs": {
+        "800@1-hero": {
+          "controlcss": {
+            "bytes": 236,
+            "trace": {
+              "seconds": 4.012,
+              "wallSeconds": 4.011,
+              "traceEvents": 69454,
+              "rendererTree": "43216:1",
+              "drawFrames": 183,
+              "drawFPS": 45.617,
+              "drawGap": {
+                "n": 182,
+                "medianMs": 16.845,
+                "p95Ms": 40.06,
+                "totalMs": 3999.71
+              },
+              "beginFrames": 213,
+              "beginFPS": 53.096,
+              "beginIntervalMs": 16.669,
+              "swapFrames": 183,
+              "swapFPS": 45.617,
+              "swapGap": {
+                "n": 182,
+                "medianMs": 16.843,
+                "p95Ms": 40.062,
+                "totalMs": 3999.684
+              },
+              "expectedMissedIntervals": 57,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 184,
+                "STATE_NO_UPDATE_DESIRED": 28
+              },
+              "documentPaint": {
+                "n": 183,
+                "medianMs": 0.074,
+                "p95Ms": 0.127,
+                "totalMs": 14.658
+              },
+              "rasterWork": {
+                "n": 366,
+                "medianMs": 0.016,
+                "p95Ms": 0.039,
+                "totalMs": 6.957
+              }
+            },
+            "stream": {
+              "delivered": 179,
+              "changedPayloads": 178,
+              "wallSeconds": 4.007,
+              "deliveredFPS": 44.667,
+              "changedPayloadFPS": 44.418,
+              "timestampSpan": 4.003,
+              "encodedBytes": 702200,
+              "ackErrors": 0
+            }
+          },
+          "controlsmil": {
+            "bytes": 223,
+            "trace": {
+              "seconds": 4.013,
+              "wallSeconds": 4.013,
+              "traceEvents": 71508,
+              "rendererTree": "43216:1",
+              "drawFrames": 192,
+              "drawFPS": 47.846,
+              "drawGap": {
+                "n": 191,
+                "medianMs": 16.789,
+                "p95Ms": 36.732,
+                "totalMs": 3999.578
+              },
+              "beginFrames": 218,
+              "beginFPS": 54.325,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 193,
+              "swapFPS": 48.095,
+              "swapGap": {
+                "n": 192,
+                "medianMs": 16.787,
+                "p95Ms": 36.727,
+                "totalMs": 3999.519
+              },
+              "expectedMissedIntervals": 49,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 194,
+                "STATE_NO_UPDATE_DESIRED": 23
+              },
+              "documentPaint": {
+                "n": 192,
+                "medianMs": 0.045,
+                "p95Ms": 0.116,
+                "totalMs": 10.615
+              },
+              "rasterWork": {
+                "n": 384,
+                "medianMs": 0.013,
+                "p95Ms": 0.031,
+                "totalMs": 5.797
+              }
+            },
+            "stream": {
+              "delivered": 190,
+              "changedPayloads": 190,
+              "wallSeconds": 4.012,
+              "deliveredFPS": 47.353,
+              "changedPayloadFPS": 47.353,
+              "timestampSpan": 3.983,
+              "encodedBytes": 744860,
+              "ackErrors": 0
+            }
+          },
+          "incumbent": {
+            "bytes": 1481715,
+            "fidelity": {
+              "maxMAE": 0.0001287383640324817,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0001287383640324817,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.000019805902158843335,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.012,
+              "wallSeconds": 4.011,
+              "traceEvents": 68495,
+              "rendererTree": "43216:1",
+              "drawFrames": 167,
+              "drawFPS": 41.63,
+              "drawGap": {
+                "n": 166,
+                "medianMs": 18.646,
+                "p95Ms": 44.767,
+                "totalMs": 4000.887
+              },
+              "beginFrames": 205,
+              "beginFPS": 51.103,
+              "beginIntervalMs": 16.671,
+              "swapFrames": 168,
+              "swapFPS": 41.88,
+              "swapGap": {
+                "n": 167,
+                "medianMs": 18.578,
+                "p95Ms": 44.782,
+                "totalMs": 4000.883
+              },
+              "expectedMissedIntervals": 67,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 168,
+                "STATE_NO_UPDATE_DESIRED": 36
+              },
+              "documentPaint": {
+                "n": 167,
+                "medianMs": 1.26,
+                "p95Ms": 2.286,
+                "totalMs": 228.122
+              },
+              "rasterWork": {
+                "n": 334,
+                "medianMs": 0.393,
+                "p95Ms": 0.678,
+                "totalMs": 143.466
+              }
+            },
+            "stream": {
+              "delivered": 162,
+              "changedPayloads": 162,
+              "wallSeconds": 4.006,
+              "deliveredFPS": 40.438,
+              "changedPayloadFPS": 40.438,
+              "timestampSpan": 3.983,
+              "encodedBytes": 6058996,
+              "ackErrors": 0
+            }
+          }
+        },
+        "800@1-inlineplay": {
+          "controlcss": {
+            "bytes": 236,
+            "trace": {
+              "seconds": 4.016,
+              "wallSeconds": 4.015,
+              "traceEvents": 43302,
+              "rendererTree": "50132:1",
+              "drawFrames": 241,
+              "drawFPS": 60.012,
+              "drawGap": {
+                "n": 240,
+                "medianMs": 16.655,
+                "p95Ms": 16.816,
+                "totalMs": 3999.886
+              },
+              "beginFrames": 241,
+              "beginFPS": 60.012,
+              "beginIntervalMs": 16.669,
+              "swapFrames": 241,
+              "swapFPS": 60.012,
+              "swapGap": {
+                "n": 240,
+                "medianMs": 16.658,
+                "p95Ms": 16.832,
+                "totalMs": 3999.932
+              },
+              "expectedMissedIntervals": 0,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 239
+              },
+              "documentPaint": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              },
+              "rasterWork": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              }
+            },
+            "stream": {
+              "delivered": 239,
+              "changedPayloads": 239,
+              "wallSeconds": 4.006,
+              "deliveredFPS": 59.665,
+              "changedPayloadFPS": 59.665,
+              "timestampSpan": 3.967,
+              "encodedBytes": 769024,
+              "ackErrors": 0
+            }
+          },
+          "controlsmil": {
+            "bytes": 223,
+            "trace": {
+              "seconds": 4.015,
+              "wallSeconds": 4.015,
+              "traceEvents": 85313,
+              "rendererTree": "50132:1",
+              "drawFrames": 241,
+              "drawFPS": 60.028,
+              "drawGap": {
+                "n": 240,
+                "medianMs": 16.638,
+                "p95Ms": 17.068,
+                "totalMs": 3998.321
+              },
+              "beginFrames": 241,
+              "beginFPS": 60.028,
+              "beginIntervalMs": 16.667,
+              "swapFrames": 241,
+              "swapFPS": 60.028,
+              "swapGap": {
+                "n": 240,
+                "medianMs": 16.647,
+                "p95Ms": 17.091,
+                "totalMs": 3998.256
+              },
+              "expectedMissedIntervals": 0,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 240
+              },
+              "documentPaint": {
+                "n": 0,
+                "medianMs": null,
+                "p95Ms": null,
+                "totalMs": 0
+              },
+              "rasterWork": {
+                "n": 482,
+                "medianMs": 0.012,
+                "p95Ms": 0.037,
+                "totalMs": 7.561
+              }
+            },
+            "stream": {
+              "delivered": 238,
+              "changedPayloads": 238,
+              "wallSeconds": 4.004,
+              "deliveredFPS": 59.447,
+              "changedPayloadFPS": 59.447,
+              "timestampSpan": 3.967,
+              "encodedBytes": 765852,
+              "ackErrors": 0
+            }
+          },
+          "incumbent": {
+            "bytes": 1481715,
+            "trace": {
+              "seconds": 4.014,
+              "wallSeconds": 4.014,
+              "traceEvents": 93001,
+              "rendererTree": "50132:1",
+              "drawFrames": 241,
+              "drawFPS": 60.039,
+              "drawGap": {
+                "n": 240,
+                "medianMs": 16.66,
+                "p95Ms": 16.788,
+                "totalMs": 4000.161
+              },
+              "beginFrames": 241,
+              "beginFPS": 60.039,
+              "beginIntervalMs": 16.666,
+              "swapFrames": 241,
+              "swapFPS": 60.039,
+              "swapGap": {
+                "n": 240,
+                "medianMs": 16.664,
+                "p95Ms": 16.815,
+                "totalMs": 4000.176
+              },
+              "expectedMissedIntervals": 0,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 239,
+                "STATE_PRESENTED_PARTIAL": 238
+              },
+              "documentPaint": {
+                "n": 241,
+                "medianMs": 0.789,
+                "p95Ms": 1.043,
+                "totalMs": 197.533
+              },
+              "rasterWork": {
+                "n": 480,
+                "medianMs": 0.375,
+                "p95Ms": 0.535,
+                "totalMs": 131.713
+              }
+            },
+            "stream": {
+              "delivered": 239,
+              "changedPayloads": 239,
+              "wallSeconds": 4.003,
+              "deliveredFPS": 59.707,
+              "changedPayloadFPS": 59.707,
+              "timestampSpan": 3.967,
+              "encodedBytes": 8975740,
+              "ackErrors": 0
+            }
+          }
+        }
+      },
+      "gpu": {
+        "devices": [
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.22621.5415"
+          }
+        ],
+        "featureStatus": {
+          "2d_canvas": "enabled",
+          "direct_rendering_display_compositor": "disabled_off_ok",
+          "gpu_compositing": "enabled",
+          "multiple_raster_threads": "enabled_on",
+          "opengl": "enabled_on",
+          "rasterization": "enabled",
+          "skia_graphite": "enabled_on",
+          "trees_in_viz": "disabled_off",
+          "video_decode": "enabled",
+          "video_encode": "enabled",
+          "webgl": "enabled",
+          "webgpu": "enabled",
+          "webnn": "disabled_off"
+        }
+      }
+    },
+    "profile": {
+      "browser": "159.0.8154.59",
+      "channel": "chrome",
+      "platform": "win32",
+      "os": "10.0.22631",
+      "cpu": "AMD Ryzen 9 5900X 12-Core Processor            ",
+      "logicalCPUs": 24,
+      "commit": "68614b8671270c0c911a4003fadc5c47a0acb521",
+      "assetHashes": {
+        "incumbent": "22ff9025fd4e7ae0fb9b19a7578a7a50a2882574407eac3c2c87eec0eeba9673",
+        "still": "4a3d0111e124195a0138ddb5b72b10d33b832b9ab9643584416af2eb4dbdd3ea",
+        "cssruncrop": "fd579969ff526fc220d859c6dc23f98fc52938ee8cabcaf5ce88efb66daae14b"
+      },
+      "traceSeconds": 4,
+      "method": "Actual compositor DrawFrame/Display::DrawAndSwap rates in a marked free-running CDP trace; separate screencast delivery and pixel evidence; headless Chrome, not physical scanout.",
+      "configs": {
+        "342@2-hero": {
+          "incumbent": {
+            "bytes": 1481715,
+            "fidelity": {
+              "maxMAE": 0,
+              "maxChanged": 0,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0,
+                  "roiChanged": 0
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.01,
+              "wallSeconds": 4.009,
+              "traceEvents": 64714,
+              "rendererTree": "32096:1",
+              "drawFrames": 163,
+              "drawFPS": 40.65,
+              "drawGap": {
+                "n": 162,
+                "medianMs": 19.333,
+                "p95Ms": 43.703,
+                "totalMs": 4001.379
+              },
+              "beginFrames": 202,
+              "beginFPS": 50.377,
+              "beginIntervalMs": 16.672,
+              "swapFrames": 164,
+              "swapFPS": 40.9,
+              "swapGap": {
+                "n": 163,
+                "medianMs": 19.294,
+                "p95Ms": 43.823,
+                "totalMs": 4001.376
+              },
+              "expectedMissedIntervals": 70,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 163,
+                "STATE_NO_UPDATE_DESIRED": 38
+              },
+              "documentPaint": {
+                "n": 162,
+                "medianMs": 1.391,
+                "p95Ms": 2.515,
+                "totalMs": 251.69
+              },
+              "rasterWork": {
+                "n": 163,
+                "medianMs": 0.509,
+                "p95Ms": 0.799,
+                "totalMs": 88.721
+              }
+            },
+            "stream": {
+              "delivered": 164,
+              "changedPayloads": 164,
+              "wallSeconds": 4.014,
+              "deliveredFPS": 40.86,
+              "changedPayloadFPS": 40.86,
+              "timestampSpan": 3.983,
+              "encodedBytes": 1302096,
+              "ackErrors": 0
+            }
+          },
+          "cssruncrop": {
+            "bytes": 1398788,
+            "fidelity": {
+              "maxMAE": 0.03286232472524498,
+              "maxChanged": 0.00024362514211466623,
+              "checks": [
+                {
+                  "t": 0,
+                  "roiMAE": 0.0010827784093985166,
+                  "roiChanged": 0.00010827784093985166
+                },
+                {
+                  "t": 0.73,
+                  "roiMAE": 0.000947431108223702,
+                  "roiChanged": 0.00008120838070488874
+                },
+                {
+                  "t": 2.5,
+                  "roiMAE": 0.0007444101564614802,
+                  "roiChanged": 0.00008120838070488874
+                },
+                {
+                  "t": 5.1,
+                  "roiMAE": 0.03187428942666883,
+                  "roiChanged": 0.00024362514211466623
+                },
+                {
+                  "t": 8.9,
+                  "roiMAE": 0.0004331113637594066,
+                  "roiChanged": 0.000027069460234962914
+                },
+                {
+                  "t": 9.916666666666666,
+                  "roiMAE": 0.03286232472524498,
+                  "roiChanged": 0.00024362514211466623
+                },
+                {
+                  "t": 13.2,
+                  "roiMAE": 0.0007308754263439987,
+                  "roiChanged": 0.00006767365058740728
+                },
+                {
+                  "t": 18.7,
+                  "roiMAE": 0.00039250717340696224,
+                  "roiChanged": 0.00005413892046992583
+                }
+              ]
+            },
+            "trace": {
+              "seconds": 4.009,
+              "wallSeconds": 4.009,
+              "traceEvents": 64956,
+              "rendererTree": "32096:1",
+              "drawFrames": 164,
+              "drawFPS": 40.91,
+              "drawGap": {
+                "n": 163,
+                "medianMs": 19.17,
+                "p95Ms": 43.831,
+                "totalMs": 3991.489
+              },
+              "beginFrames": 204,
+              "beginFPS": 50.888,
+              "beginIntervalMs": 16.668,
+              "swapFrames": 165,
+              "swapFPS": 41.159,
+              "swapGap": {
+                "n": 164,
+                "medianMs": 19.103,
+                "p95Ms": 43.412,
+                "totalMs": 3991.514
+              },
+              "expectedMissedIntervals": 67,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 166,
+                "STATE_NO_UPDATE_DESIRED": 37
+              },
+              "documentPaint": {
+                "n": 164,
+                "medianMs": 1.365,
+                "p95Ms": 2.465,
+                "totalMs": 242.834
+              },
+              "rasterWork": {
+                "n": 164,
+                "medianMs": 0.563,
+                "p95Ms": 0.772,
+                "totalMs": 95.908
+              }
+            },
+            "stream": {
+              "delivered": 159,
+              "changedPayloads": 159,
+              "wallSeconds": 4.014,
+              "deliveredFPS": 39.612,
+              "changedPayloadFPS": 39.612,
+              "timestampSpan": 3.983,
+              "encodedBytes": 1262592,
+              "ackErrors": 0
+            }
+          }
+        },
+        "1100@1-profile": {
+          "incumbent": {
+            "bytes": 1481715,
+            "trace": {
+              "seconds": 4.014,
+              "wallSeconds": 4.013,
+              "traceEvents": 116484,
+              "rendererTree": "42808:1",
+              "drawFrames": 174,
+              "drawFPS": 43.353,
+              "drawGap": {
+                "n": 173,
+                "medianMs": 20.799,
+                "p95Ms": 42.613,
+                "totalMs": 3983.297
+              },
+              "beginFrames": 214,
+              "beginFPS": 53.32,
+              "beginIntervalMs": 16.672,
+              "swapFrames": 174,
+              "swapFPS": 43.353,
+              "swapGap": {
+                "n": 173,
+                "medianMs": 20.629,
+                "p95Ms": 42.581,
+                "totalMs": 3983.285
+              },
+              "expectedMissedIntervals": 57,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 170,
+                "STATE_DROPPED": 15,
+                "STATE_NO_UPDATE_DESIRED": 27
+              },
+              "documentPaint": {
+                "n": 175,
+                "medianMs": 1.531,
+                "p95Ms": 2.798,
+                "totalMs": 283.331
+              },
+              "rasterWork": {
+                "n": 666,
+                "medianMs": 0.105,
+                "p95Ms": 0.66,
+                "totalMs": 188.131
+              }
+            },
+            "stream": {
+              "delivered": 166,
+              "changedPayloads": 159,
+              "wallSeconds": 4.001,
+              "deliveredFPS": 41.491,
+              "changedPayloadFPS": 39.741,
+              "timestampSpan": 3.994,
+              "encodedBytes": 9887648,
+              "ackErrors": 0
+            }
+          },
+          "cssruncrop": {
+            "bytes": 1398788,
+            "trace": {
+              "seconds": 4.007,
+              "wallSeconds": 4.007,
+              "traceEvents": 108882,
+              "rendererTree": "42808:1",
+              "drawFrames": 154,
+              "drawFPS": 38.433,
+              "drawGap": {
+                "n": 153,
+                "medianMs": 22.684,
+                "p95Ms": 44.977,
+                "totalMs": 3988.209
+              },
+              "beginFrames": 204,
+              "beginFPS": 50.911,
+              "beginIntervalMs": 16.674,
+              "swapFrames": 155,
+              "swapFPS": 38.683,
+              "swapGap": {
+                "n": 154,
+                "medianMs": 22.445,
+                "p95Ms": 44.994,
+                "totalMs": 3988.192
+              },
+              "expectedMissedIntervals": 74,
+              "pipelineStates": {
+                "STATE_NO_UPDATE_DESIRED": 36,
+                "STATE_PRESENTED_ALL": 166,
+                "STATE_DROPPED": 1
+              },
+              "documentPaint": {
+                "n": 154,
+                "medianMs": 1.536,
+                "p95Ms": 2.512,
+                "totalMs": 257.749
+              },
+              "rasterWork": {
+                "n": 612,
+                "medianMs": 0.148,
+                "p95Ms": 0.677,
+                "totalMs": 172.078
+              }
+            },
+            "stream": {
+              "delivered": 152,
+              "changedPayloads": 150,
+              "wallSeconds": 4.003,
+              "deliveredFPS": 37.97,
+              "changedPayloadFPS": 37.471,
+              "timestampSpan": 4,
+              "encodedBytes": 9054036,
+              "ackErrors": 0
+            }
+          }
+        },
+        "342@2-profile": {
+          "incumbent": {
+            "bytes": 1481715,
+            "trace": {
+              "seconds": 4.016,
+              "wallSeconds": 4.016,
+              "traceEvents": 66284,
+              "rendererTree": "48712:1",
+              "drawFrames": 169,
+              "drawFPS": 42.081,
+              "drawGap": {
+                "n": 168,
+                "medianMs": 19,
+                "p95Ms": 42.859,
+                "totalMs": 4000.938
+              },
+              "beginFrames": 207,
+              "beginFPS": 51.543,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 169,
+              "swapFPS": 42.081,
+              "swapGap": {
+                "n": 168,
+                "medianMs": 19.004,
+                "p95Ms": 42.94,
+                "totalMs": 4000.941
+              },
+              "expectedMissedIntervals": 63,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 171,
+                "STATE_NO_UPDATE_DESIRED": 34
+              },
+              "documentPaint": {
+                "n": 169,
+                "medianMs": 1.437,
+                "p95Ms": 2.526,
+                "totalMs": 267.426
+              },
+              "rasterWork": {
+                "n": 169,
+                "medianMs": 0.542,
+                "p95Ms": 0.768,
+                "totalMs": 96.26
+              }
+            },
+            "stream": {
+              "delivered": 167,
+              "changedPayloads": 167,
+              "wallSeconds": 4.009,
+              "deliveredFPS": 41.66,
+              "changedPayloadFPS": 41.66,
+              "timestampSpan": 3.97,
+              "encodedBytes": 6457868,
+              "ackErrors": 0
+            }
+          },
+          "cssruncrop": {
+            "bytes": 1398788,
+            "trace": {
+              "seconds": 4.008,
+              "wallSeconds": 4.008,
+              "traceEvents": 64193,
+              "rendererTree": "48712:1",
+              "drawFrames": 162,
+              "drawFPS": 40.42,
+              "drawGap": {
+                "n": 161,
+                "medianMs": 19.822,
+                "p95Ms": 44.21,
+                "totalMs": 3999.855
+              },
+              "beginFrames": 202,
+              "beginFPS": 50.401,
+              "beginIntervalMs": 16.67,
+              "swapFrames": 163,
+              "swapFPS": 40.67,
+              "swapGap": {
+                "n": 162,
+                "medianMs": 19.708,
+                "p95Ms": 44.223,
+                "totalMs": 3999.893
+              },
+              "expectedMissedIntervals": 75,
+              "pipelineStates": {
+                "STATE_PRESENTED_ALL": 163,
+                "STATE_NO_UPDATE_DESIRED": 39
+              },
+              "documentPaint": {
+                "n": 162,
+                "medianMs": 1.339,
+                "p95Ms": 2.002,
+                "totalMs": 228.952
+              },
+              "rasterWork": {
+                "n": 162,
+                "medianMs": 0.569,
+                "p95Ms": 0.75,
+                "totalMs": 93.232
+              }
+            },
+            "stream": {
+              "delivered": 161,
+              "changedPayloads": 161,
+              "wallSeconds": 4.009,
+              "deliveredFPS": 40.165,
+              "changedPayloadFPS": 40.165,
+              "timestampSpan": 3.994,
+              "encodedBytes": 6226068,
+              "ackErrors": 0
+            }
+          }
+        }
+      },
+      "gpu": {
+        "devices": [
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 4318,
+            "deviceId": 7944,
+            "subSysId": 928322658,
+            "revision": 161,
+            "vendorString": "",
+            "deviceString": "NVIDIA GeForce RTX 2060",
+            "driverVendor": "NVIDIA",
+            "driverVersion": "32.0.16.2147"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.22621.5415"
+          }
+        ],
+        "featureStatus": {
+          "2d_canvas": "enabled",
+          "direct_rendering_display_compositor": "disabled_off_ok",
+          "gpu_compositing": "enabled",
+          "multiple_raster_threads": "enabled_on",
+          "opengl": "enabled_on",
+          "rasterization": "enabled",
+          "skia_graphite": "enabled_on",
+          "trees_in_viz": "disabled_off",
+          "video_decode": "enabled",
+          "video_encode": "enabled",
+          "webgl": "enabled",
+          "webgpu": "enabled",
+          "webnn": "disabled_off"
+        }
+      }
+    }
+  }
+}

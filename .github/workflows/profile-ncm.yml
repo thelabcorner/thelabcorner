@@ -13,6 +13,9 @@ on:
       - 'tools/test-ncm-encoding.mjs'
       - 'assets/profile-still.svg'
       - 'tools/benchmark-ncm.mjs'
+      - 'tools/benchmark-ncm-fps.mjs'
+      - 'tools/verify-ncm-fps.mjs'
+      - 'tools/test-ncm-fps-gate.mjs'
       - 'tools/verify-ncm-image.mjs'
       - '.github/workflows/profile-ncm.yml'
 permissions:
@@ -36,9 +39,28 @@ jobs:
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1 pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
       - run: git show 3149d32f893482f502b137211f25435a3bc73ac4:assets/profile.svg > "$RUNNER_TEMP/ncm-before.svg"
-      - run: node --test tools/test-ncm-performance.mjs tools/test-ncm-encoding.mjs
+      - run: node --test tools/test-ncm-performance.mjs tools/test-ncm-encoding.mjs tools/test-ncm-fps-gate.mjs
+      - name: Preserve published incumbent
+        run: |
+          mkdir -p .preview
+          cp assets/profile.svg .preview/ncm-incumbent.svg
+          cp assets/shader-provenance.json .preview/ncm-incumbent-provenance.json
       - run: node tools/capture-ncm-webgl.mjs
       - run: node tools/benchmark-ncm.mjs "$RUNNER_TEMP/ncm-before.svg"
+      - name: Certify free-running SVG frame delivery
+        run: |
+          node tools/benchmark-ncm-fps.mjs --baseline=.preview/ncm-incumbent.svg --variants=incumbent,proposed --configs=800@1-hero,342@2-hero,1100@1-profile,342@2-profile --seconds=4 --channel=chromium --output=.preview/ncm-fps-a.json
+          node tools/benchmark-ncm-fps.mjs --baseline=.preview/ncm-incumbent.svg --variants=proposed,incumbent --configs=800@1-hero,342@2-hero,1100@1-profile,342@2-profile --seconds=4 --channel=chromium --output=.preview/ncm-fps-b.json
+          status=0
+          node tools/verify-ncm-fps.mjs .preview/ncm-fps-a.json .preview/ncm-fps-b.json || status=$?
+          if [ "$status" -eq 2 ]; then
+            cp .preview/ncm-incumbent.svg assets/profile.svg
+            cp .preview/ncm-incumbent-provenance.json assets/shader-provenance.json
+            node --input-type=module -e 'import fs from "node:fs"; const p=".preview/ncm-performance.json",r=JSON.parse(fs.readFileSync(p)),v=JSON.parse(fs.readFileSync("assets/shader-provenance.json"));r.proposedRenderer=r.selectedRenderer;r.selectedRenderer=v.renderer;r.retainedIncumbent=true;r.fpsGateRejected=true;fs.writeFileSync(p,JSON.stringify(r,null,2)+"\n");'
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+          cp .preview/ncm-fps-gate.json assets/ncm-fps-ci.json
       - run: node tools/verify-ncm-image.mjs
       - name: Upload render evidence
         if: always()
@@ -48,13 +70,14 @@ jobs:
           path: |
             .preview/ncm-*.png
             .preview/ncm-performance.json
+            .preview/ncm-fps-*.json
           if-no-files-found: ignore
           retention-days: 7
       - name: Record benchmark evidence
         run: cp .preview/ncm-performance.json assets/ncm-performance.json
       - name: Publish verified headshot
         run: |
-          git add -- assets/profile.svg assets/profile-static.svg assets/shader-provenance.json assets/profile-shader-reference.svg assets/shader-reference-provenance.json assets/ncm-performance.json
+          git add -- assets/profile.svg assets/profile-static.svg assets/shader-provenance.json assets/profile-shader-reference.svg assets/shader-reference-provenance.json assets/ncm-performance.json assets/ncm-fps-ci.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
