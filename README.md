@@ -1,5 +1,9 @@
 <p align="center"><a href="https://thedabcorner.site"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-static.svg"><img src="assets/profile.svg" alt="jackson cummings — software · science · design" width="100%"></picture></a></p>
 
+<p align="center"><a href="https://wakatime.com"><picture><source media="(max-width: 600px)" srcset="assets/stats/waka-mobile.svg"><img src="assets/stats/waka.svg" alt="WakaTime — tracked coding activity" width="100%"></picture></a></p>
+
+<p align="center"><a href="https://github.com/thelabcorner?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/stats/github-mobile.svg"><img src="assets/stats/github.svg" alt="GitHub — public portfolio metrics" width="100%"></picture></a></p>
+
 <p align="center"><a href="https://github.com/thelabcorner/openfork"><picture><source media="(max-width: 600px)" srcset="assets/projects/openfork-mobile.svg"><img src="assets/projects/openfork.svg" alt="openfork — ai development environment" width="100%"></picture></a></p>
 
 <p align="center"><a href="https://github.com/thelabcorner/pathfinder"><picture><source media="(max-width: 600px)" srcset="assets/projects/pathfinder-mobile.svg"><img src="assets/projects/pathfinder.svg" alt="pathfinder — curve geometry &amp; topology" width="49%"></picture></a> <a href="https://github.com/thelabcorner/COMTool"><picture><source media="(max-width: 600px)" srcset="assets/projects/comtool-mobile.svg"><img src="assets/projects/comtool.svg" alt="comtool — native adobe automation" width="49%"></picture></a></p>
@@ -15,7 +19,3 @@
 <p align="center"><a href="https://github.com/thelabcorner/decarboxulator"><picture><source media="(max-width: 600px)" srcset="assets/projects/decarboxulator-mobile.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/decarboxulator-still.svg"><img src="assets/projects/decarboxulator.svg" alt="decarboxulator — scientific calculator studio" width="49%"></picture></a> <a href="https://dimensional.pages.dev"><picture><source media="(max-width: 600px)" srcset="assets/projects/dimensional-mobile.svg"><img src="assets/projects/dimensional.svg" alt="dimensional — units &amp; dimensional analysis" width="49%"></picture></a></p>
 
 <p align="center"><a href="https://arcfit.dev"><picture><source media="(max-width: 600px)" srcset="assets/projects/arcfit-mobile.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/arcfit-still.svg"><img src="assets/projects/arcfit.svg" alt="arcfit.dev — precision artwork warping" width="100%"></picture></a></p>
-
-<p align="center"><a href="https://wakatime.com"><picture><source media="(max-width: 600px)" srcset="assets/stats/waka-mobile.svg"><img src="assets/stats/waka.svg" alt="WakaTime — tracked coding activity" width="100%"></picture></a></p>
-
-<p align="center"><a href="https://github.com/thelabcorner?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/stats/github-mobile.svg"><img src="assets/stats/github.svg" alt="GitHub — public portfolio metrics" width="100%"></picture></a></p>
