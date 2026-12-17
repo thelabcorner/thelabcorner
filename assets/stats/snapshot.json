@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-17",
     "publicRepos": 72,
     "originalRepos": 62,
     "stars": 22,
     "forks": 2,
-    "recent": 34,
+    "recent": 35,
     "languages": [
       {
-        "name": "TypeScript",
-        "count": 19
+        "name": "JavaScript",
+        "count": 20
       },
       {
-        "name": "JavaScript",
-        "count": 18
+        "name": "TypeScript",
+        "count": 17
       },
       {
         "name": "HTML",
@@ -31,18 +31,10 @@
     ]
   },
   "waka": {
-    "start": "2026-12-08",
-    "end": "2026-12-14",
+    "start": "2026-12-10",
+    "end": "2026-12-16",
     "seconds": 0,
     "days": [
-      {
-        "date": "2026-12-08",
-        "seconds": 0
-      },
-      {
-        "date": "2026-12-09",
-        "seconds": 0
-      },
       {
         "date": "2026-12-10",
         "seconds": 0
@@ -61,6 +53,14 @@
       },
       {
         "date": "2026-12-14",
+        "seconds": 0
+      },
+      {
+        "date": "2026-12-15",
+        "seconds": 0
+      },
+      {
+        "date": "2026-12-16",
         "seconds": 0
       }
     ],
