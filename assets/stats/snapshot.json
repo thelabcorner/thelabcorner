@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "publicRepos": 72,
     "originalRepos": 62,
-    "stars": 22,
+    "stars": 24,
     "forks": 2,
     "recent": 35,
     "languages": [
@@ -31,14 +31,10 @@
     ]
   },
   "waka": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "seconds": 0,
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "seconds": 2502.269,
     "days": [
-      {
-        "date": "2026-12-11",
-        "seconds": 0
-      },
       {
         "date": "2026-12-12",
         "seconds": 0
@@ -62,8 +58,37 @@
       {
         "date": "2026-12-17",
         "seconds": 0
+      },
+      {
+        "date": "2026-12-18",
+        "seconds": 2502.269
       }
     ],
-    "languages": []
+    "languages": [
+      {
+        "name": "TypeScript",
+        "seconds": 1769.51
+      },
+      {
+        "name": "Markdown",
+        "seconds": 508.92
+      },
+      {
+        "name": "C++",
+        "seconds": 199.011
+      },
+      {
+        "name": "JSON",
+        "seconds": 21.137
+      },
+      {
+        "name": "TOML",
+        "seconds": 3.6
+      },
+      {
+        "name": "CSS",
+        "seconds": 0.091
+      }
+    ]
   }
 }
