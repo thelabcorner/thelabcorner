@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-19",
-    "publicRepos": 72,
-    "originalRepos": 62,
+    "asOf": "2026-12-20",
+    "publicRepos": 73,
+    "originalRepos": 63,
     "stars": 24,
     "forks": 2,
-    "recent": 35,
+    "recent": 36,
     "languages": [
       {
         "name": "JavaScript",
@@ -31,25 +31,21 @@
     ]
   },
   "waka": {
-    "start": "2026-12-12",
-    "end": "2026-12-18",
-    "seconds": 2502.269,
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "seconds": 104152.43100000001,
     "days": [
-      {
-        "date": "2026-12-12",
-        "seconds": 0
-      },
       {
         "date": "2026-12-13",
         "seconds": 0
       },
       {
         "date": "2026-12-14",
-        "seconds": 0
+        "seconds": 3812.2
       },
       {
         "date": "2026-12-15",
-        "seconds": 0
+        "seconds": 4800.131
       },
       {
         "date": "2026-12-16",
@@ -61,33 +57,37 @@
       },
       {
         "date": "2026-12-18",
-        "seconds": 2502.269
+        "seconds": 24728.125
+      },
+      {
+        "date": "2026-12-19",
+        "seconds": 70811.975
       }
     ],
     "languages": [
       {
         "name": "TypeScript",
-        "seconds": 1769.51
+        "seconds": 64583.696
       },
       {
         "name": "Markdown",
-        "seconds": 508.92
+        "seconds": 16969.045
       },
       {
-        "name": "C++",
-        "seconds": 199.011
+        "name": "Java",
+        "seconds": 13419.331
+      },
+      {
+        "name": "Other",
+        "seconds": 2491.293
+      },
+      {
+        "name": "PowerShell",
+        "seconds": 1704.016
       },
       {
         "name": "JSON",
-        "seconds": 21.137
-      },
-      {
-        "name": "TOML",
-        "seconds": 3.6
-      },
-      {
-        "name": "CSS",
-        "seconds": 0.091
+        "seconds": 1036.353
       }
     ]
   }
