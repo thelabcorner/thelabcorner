@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-23",
-    "publicRepos": 75,
-    "originalRepos": 65,
-    "stars": 24,
+    "asOf": "2026-12-24",
+    "publicRepos": 76,
+    "originalRepos": 66,
+    "stars": 23,
     "forks": 2,
-    "recent": 38,
+    "recent": 39,
     "languages": [
       {
         "name": "JavaScript",
@@ -21,11 +21,11 @@
         "count": 5
       },
       {
-        "name": "Python",
+        "name": "Java",
         "count": 4
       },
       {
-        "name": "Rust",
+        "name": "Python",
         "count": 4
       }
     ]
