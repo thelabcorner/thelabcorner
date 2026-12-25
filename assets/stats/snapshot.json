@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "publicRepos": 76,
     "originalRepos": 66,
     "stars": 23,
@@ -31,63 +31,63 @@
     ]
   },
   "waka": {
-    "start": "2026-12-13",
-    "end": "2026-12-19",
-    "seconds": 104152.43100000001,
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "seconds": 335439.51399999997,
     "days": [
-      {
-        "date": "2026-12-13",
-        "seconds": 0
-      },
-      {
-        "date": "2026-12-14",
-        "seconds": 3812.2
-      },
-      {
-        "date": "2026-12-15",
-        "seconds": 4800.131
-      },
-      {
-        "date": "2026-12-16",
-        "seconds": 0
-      },
-      {
-        "date": "2026-12-17",
-        "seconds": 0
-      },
       {
         "date": "2026-12-18",
         "seconds": 24728.125
       },
       {
         "date": "2026-12-19",
-        "seconds": 70811.975
+        "seconds": 77011.348
+      },
+      {
+        "date": "2026-12-20",
+        "seconds": 54293.699
+      },
+      {
+        "date": "2026-12-21",
+        "seconds": 55235.053
+      },
+      {
+        "date": "2026-12-22",
+        "seconds": 57740.95
+      },
+      {
+        "date": "2026-12-23",
+        "seconds": 47051.142
+      },
+      {
+        "date": "2026-12-24",
+        "seconds": 19379.197
       }
     ],
     "languages": [
       {
         "name": "TypeScript",
-        "seconds": 64583.696
-      },
-      {
-        "name": "Markdown",
-        "seconds": 16969.045
+        "seconds": 101127.807
       },
       {
         "name": "Java",
-        "seconds": 13419.331
+        "seconds": 100162.93000000001
+      },
+      {
+        "name": "Markdown",
+        "seconds": 75367.75700000001
       },
       {
         "name": "Other",
-        "seconds": 2491.293
+        "seconds": 17499.986999999997
       },
       {
-        "name": "PowerShell",
-        "seconds": 1704.016
+        "name": "Python",
+        "seconds": 16006.048
       },
       {
         "name": "JSON",
-        "seconds": 1036.353
+        "seconds": 5193.871
       }
     ]
   }
