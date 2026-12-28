@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-27",
+    "asOf": "2026-12-28",
     "publicRepos": 76,
     "originalRepos": 66,
     "stars": 23,
@@ -31,14 +31,10 @@
     ]
   },
   "waka": {
-    "start": "2026-12-20",
-    "end": "2026-12-26",
-    "seconds": 233700.04099999997,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "seconds": 179406.342,
     "days": [
-      {
-        "date": "2026-12-20",
-        "seconds": 54293.699
-      },
       {
         "date": "2026-12-21",
         "seconds": 55235.053
@@ -62,32 +58,36 @@
       {
         "date": "2026-12-26",
         "seconds": 0
+      },
+      {
+        "date": "2026-12-27",
+        "seconds": 0
       }
     ],
     "languages": [
       {
         "name": "Java",
-        "seconds": 86702.749
+        "seconds": 74621.702
       },
       {
         "name": "Markdown",
-        "seconds": 57696.09
+        "seconds": 47838.453
       },
       {
         "name": "TypeScript",
-        "seconds": 40584.453
-      },
-      {
-        "name": "Python",
-        "seconds": 15939.158000000001
+        "seconds": 30742.109
       },
       {
         "name": "Other",
-        "seconds": 15008.099
+        "seconds": 7102.835
       },
       {
         "name": "JSON",
-        "seconds": 4157.518
+        "seconds": 3735.9370000000004
+      },
+      {
+        "name": "Python",
+        "seconds": 3577.904
       }
     ]
   }
