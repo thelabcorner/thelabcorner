@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2026-12-29",
-    "publicRepos": 77,
-    "originalRepos": 67,
-    "stars": 23,
+    "asOf": "2026-12-30",
+    "publicRepos": 80,
+    "originalRepos": 69,
+    "stars": 24,
     "forks": 2,
-    "recent": 41,
+    "recent": 44,
     "languages": [
       {
         "name": "JavaScript",
@@ -17,12 +17,12 @@
         "count": 19
       },
       {
-        "name": "HTML",
-        "count": 5
+        "name": "Java",
+        "count": 6
       },
       {
-        "name": "Java",
-        "count": 4
+        "name": "HTML",
+        "count": 5
       },
       {
         "name": "Python",
@@ -31,14 +31,10 @@
     ]
   },
   "waka": {
-    "start": "2026-12-22",
-    "end": "2026-12-28",
-    "seconds": 124171.289,
+    "start": "2026-12-23",
+    "end": "2026-12-29",
+    "seconds": 66430.339,
     "days": [
-      {
-        "date": "2026-12-22",
-        "seconds": 57740.95
-      },
       {
         "date": "2026-12-23",
         "seconds": 47051.142
@@ -62,32 +58,36 @@
       {
         "date": "2026-12-28",
         "seconds": 0
+      },
+      {
+        "date": "2026-12-29",
+        "seconds": 0
       }
     ],
     "languages": [
       {
         "name": "Java",
-        "seconds": 57687.447
+        "seconds": 30200.915999999997
       },
       {
         "name": "Markdown",
-        "seconds": 37197.892
+        "seconds": 18045.371
       },
       {
         "name": "TypeScript",
-        "seconds": 15728.61
+        "seconds": 7666.671
       },
       {
         "name": "Other",
-        "seconds": 2871.9129999999996
+        "seconds": 2839.0589999999997
       },
       {
         "name": "Python",
-        "seconds": 2672.284
+        "seconds": 2188.58
       },
       {
         "name": "C++",
-        "seconds": 1824.632
+        "seconds": 1330.958
       }
     ]
   }
