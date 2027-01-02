@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "github": {
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "publicRepos": 82,
     "originalRepos": 71,
     "stars": 24,
     "forks": 2,
-    "recent": 46,
+    "recent": 47,
     "languages": [
       {
         "name": "JavaScript",
@@ -31,14 +31,10 @@
     ]
   },
   "waka": {
-    "start": "2026-12-25",
-    "end": "2026-12-31",
+    "start": "2026-12-26",
+    "end": "2027-01-01",
     "seconds": 0,
     "days": [
-      {
-        "date": "2026-12-25",
-        "seconds": 0
-      },
       {
         "date": "2026-12-26",
         "seconds": 0
@@ -61,6 +57,10 @@
       },
       {
         "date": "2026-12-31",
+        "seconds": 0
+      },
+      {
+        "date": "2027-01-01",
         "seconds": 0
       }
     ],
